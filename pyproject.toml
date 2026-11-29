@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neural-extrapolate"
+version = "0.1.0"
+description = "Reference algorithms and reproducible infrastructure for studying graph neural algorithmic extrapolation."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "NeuralExtrapolate Research" }]
+dependencies = [
+  "numpy>=1.26,<3",
+  "networkx>=3.2,<4",
+]
+
+[project.optional-dependencies]
+ml = [
+  "torch>=2.4,<3",
+]
+dev = [
+  "pytest>=8,<10",
+  "hypothesis>=6,<7",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = [
+  "algorithms*",
+  "data*",
+  "models*",
+  "training*",
+  "evaluation*",
+  "analysis*",
+  "theory*",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+mypy_path = "src"
+strict = true
+ignore_missing_imports = true

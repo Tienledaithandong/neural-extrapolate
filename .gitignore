@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Test and type tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Code intelligence and local experiments
+.codegraph/
+*.log
+
+# Model and checkpoint artifacts must be explicitly reviewed before commit
+*.pt
+*.pth
+*.ckpt
+*.safetensors
