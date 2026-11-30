@@ -1,0 +1,457 @@
+{
+  "counters": {
+    "accepted_formal_datasets": 0,
+    "accepted_formal_instances": 0,
+    "gpu_experiments": 0,
+    "neural_evaluations": 0,
+    "ood_accesses": 0,
+    "optimizer_steps": 0,
+    "training_runs": 0
+  },
+  "cpu_only": true,
+  "elapsed_seconds": 7.749,
+  "exact_slot_witnesses": [
+    {
+      "class_id": 17,
+      "family": "isolated",
+      "num_nodes": 6,
+      "required_depths": [
+        0
+      ],
+      "slot_id": "phase1a-tiny-0006-isolated",
+      "source": 5,
+      "witness_depth": 0
+    },
+    {
+      "class_id": 216,
+      "family": "grid",
+      "num_nodes": 18,
+      "required_depths": [
+        9
+      ],
+      "slot_id": "phase1a-development_diagnostic-0038-grid",
+      "source": 0,
+      "witness_depth": 9
+    },
+    {
+      "class_id": 270,
+      "family": "grid",
+      "num_nodes": 20,
+      "required_depths": [
+        10
+      ],
+      "slot_id": "phase1a-development_diagnostic-0039-grid",
+      "source": 0,
+      "witness_depth": 10
+    },
+    {
+      "class_id": 350,
+      "family": "grid",
+      "num_nodes": 22,
+      "required_depths": [
+        11
+      ],
+      "slot_id": "phase1a-development_diagnostic-0040-grid",
+      "source": 0,
+      "witness_depth": 11
+    },
+    {
+      "class_id": 398,
+      "family": "grid",
+      "num_nodes": 24,
+      "required_depths": [
+        12
+      ],
+      "slot_id": "phase1a-development_diagnostic-0041-grid",
+      "source": 0,
+      "witness_depth": 12
+    },
+    {
+      "class_id": 464,
+      "family": "grid",
+      "num_nodes": 26,
+      "required_depths": [
+        13
+      ],
+      "slot_id": "phase1a-development_diagnostic-0042-grid",
+      "source": 0,
+      "witness_depth": 13
+    },
+    {
+      "class_id": 506,
+      "family": "grid",
+      "num_nodes": 28,
+      "required_depths": [
+        14
+      ],
+      "slot_id": "phase1a-development_diagnostic-0043-grid",
+      "source": 0,
+      "witness_depth": 14
+    },
+    {
+      "class_id": 571,
+      "family": "grid",
+      "num_nodes": 30,
+      "required_depths": [
+        15
+      ],
+      "slot_id": "phase1a-development_diagnostic-0044-grid",
+      "source": 0,
+      "witness_depth": 15
+    },
+    {
+      "class_id": 659,
+      "family": "grid",
+      "num_nodes": 32,
+      "required_depths": [
+        16
+      ],
+      "slot_id": "phase1a-development_diagnostic-0045-grid",
+      "source": 0,
+      "witness_depth": 16
+    }
+  ],
+  "formal_dataset_written": false,
+  "formal_instances_accepted": 0,
+  "interpretation": "CPU-only synthetic in-memory feasibility; no dataset artifact was written or accepted; not Phase 1A GO and not execution authorization.",
+  "kind": "synthetic_in_memory_feasibility",
+  "matching": {
+    "class_ids_unique": true,
+    "classes_enumerated": 1042,
+    "matched_slots": 270,
+    "required_slots": 270,
+    "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+    "unmatched_slots": []
+  },
+  "milestones": {
+    "D0": {
+      "elapsed_seconds": 0.033,
+      "families": {
+        "cycle": 1,
+        "directed_dag": 2,
+        "disconnected": 2,
+        "grid": 1,
+        "isolated": 2,
+        "path": 1,
+        "tie": 2,
+        "tree": 1
+      },
+      "graphs": 12,
+      "rejections": [],
+      "selected_splits": [
+        "tiny"
+      ],
+      "splits": {
+        "tiny": 12
+      },
+      "unique_structure_hashes": 12
+    },
+    "D1": {
+      "elapsed_seconds": 0.984,
+      "families": {
+        "barabasi_albert": 45,
+        "cycle": 6,
+        "directed_dag": 35,
+        "disconnected": 48,
+        "erdos_renyi": 48,
+        "grid": 19,
+        "isolated": 10,
+        "path": 6,
+        "tie": 39,
+        "tree": 59,
+        "watts_strogatz": 45
+      },
+      "graphs": 360,
+      "rejections": [
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-train-0015-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0125-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0129-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0133-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0141-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        }
+      ],
+      "selected_splits": [
+        "train",
+        "validation_iid"
+      ],
+      "splits": {
+        "train": 240,
+        "validation_iid": 120
+      },
+      "unique_structure_hashes": 360
+    },
+    "D2": {
+      "elapsed_seconds": 0.327,
+      "families": {
+        "cycle": 6,
+        "directed_dag": 22,
+        "disconnected": 22,
+        "grid": 8,
+        "isolated": 8,
+        "path": 8,
+        "tie": 22,
+        "tree": 24
+      },
+      "graphs": 120,
+      "rejections": [
+        {
+          "attempts": 4,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0016-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 4
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0017-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0020-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 2,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0025-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 2
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0026-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 2,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0028-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 2
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        }
+      ],
+      "selected_splits": [
+        "development_diagnostic"
+      ],
+      "splits": {
+        "development_diagnostic": 120
+      },
+      "unique_structure_hashes": 120
+    },
+    "D3": {
+      "elapsed_seconds": 1.149,
+      "families": {
+        "barabasi_albert": 45,
+        "cycle": 13,
+        "directed_dag": 59,
+        "disconnected": 72,
+        "erdos_renyi": 48,
+        "grid": 28,
+        "isolated": 20,
+        "path": 15,
+        "tie": 63,
+        "tree": 84,
+        "watts_strogatz": 45
+      },
+      "graphs": 492,
+      "independent_complete_build": true,
+      "rejections": [
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-train-0015-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0125-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0129-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0133-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 1,
+          "family": "watts_strogatz",
+          "graph_id": "phase1a-train-0141-watts_strogatz",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "train"
+        },
+        {
+          "attempts": 4,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0016-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 4
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0017-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0020-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 2,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0025-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 2
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 1,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0026-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 1
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        },
+        {
+          "attempts": 2,
+          "family": "tree",
+          "graph_id": "phase1a-development_diagnostic-0028-tree",
+          "reason_counts": {
+            "source_depth_unavailable": 2
+          },
+          "reserved_collisions": 0,
+          "split": "development_diagnostic"
+        }
+      ],
+      "selected_splits": [
+        "tiny",
+        "train",
+        "validation_iid",
+        "development_diagnostic"
+      ],
+      "splits": {
+        "development_diagnostic": 120,
+        "tiny": 12,
+        "train": 240,
+        "validation_iid": 120
+      },
+      "unique_structure_hashes": 492
+    }
+  },
+  "protocol": "configs/phase1a/proposed_protocol_v0.4.0.json",
+  "protocol_sha256": "76300319c348001e4e6daf0fdbbc5a87e7111a20fb041e786dc744c1bcbcc3a8",
+  "protocol_version": "0.4.0"
+}

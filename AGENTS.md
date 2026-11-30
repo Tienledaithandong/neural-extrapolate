@@ -23,22 +23,28 @@ reserved OOD-test split remains ungenerated and closed.
 
 A Phase 1A implementation packet is present under `docs/phase1a/`. The
 v0.2.0 protocol and its NO-GO evidence are preserved at
-`configs/phase1a/proposed_protocol.json`. PA-002 adds the capacity-aware
-v0.3.0 draft at `configs/phase1a/proposed_protocol_v0.3.0.json`; its status is
-`proposed-pending-execution-approval`. See
-`docs/phase1a/PA002_CAPACITY_AMENDMENT.md`. The packet contains controls, a
-dataset builder, an untrained model, losses, metrics, training infrastructure,
-tests, CPU capacity preflight, and documentation. It contains no formal Phase
-1A dataset, checkpoint from a training run, optimizer-step log, or result.
-Formal dataset generation, training, GPU workloads, predictor fitting, and OOD
-evaluation remain unauthorized. A protocol hash, passing test, or commit is
-not execution authorization.
+`configs/phase1a/proposed_protocol.json`. PA-002 preserves the capacity-aware
+v0.3.0 draft and its failed-build evidence at
+`configs/phase1a/proposed_protocol_v0.3.0.json`. PA-003 adds the constructive
+v0.4.0 candidate at `configs/phase1a/proposed_protocol_v0.4.0.json`
+(SHA-256 `76300319c348001e4e6daf0fdbbc5a87e7111a20fb041e786dc744c1bcbcc3a8`);
+its status is `proposed-pending-execution-approval`. See
+`docs/phase1a/PA003_CONSTRUCTIVE_ALLOCATION.md`. The packet contains controls,
+a dataset builder, an untrained model, losses, metrics, training
+infrastructure, tests, CPU-only synthetic matching evidence, and
+documentation. It contains no formal Phase 1A dataset, checkpoint from a
+training run, optimizer-step log, or result. Formal dataset generation,
+training, GPU workloads, predictor fitting, and OOD evaluation remain
+unauthorized. A protocol hash, passing test, or commit is not execution
+authorization.
 
 Current Phase 1A counters: formal datasets generated 0; accepted formal
 instances 0; training runs 0; optimizer steps 0; GPU experiments 0; neural IID
 evaluations 0; neural diagnostic evaluations 0; OOD accesses 0. Synthetic
 capacity probes are recorded separately in
-`results/phase1a/pa002_synthetic_probe.json` and are not formal instances.
+`results/phase1a/pa002_synthetic_probe.json` and
+`results/phase1a/pa003_synthetic_feasibility.json` and are not formal
+instances.
 
 ## Instruction precedence
 

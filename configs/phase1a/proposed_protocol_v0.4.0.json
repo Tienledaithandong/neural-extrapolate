@@ -1,0 +1,696 @@
+{
+  "protocol_id": "neural-extrapolate-phase1a",
+  "version": "0.4.0",
+  "status": "proposed-pending-execution-approval",
+  "created_at": "2026-12-01",
+  "task": {
+    "primary": "bfs",
+    "secondary_deferred": "bellman_ford",
+    "graph_direction": "directed arcs; undirected graphs stored as paired arcs",
+    "source_count": 1,
+    "weighted": false
+  },
+  "phase0": {
+    "protocol_sha256": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+    "dataset_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "artifacts": {
+      "inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979",
+      "manifest.json": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+      "metrics.json": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+      "run_manifest.json": "ed2b14954ad9a5bddb2c32629ef39ca42c7ef1ae4844e61ea803cf35e274ac74"
+    },
+    "historical_commits": [
+      "73c9bd42bd441b945229f4bb5739e322b679f989",
+      "ad424d95332227e9ff8cd685c079a1261a54d507",
+      "e8ff1c24ec11f09dcf4c752bcd26ac83dba4d8cd",
+      "14835d259605a1e0f1f9f21287e3d5318c675934"
+    ]
+  },
+  "authorization": {
+    "planning_authorized": true,
+    "implementation_authorized": true,
+    "human_approved": false,
+    "execution_approval_recorded": false,
+    "dataset_generation": false,
+    "dataset_access": false,
+    "training": false,
+    "gpu_authorized": false,
+    "ood_generation": false,
+    "ood_evaluation": false,
+    "authorized_training_runs": 0,
+    "authorized_dataset_builds": 0
+  },
+  "scope": {
+    "primary_question": "Can a small recurrent message-passing neural network learn valid BFS transitions and execute the learned algorithm autonomously on in-distribution graphs?",
+    "confirmatory": true,
+    "failure_prediction_confirmatory": false,
+    "extrapolation_claim": false,
+    "novelty_claim": false,
+    "predecessor_prediction": false,
+    "bellman_ford_neural_training": false,
+    "study_type": "feasibility_with_confirmatory_iid_gates",
+    "architecture_search": false,
+    "hyperparameter_optimization": false
+  },
+  "seeds": {
+    "model": [
+      42,
+      43,
+      44
+    ],
+    "master": {
+      "train": 20261131,
+      "validation": 20261132
+    },
+    "derivation": "derive(master, domain, ordinal) = int.from_bytes(SHA256('neural-extrapolate-phase1a|' + str(master) + '|' + domain + '|' + str(ordinal)).digest()[:8], 'big') % (2**31 - 1)",
+    "domains": [
+      "tiny",
+      "train",
+      "internal_tune",
+      "validation_iid",
+      "development_diagnostic"
+    ],
+    "ood_generated": false,
+    "sampling_domain_suffix": ":sample",
+    "rng_streams": {
+      "target_selection": "deterministic slot requirement or matching witness; no RNG and no rejection-history draw",
+      "graph_sampling": "derive(master, domain + ':sample', ordinal)",
+      "internal_tune": "derive(20261131, 'internal_tune', 0)"
+    }
+  },
+  "dataset": {
+    "total_graphs": 492,
+    "source_count": 1,
+    "max_nodes": 32,
+    "families": [
+      "path",
+      "cycle",
+      "tree",
+      "grid",
+      "erdos_renyi",
+      "barabasi_albert",
+      "watts_strogatz",
+      "disconnected",
+      "isolated",
+      "tie",
+      "directed_dag"
+    ],
+    "tiny": {
+      "count": 12,
+      "n_min": 4,
+      "n_max": 8,
+      "depth_min": 1,
+      "depth_max": 4,
+      "allowed_source_isolated": 1,
+      "depth_zero_exception": 1,
+      "source_outgoing_required": false,
+      "min_families": 6,
+      "min_directed": 2,
+      "min_unreachable": 2,
+      "min_tie": 2,
+      "source_selection": "deterministic candidate order; one depth-0 source-isolated graph"
+    },
+    "train": {
+      "count": 240,
+      "n_min": 8,
+      "n_max": 32,
+      "depth_min": 1,
+      "depth_max": 8,
+      "min_per_family": 4,
+      "unreachable_graph_fraction_min": 0.2,
+      "source_outgoing_required": true,
+      "source_selection": "deterministic candidate order; source must have outgoing arc"
+    },
+    "validation_iid": {
+      "count": 120,
+      "n_min": 8,
+      "n_max": 32,
+      "depth_min": 1,
+      "depth_max": 8,
+      "min_per_family": 2,
+      "unreachable_graph_fraction_min": 0.2,
+      "source_outgoing_required": true,
+      "source_selection": "same distribution and conditioning rules as train"
+    },
+    "development_diagnostic": {
+      "count": 120,
+      "n_min": 8,
+      "n_max": 32,
+      "depth_min": 9,
+      "depth_max": 16,
+      "min_families": 6,
+      "confirmatory": false
+    },
+    "audit": {
+      "exact_duplicates_allowed": 0,
+      "isomorphic_pairs_allowed": 0,
+      "cross_split_isomorphism_allowed": 0,
+      "method": "canonical structure hash; WL prefilter; exact NetworkX isomorphism within n and directedness",
+      "splits": [
+        "tiny",
+        "train",
+        "validation_iid",
+        "development_diagnostic"
+      ],
+      "reject_and_resample": true,
+      "record_rejections": true,
+      "rejection_limit_per_instance": 100,
+      "failure_policy": "raise DatasetGenerationError with split, slot id, family, target-depth hint, candidate n, params, source eligibility, collision category, reserved-collision flag, attempt index, final counts, and bounded attempt trace; never relax constraints",
+      "isomorphism_scope": "global across all splits"
+    },
+    "imbalance": {
+      "pos_weight_formula": "clip(neg/pos, 1, 100)",
+      "separate_for": [
+        "visited",
+        "frontier"
+      ],
+      "resampling": false
+    },
+    "inputs": [
+      "edge_index",
+      "num_nodes",
+      "source",
+      "node_ptr",
+      "arc_ptr",
+      "node_mask",
+      "time_mask",
+      "target_depth"
+    ],
+    "bookkeeping": [
+      "graph_id",
+      "split",
+      "family",
+      "role"
+    ],
+    "targets": [
+      "visited",
+      "frontier",
+      "first_reach",
+      "distance",
+      "reachable",
+      "convergence_step",
+      "depth"
+    ],
+    "internal_tune": {
+      "count": 48,
+      "source_count": 240,
+      "rule": "deterministic graph-grouped 20 percent holdout from the 240-graph train pool; stratified by depth bucket where possible; frozen before training; never used for reported validation endpoints",
+      "seed": "derive(20261131, 'internal_tune', 0)",
+      "role": "internal_tune",
+      "selection_rule": "select 12 per depth bucket 1-2, 3-4, 5-6, 7-8 by seeded permutation; fill or trim to exactly 48"
+    },
+    "diagnostic_families": [
+      "path",
+      "cycle",
+      "tree",
+      "grid",
+      "disconnected",
+      "isolated",
+      "tie",
+      "directed_dag"
+    ],
+    "family_allocations": {
+      "tiny": {
+        "path": 1,
+        "cycle": 1,
+        "tree": 1,
+        "grid": 1,
+        "erdos_renyi": 0,
+        "barabasi_albert": 0,
+        "watts_strogatz": 0,
+        "disconnected": 2,
+        "isolated": 2,
+        "tie": 2,
+        "directed_dag": 2
+      },
+      "train": {
+        "path": 4,
+        "cycle": 4,
+        "tree": 39,
+        "grid": 13,
+        "erdos_renyi": 32,
+        "barabasi_albert": 30,
+        "watts_strogatz": 30,
+        "disconnected": 32,
+        "isolated": 8,
+        "tie": 26,
+        "directed_dag": 22
+      },
+      "validation_iid": {
+        "path": 2,
+        "cycle": 2,
+        "tree": 20,
+        "grid": 6,
+        "erdos_renyi": 16,
+        "barabasi_albert": 15,
+        "watts_strogatz": 15,
+        "disconnected": 16,
+        "isolated": 2,
+        "tie": 13,
+        "directed_dag": 13
+      },
+      "development_diagnostic": {
+        "path": 8,
+        "cycle": 6,
+        "tree": 24,
+        "grid": 8,
+        "erdos_renyi": 0,
+        "barabasi_albert": 0,
+        "watts_strogatz": 0,
+        "disconnected": 22,
+        "isolated": 8,
+        "tie": 22,
+        "directed_dag": 22
+      }
+    },
+    "constructive_matching": {
+      "enabled": true,
+      "scope": "deterministic_families",
+      "algorithm": "maximum-cardinality bipartite matching between deterministic slots and globally unique structural classes; NetworkX maximum_matching; each edge carries a concrete source witness at the required exact depth or inside the registered depth interval",
+      "reservation": "all matched deterministic classes are reserved before any stochastic graph is sampled; stochastic collisions with reserved classes are rejected",
+      "tie_breaking": "stable slot order; structural classes ordered by directedness, node count, and structure hash; witness source ordered by preferred depth, actual depth, source id",
+      "exact_depth_policy": "exact slot requirements are singleton sets; failure to match an exact requirement is a conflict and is never replaced by an interval fallback",
+      "witness_recorded": true
+    },
+    "slot_depth_requirements": {
+      "development_diagnostic": {
+        "grid": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    "stochastic_target_depth": "materialized oracle depth inside the registered split interval; graph sampling is not conditioned on a separately redrawn target-depth schedule",
+    "staged_acceptance": {
+      "policy": "Each milestone is accepted independently only after frozen slot identities and target depths, symbolic BFS controls, deterministic regeneration, global uniqueness with reservations, immutability after acceptance, and provenance hashes. A passing D0 does not imply the full dataset or Phase 1A GO.",
+      "milestones": {
+        "D0": {
+          "graphs": 12,
+          "splits": [
+            "tiny"
+          ],
+          "requires": [],
+          "purpose": "tiny structural and overfit-readiness check",
+          "may_support": "separately authorized tiny-overfit feasibility only",
+          "acceptance_does_not_authorize_next": true
+        },
+        "D1": {
+          "graphs": 360,
+          "splits": [
+            "train",
+            "validation_iid"
+          ],
+          "requires": [
+            "D0"
+          ],
+          "purpose": "training pool and untouched IID validation",
+          "acceptance_does_not_authorize_next": true
+        },
+        "D2": {
+          "graphs": 120,
+          "splits": [
+            "development_diagnostic"
+          ],
+          "requires": [
+            "D1"
+          ],
+          "purpose": "diagnostic split only; no training use",
+          "acceptance_does_not_authorize_next": true
+        },
+        "D3": {
+          "graphs": 492,
+          "splits": [
+            "tiny",
+            "train",
+            "validation_iid",
+            "development_diagnostic"
+          ],
+          "requires": [
+            "D0",
+            "D1",
+            "D2"
+          ],
+          "purpose": "complete frozen 492-instance allocation",
+          "acceptance_does_not_authorize_next": true
+        }
+      },
+      "frozen_checks": [
+        "slot ids and graph ids",
+        "slot target depths or exact-depth requirements",
+        "split and family allocations",
+        "deterministic matching cardinality and witnesses",
+        "global source-agnostic uniqueness",
+        "reserved deterministic classes before stochastic sampling",
+        "prior accepted structures are immutable",
+        "input and target content hashes",
+        "manifest provenance and protocol hash"
+      ],
+      "symbolic_controls": [
+        "independent BFS oracle agreement",
+        "global isomorphism audit",
+        "node and depth constraints",
+        "source eligibility",
+        "unreachable-source handling",
+        "directedness policy"
+      ],
+      "regeneration": "byte-identical inputs.npz and targets.npz from the same protocol, master seeds, and milestone selection",
+      "immutability": "accepted milestone artifacts are never rewritten; later milestones must register them as prior structures and may not replace or regenerate them",
+      "authorization": "each milestone needs a separate authorization naming this protocol hash, milestone, graph count, and CPU-only budget"
+    }
+  },
+  "model": {
+    "name": "BFS-MPNN-GRU-64",
+    "architecture": "encode-process-decode recurrent MPNN",
+    "input_dim": 3,
+    "hidden_dim": 64,
+    "encoder_layers": 2,
+    "message_layers": 2,
+    "message_input_dim": 128,
+    "message_hidden_dim": 64,
+    "aggregation": "max",
+    "empty_neighborhood_value": "zero",
+    "update": "gru",
+    "gru_input_dim": 67,
+    "decoder_heads": [
+      "visited",
+      "frontier_aux"
+    ],
+    "weight_sharing": true,
+    "positional_encoding": false,
+    "attention": false,
+    "dropout": 0,
+    "layer_norm": false,
+    "trainable_parameters": 42498,
+    "parameter_cap": 1000000,
+    "monotonic_visited_rollout": true,
+    "frontier_primary_source": "derived_from_visited",
+    "distance_head": false,
+    "predecessor_head": false,
+    "precision": "fp32",
+    "encoder_usage": "encode current node features at every round to form message inputs",
+    "hidden_initialization": "zeros",
+    "gru_input": "raw current state features concatenated with aggregated message",
+    "recurrence_order": "encode current state; aggregate incoming messages; GRU update; decode heads; correct hard state for the next round",
+    "empty_neighborhood": "zero message vector before GRU input",
+    "isolated_node": "zero aggregated message; latent state still updates from its own features",
+    "rollout_budget": "n_g, the graph node count; oracle convergence depth is never supplied",
+    "main_initialization": "fresh",
+    "tiny_initialization": "fresh",
+    "gradient_flow": "loss on raw logits at every round; gradients flow through latent h and message/GRU parameters; the hard threshold and corrected state are non-differentiable and do not propagate gradients",
+    "prediction_representations": [
+      "raw_visited_logits",
+      "raw_thresholded_visited",
+      "monotonicity_corrected_visited",
+      "derived_frontier",
+      "auxiliary_frontier_prediction"
+    ]
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "batch_graphs": 32,
+    "gradient_clip_norm": 1,
+    "loss": "BCEWithLogits(visited) + BCEWithLogits(frontier_aux)",
+    "pos_weight_clip": [
+      1,
+      100
+    ],
+    "tiny_steps": 5000,
+    "main_steps": 20000,
+    "internal_tune_count": 48,
+    "optimization_graph_count": 192,
+    "internal_tune_rule": "deterministic graph-grouped 20 percent holdout from the 240-graph train pool, stratified by depth bucket where possible; frozen before training; never used for reported validation endpoints",
+    "total_optimizer_steps_max": 75000,
+    "eval_every": 500,
+    "early_stop_patience_evals": 10,
+    "early_stop_criterion": "same lexicographic internal-tune criterion as checkpoint selection",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "runs_proposed": 6,
+    "authorized_runs": 0,
+    "bptt": "full rollout up to 32 rounds",
+    "scheduled_sampling": false,
+    "main_initialization": "fresh",
+    "loss_weights": {
+      "visited": 1.0,
+      "frontier_aux": 1.0
+    },
+    "oracle_conditioning_probability": 1.0,
+    "checkpoint_selection": "internal tune only; maximize corrected autonomous graph-exact first-reach, then raw-thresholded oracle-conditioned balanced visited accuracy, then lower internal-tune loss; no IID validation",
+    "checkpoint_selection_metric": "internal_tune_graph_exact_first_reach"
+  },
+  "evaluation": {
+    "t_max": "n_g",
+    "hard_threshold_logit": 0.0,
+    "probability_threshold": 0.5,
+    "float_tolerance": 1e-05,
+    "primary_split": "validation_iid",
+    "selection_split": "train_internal_tune",
+    "validation_used_for_selection": false,
+    "tiny_split": "tiny",
+    "failure_split": "development_diagnostic",
+    "modes": [
+      "oracle_conditioned",
+      "autonomous"
+    ],
+    "primary_transition_mode": "oracle_conditioned",
+    "rollout_gate_mode": "autonomous",
+    "autonomous_balanced_accuracy_is_gate": false,
+    "permutation_hard_state": [
+      "visited",
+      "frontier"
+    ],
+    "permutation_logit": "visited",
+    "state_reset_diagnostic": "not_implemented",
+    "metrics": [
+      "balanced_visited_accuracy",
+      "autonomous_balanced_visited_accuracy",
+      "frontier_precision",
+      "frontier_recall",
+      "frontier_f1",
+      "graph_exact_first_reach_accuracy",
+      "unreachable_false_positive_rate",
+      "oracle_conditioned_transition_error",
+      "autonomous_rollout_error",
+      "first_error_step",
+      "premature_reach_rate",
+      "delayed_reach_rate",
+      "missed_reach_rate",
+      "permutation_equivariance_error",
+      "empty_frontier_accuracy",
+      "terminal_empty_accuracy",
+      "predicted_convergence_agreement"
+    ],
+    "bootstrap_resamples": 1000,
+    "permutation_graphs_per_split": 20,
+    "permutation_all_if_fewer": true,
+    "empty_denominator": "n/a",
+    "diagnostic_name": "Oracle-conditioned transition error with latent carryover",
+    "prediction_representations": [
+      "raw_visited_logits",
+      "raw_thresholded_visited",
+      "monotonicity_corrected_visited",
+      "derived_frontier",
+      "auxiliary_frontier_prediction"
+    ],
+    "gate_prediction_representation": {
+      "G4": "raw logits for float tolerance; monotonicity-corrected hard state for mismatch",
+      "G5": "monotonicity-corrected autonomous visited state and graph-exact first-reach",
+      "G6": "raw thresholded visited state under oracle-conditioned inputs",
+      "G7": "monotonicity-corrected autonomous visited state and graph-exact first-reach"
+    },
+    "monotonicity_reporting": {
+      "count": "node-rounds where monotonic correction changes a raw 0 to corrected 1",
+      "rate": "count divided by eligible non-padding node-rounds",
+      "per_graph": false
+    }
+  },
+  "gates": {
+    "G0_authorization": "execution_approval_recorded and human_approved and training authorized; run count within budget",
+    "G1_phase0_integrity": "all six hashes and dataset content hash unchanged; historical commits present",
+    "G2_expressivity_control": "MAX-REACH with first-reach readout and MIN-PLUS both match the symbolic BFS oracle on all Phase 1A dataset graphs, all splits; 0 mismatches",
+    "G3_model_validity": "runtime parameter count == 42498 and < 1000000",
+    "G4_equivariance": "hard-state mismatches == 0; max float logit error <= 1e-5",
+    "G5_learnability": "12/12 tiny graphs exact for each of 3/3 registered seeds within 5000 steps; no best-seed selection",
+    "G6_iid_transition": "raw thresholded visited balanced accuracy >= 0.98 on untouched IID validation under oracle-conditioned inputs; both classes present; all 3 seeds individually",
+    "G7_iid_rollout": "monotonicity-corrected autonomous graph-exact first-reach accuracy >= 0.90 on untouched IID validation; all 3 seeds individually",
+    "G8_resources": "peak CUDA allocated < 6 GiB; <= 30 min/run; <= 3 h total",
+    "G9_reproducibility": "dataset generation reproducible; deterministic checkpoint inference within 1e-5; complete training provenance; full training replication requires separate authorization",
+    "G10_isolation": "no OOD seed, file, target, or evaluation"
+  },
+  "gates_status": "proposed_not_passed",
+  "failure_prediction": {
+    "primary_split": "development_diagnostic",
+    "secondary_split": "validation_iid",
+    "row_unit": "graph",
+    "targets": [
+      "failure",
+      "normalized_first_reach_error"
+    ],
+    "predictors": {
+      "P0_basic_structural": [
+        "n",
+        "m",
+        "density"
+      ],
+      "P1_oracle_depth": [
+        "depth",
+        "log1p_depth"
+      ],
+      "P2_observable_topology": [
+        "log1p_n",
+        "log1p_m",
+        "density",
+        "mean_degree",
+        "max_degree",
+        "degree_variance",
+        "weak_components",
+        "clustering",
+        "directed",
+        "source_out_degree"
+      ],
+      "P3_oracle_local_error": [
+        "mean_balanced_oracle_conditioned_error",
+        "max_balanced_oracle_conditioned_error",
+        "first_round_oracle_conditioned_error",
+        "final_round_oracle_conditioned_error",
+        "monotonicity_correction_rate"
+      ],
+      "P4_combined_oracle_assisted": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "availability": {
+      "P0_basic_structural": "observable",
+      "P1_oracle_depth": "oracle_assisted",
+      "P2_observable_topology": "observable_deployable_only",
+      "P3_oracle_local_error": "oracle_assisted",
+      "P4_combined_oracle_assisted": "mixed_not_deployable"
+    },
+    "estimators": {
+      "binary": "L2 logistic regression",
+      "continuous": "ridge regression",
+      "binary_C": 1,
+      "continuous_alpha": 1
+    },
+    "folds": 5,
+    "grouping": "exact isomorphism class or structure hash; family-stratified",
+    "model_seed_selection": "pre-specified seed 42 for the primary exploratory analysis; all three seeds reported descriptively; no performance-based seed selection",
+    "p3_undefined_rule": "exclude graph from P3/P4; report counts; no imputation; paired P4-vs-P1 on fixed intersection",
+    "bootstrap_resamples": 1000,
+    "inconclusive_if": [
+      "fewer than 10 failures or fewer than 10 successes",
+      "failure prevalence < 0.10 or > 0.90",
+      "fewer than five graph groups per fold on average",
+      "selected model has no autonomous failures"
+    ],
+    "confirmatory": false,
+    "P0_name": "basic_structural_baseline",
+    "P2_name": "observable_topology",
+    "preprocessing": "fit feature scaling and model inside each training fold only",
+    "paired_comparison": "identical eligible graph groups on the fixed intersection; no imputation",
+    "dependencies": "numpy only for this phase; scikit-learn not required for implementation",
+    "fitting_authorized": false
+  },
+  "resources": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8 GiB",
+    "gpu_peak_allocated_bytes_max": 6442450943,
+    "wall_clock_seconds_per_run_max": 1800,
+    "total_training_seconds_max": 10800,
+    "dataset_generation_seconds_max": 600,
+    "predictor_fitting_seconds_max": 600,
+    "checkpoint_storage_mb_max": 100,
+    "mixed_precision": false,
+    "distributed": false,
+    "hyperparameter_search": false
+  },
+  "isolation": {
+    "ood_master_seed": 20261133,
+    "ood_generated": false,
+    "ood_opened": false,
+    "reserved_ood_role": "confirmatory later; forbidden in Phase 1A",
+    "build_assertion": "the isolation declaration is the only permitted numeric occurrence; reject any data-domain, split, derivation, or path use of the reserved OOD master seed"
+  },
+  "prohibited": [
+    "training without human approval",
+    "GPU experiments without human approval",
+    "OOD generation or evaluation",
+    "architecture search or hyperparameter sweep",
+    "extra seeds",
+    "mixed precision or distributed training",
+    "pretrained models or external inference APIs",
+    "node-level or timestep-level predictor splits",
+    "post-hoc threshold changes"
+  ],
+  "next_commands": {
+    "dataset_build_d0": "python experiments/phase1a/build_dataset.py --config configs/phase1a/proposed_protocol_v0.4.0.json --output data/phase1a/v0.4.0-d0 --milestone D0 --authorization <authorization-v0.4.0-d0.json>",
+    "dataset_build_full": "python experiments/phase1a/build_dataset.py --config configs/phase1a/proposed_protocol_v0.4.0.json --output data/phase1a/v0.4.0-d3 --milestone D3 --authorization <authorization-v0.4.0-d3.json>",
+    "first_training": "python experiments/phase1a/run_training.py --config configs/phase1a/proposed_protocol_v0.4.0.json --stage tiny-overfit --seed 42 --device cuda --output results/phase1a/tiny-seed42 --authorization <authorization.json>",
+    "evaluation": "python experiments/phase1a/evaluate_checkpoint.py --config configs/phase1a/proposed_protocol_v0.4.0.json --dataset data/phase1a/v0.4.0-d0 --checkpoint results/phase1a/main-seed42/checkpoint.pt --seed 42 --split validation_iid --device cpu --output results/phase1a/eval-seed42.json --authorization <evaluation-authorization.json>",
+    "implemented": true,
+    "authorized": false
+  },
+  "amendment": {
+    "id": "PA-003",
+    "title": "Constructive target-specific dataset allocation",
+    "base_version": "0.3.0",
+    "base_sha256": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714",
+    "scope": "deterministic slot matching, witness materialization, global reservations, RNG stream separation, failure observability, and staged acceptance only",
+    "previous_amendment": {
+      "id": "PA-002",
+      "title": "Capacity-aware family allocations",
+      "version": "0.3.0",
+      "sha256": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714"
+    }
+  },
+  "reproducibility": {
+    "dataset": "byte-identical inputs.npz and targets.npz from the same config, master seeds, deterministic slot matching, reservations, and content hashes",
+    "checkpoint_inference": "same checkpoint and input produce identical hard states and logits within 1e-5 on CPU; GPU tolerance 1e-6 after deterministic settings",
+    "full_training": "complete provenance is required, but full training replication is not required in Phase 1A and needs separate authorization",
+    "additional_training_runs": false
+  },
+  "hypotheses": {
+    "project": {
+      "H0": "no component adds information beyond a size-only baseline",
+      "H1": "computational depth predicts extrapolation failure",
+      "H2": "local transition error adds information beyond depth and topology",
+      "H3": "observable topology adds information beyond depth and local error"
+    },
+    "phase1a_feasibility": {
+      "F0": "trivial-baseline sanity: the trained baseline beats all-unvisited, all-visited, and source-only behavior",
+      "F1": "tiny overfit feasibility",
+      "F2": "oracle-conditioned transition learnability with latent carryover",
+      "F3": "autonomous IID execution feasibility"
+    },
+    "phase1a_diagnostic": {
+      "D1": "exploratory depth association with graph-level failure (maps to H1)",
+      "D2": "exploratory local-error association with graph-level failure (maps to H2)",
+      "D3": "exploratory topology association with graph-level failure (maps to H3)"
+    },
+    "historical_phase1a_aliases": {
+      "H1A": "F1",
+      "H1B": "F2",
+      "H1C": "F3",
+      "H1D": "D1-D3 exploratory",
+      "H0A": "F0"
+    }
+  }
+}

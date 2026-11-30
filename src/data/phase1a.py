@@ -11,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import json
 from collections import Counter, defaultdict
+from collections.abc import Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -93,6 +94,7 @@ def validate_authorization(
     authorization: dict[str, Any] | None,
     *,
     fixture: bool,
+    expected_graphs: int | None = None,
 ) -> None:
     if fixture:
         return
@@ -114,7 +116,12 @@ def validate_authorization(
     if not str(authorization.get("approved_by", "")).strip():
         raise DatasetAuthorizationError("approver identity is missing")
     expected = authorization.get("dataset_total_graphs")
-    if expected is not None and int(expected) != int(protocol["dataset"]["total_graphs"]):
+    required = (
+        int(protocol["dataset"]["total_graphs"])
+        if expected_graphs is None
+        else int(expected_graphs)
+    )
+    if expected is not None and int(expected) != required:
         raise DatasetAuthorizationError("authorized graph count does not match protocol")
 
 
@@ -257,7 +264,13 @@ def _grid_graph(n: int, rows: int, cols: int) -> SparseGraph:
     return _from_edges(n, edges)
 
 
-def _make_graph(family: str, n: int, target: int, rng: np.random.Generator) -> SparseGraph | None:
+def _make_graph(
+    family: str,
+    n: int,
+    target: int,
+    rng: np.random.Generator,
+    params: dict[str, Any] | None = None,
+) -> SparseGraph | None:
     if family == "path":
         return _from_edges(n, [(i, i + 1) for i in range(n - 1)])
     if family == "cycle":
@@ -266,20 +279,31 @@ def _make_graph(family: str, n: int, target: int, rng: np.random.Generator) -> S
         return _from_edges(n, [(i, i + 1) for i in range(n - 1)] + [(n - 1, 0)])
     if family == "tree":
         seed = int(rng.integers(0, np.iinfo(np.int32).max))
+        if params is not None:
+            params["tree_seed"] = seed
         return SparseGraph.from_networkx(nx.random_labeled_tree(n, seed=seed))
     if family == "grid":
         size = _grid_size(n, rng)
         if size is None:
             return None
         rows, cols = size
+        if params is not None:
+            params["rows"] = rows
+            params["cols"] = cols
         return _grid_graph(n, rows, cols)
     if family == "erdos_renyi":
         p = float(rng.uniform(0.04, 0.22))
         seed = int(rng.integers(0, np.iinfo(np.int32).max))
+        if params is not None:
+            params["p"] = p
+            params["graph_seed"] = seed
         return SparseGraph.from_networkx(nx.gnp_random_graph(n, p, seed=seed))
     if family == "barabasi_albert":
         m = int(rng.integers(1, min(3, n - 1) + 1))
         seed = int(rng.integers(0, np.iinfo(np.int32).max))
+        if params is not None:
+            params["m"] = m
+            params["graph_seed"] = seed
         return SparseGraph.from_networkx(nx.barabasi_albert_graph(n, m, seed=seed))
     if family == "watts_strogatz":
         k = int(rng.integers(1, min(3, (n - 1) // 2) + 1)) * 2
@@ -287,12 +311,19 @@ def _make_graph(family: str, n: int, target: int, rng: np.random.Generator) -> S
             return None
         p = float(rng.uniform(0.05, 0.35))
         seed = int(rng.integers(0, np.iinfo(np.int32).max))
+        if params is not None:
+            params["k"] = k
+            params["p"] = p
+            params["graph_seed"] = seed
         return SparseGraph.from_networkx(nx.watts_strogatz_graph(n, k, p, seed=seed))
     if family == "disconnected":
         first = max(2, target + 1)
         second = n - first
         if second < 2:
             return None
+        if params is not None:
+            params["first_component"] = first
+            params["second_component"] = second
         edges = [(i, i + 1) for i in range(first - 1)]
         edges += [(first + i, first + i + 1) for i in range(second - 1)]
         return _from_edges(n, edges)
@@ -300,10 +331,14 @@ def _make_graph(family: str, n: int, target: int, rng: np.random.Generator) -> S
         component = n - 1
         if component < 2:
             return None
+        if params is not None:
+            params["component"] = component
         return _from_edges(n, [(i, i + 1) for i in range(component - 1)])
     if family == "tie":
         if target < 2 or n < target + 2:
             return None
+        if params is not None:
+            params["target"] = target
         edges = [(i, i + 1) for i in range(target)]
         branch = target + 1
         edges += [(0, branch), (branch, 2)]
@@ -313,6 +348,8 @@ def _make_graph(family: str, n: int, target: int, rng: np.random.Generator) -> S
     if family == "directed_dag":
         if target > n - 1:
             return None
+        if params is not None:
+            params["target"] = target
         edges = [(i, i + 1) for i in range(target)]
         for node in range(target + 1, n):
             edges.append((0, node))
@@ -582,6 +619,14 @@ def capacity_preflight(
     the returned limitations state that empirical rejection sampling remains a
     separate feasibility question.
     """
+    if bool(
+        protocol.get("dataset", {})
+        .get("constructive_matching", {})
+        .get("enabled", False)
+    ):
+        from data.phase1a_constructive import constructive_preflight
+
+        return constructive_preflight(protocol, fixture=fixture)
     dataset = protocol["dataset"]
     counts = _split_counts(protocol, fixture)
     max_nodes = int(dataset["max_nodes"])
@@ -968,6 +1013,10 @@ def _manifest(
     targets: dict[str, np.ndarray],
     rejections: list[dict[str, Any]],
     generated_at: str,
+    *,
+    milestone: str | None = None,
+    matching: dict[str, Any] | None = None,
+    slot_spec_hash: str | None = None,
 ) -> dict[str, Any]:
     split_counts = Counter(item.split for item in instances)
     family_counts = Counter(item.family for item in instances)
@@ -976,7 +1025,7 @@ def _manifest(
         split: int(sum(1 for item in instances if item.split == split and not run_bfs(item.graph, item.source).reachable.all()))
         for split in SPLIT_NAMES
     }
-    return {
+    manifest: dict[str, Any] = {
         "dataset_id": "phase1a-v0",
         "protocol_id": protocol["protocol_id"],
         "protocol_version": protocol["version"],
@@ -1025,9 +1074,38 @@ def _manifest(
         },
         "claim_boundary": "Phase 1A synthetic feasibility dataset; no OOD split and no neural results.",
     }
+    if milestone is not None:
+        from data.phase1a_constructive import MILESTONE_REQUIRES, milestone_splits
+
+        manifest["milestone"] = milestone
+        manifest["milestone_splits"] = list(milestone_splits(milestone))
+        manifest["milestone_requires"] = list(MILESTONE_REQUIRES[milestone])
+        manifest["staged_acceptance"] = {
+            "acceptance_scope": "this milestone only; it does not authorize the next milestone",
+            "frozen_slot_identities": True,
+            "frozen_target_depths": True,
+            "global_deterministic_reservations": True,
+            "symbolic_controls": ["global_isomorphism", "node_and_depth_constraints", "split_isolation"],
+            "deterministic_regeneration_required": True,
+            "immutable_after_acceptance": True,
+        }
+    if slot_spec_hash is not None:
+        manifest["slot_spec_sha256"] = slot_spec_hash
+    if matching is not None:
+        manifest["matching"] = matching
+    return manifest
 
 
 def generate_instances(protocol: dict[str, Any], *, fixture: bool = False) -> tuple[list[Phase1AInstance], list[dict[str, Any]]]:
+    if bool(
+        protocol.get("dataset", {})
+        .get("constructive_matching", {})
+        .get("enabled", False)
+    ):
+        from data.phase1a_constructive import materialize_constructive_instances
+
+        constructed = materialize_constructive_instances(protocol, fixture=fixture)
+        return list(constructed.instances), list(constructed.rejections)
     counts = _split_counts(protocol, fixture)
     capacity_preflight(protocol, fixture=fixture)
     master = int(protocol["seeds"]["master"]["train"])
@@ -1112,14 +1190,76 @@ def generate_dataset(
     fixture: bool = False,
     generated_at: str = "2026-11-30T00:00:00Z",
     write: bool = True,
+    milestone: str = "D3",
+    prior_structures: Iterable[SparseGraph] = (),
 ) -> DatasetBundle:
-    validate_authorization(protocol, protocol_hash, authorization, fixture=fixture)
-    if fixture:
-        protocol = json.loads(json.dumps(protocol))
-        protocol["_fixture"] = True
-    instances, rejections = generate_instances(protocol, fixture=fixture)
-    inputs, targets = _build_arrays(instances)
-    manifest = _manifest(protocol, protocol_hash, instances, inputs, targets, rejections, generated_at)
+    constructive = bool(
+        protocol.get("dataset", {})
+        .get("constructive_matching", {})
+        .get("enabled", False)
+    )
+    if constructive:
+        from data.phase1a_constructive import (
+            match_dataset_slots,
+            materialize_constructive_instances,
+            milestone_splits,
+        )
+
+        counts = _split_counts(protocol, fixture)
+        expected = sum(counts[split] for split in milestone_splits(milestone))
+        validate_authorization(
+            protocol,
+            protocol_hash,
+            authorization,
+            fixture=fixture,
+            expected_graphs=expected,
+        )
+        if fixture:
+            protocol = json.loads(json.dumps(protocol))
+            protocol["_fixture"] = True
+        plan = match_dataset_slots(protocol, fixture=fixture)
+        constructed = materialize_constructive_instances(
+            protocol,
+            milestone=milestone,
+            fixture=fixture,
+            matching=plan,
+            prior_structures=prior_structures,
+        )
+        instances = list(constructed.instances)
+        rejections = list(constructed.rejections)
+        inputs, targets = _build_arrays(instances)
+        manifest = _manifest(
+            protocol,
+            protocol_hash,
+            instances,
+            inputs,
+            targets,
+            rejections,
+            generated_at,
+            milestone=milestone,
+            matching=plan.evidence(),
+            slot_spec_hash=constructed.slot_spec_sha256,
+        )
+    else:
+        if milestone != "D3":
+            raise DatasetGenerationError(
+                "staged milestones require constructive matching to be enabled"
+            )
+        validate_authorization(protocol, protocol_hash, authorization, fixture=fixture)
+        if fixture:
+            protocol = json.loads(json.dumps(protocol))
+            protocol["_fixture"] = True
+        instances, rejections = generate_instances(protocol, fixture=fixture)
+        inputs, targets = _build_arrays(instances)
+        manifest = _manifest(
+            protocol,
+            protocol_hash,
+            instances,
+            inputs,
+            targets,
+            rejections,
+            generated_at,
+        )
     if write:
         destination = Path(output_dir)
         names = ("inputs.npz", "targets.npz", "manifest.json")
