@@ -4,6 +4,7 @@ Generated 2026-11-30. Cache directories and .git are omitted. External skills
 outside the repository are not part of this tree.
 
     neural-extrapolate/
+    |-- .gitattributes
     |-- .gitignore
     |-- AGENTS.md
     |-- README.md
