@@ -1,0 +1,148 @@
+{
+  "status": "NO-GO",
+  "phase": "Phase 1A formal dataset generation preflight",
+  "decision_reason": "The approved protocol's exact-duplicate and cross-split isomorphism policy makes the required dataset unbuildable: the required path and cycle allocations exceed the number of distinct path/cycle structures available under the configured node-size range.",
+  "build_attempted": false,
+  "dataset_generated": false,
+  "source_commit": "add8669bcb719238ea5c61c83b61ee4f146fc23d",
+  "source_commit_verified": true,
+  "worktree_clean_at_preflight": true,
+  "protocol": {
+    "id": "neural-extrapolate-phase1a",
+    "version": "0.2.0",
+    "path": "configs/phase1a/proposed_protocol.json",
+    "sha256": "c75b5b68a4a7e990ab56c71f6f1db803ab034ff08fb133dba4c12823b3a2c1c2"
+  },
+  "authorization": {
+    "path": "authorization/phase1a_dataset_generation.json",
+    "id": "phase1a-dataset-generation-20261130-add8669",
+    "validated_by": "src.data.phase1a.validate_authorization",
+    "validated": true
+  },
+  "phase0": {
+    "instance_count": 38,
+    "dataset_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "artifacts_sha256": {
+      "configs/phase0_protocol.json": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+      "results/phase0/pilot/inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "results/phase0/pilot/targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979",
+      "results/phase0/pilot/manifest.json": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+      "results/phase0/pilot/metrics.json": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+      "results/phase0/pilot/run_manifest.json": "ed2b14954ad9a5bddb2c32629ef39ca42c7ef1ae4844e61ea803cf35e274ac74"
+    }
+  },
+  "output_directories": {
+    "data/phase1a/v0": "absent",
+    "results/phase1a": "created for preflight evidence only; no dataset artifacts"
+  },
+  "verification": {
+    "pytest": {
+      "command": "python -m pytest -q",
+      "result": "63 passed",
+      "seconds": 5.13
+    },
+    "ruff": {
+      "command": "python -m ruff check src tests experiments",
+      "result": "All checks passed!"
+    },
+    "mypy": {
+      "command": "python -m mypy src tests --explicit-package-bases",
+      "result": "Success: no issues found in 34 source files"
+    }
+  },
+  "environment": {
+    "python": "3.13.15",
+    "numpy": "2.5.2",
+    "networkx": "3.6.1",
+    "torch": "2.11.0+cu128",
+    "platform": "Windows-11-10.0.22621-SP0"
+  },
+  "dataset_counts": {
+    "tiny": 12,
+    "train": 240,
+    "train optimization": 192,
+    "train internal_tune": 48,
+    "validation_iid": 120,
+    "development_diagnostic": 120,
+    "total": 492
+  },
+  "family_allocations": {
+    "tiny": {
+      "path": 1,
+      "cycle": 1,
+      "tree": 1,
+      "grid": 1,
+      "erdos_renyi": 0,
+      "barabasi_albert": 0,
+      "watts_strogatz": 0,
+      "disconnected": 2,
+      "isolated": 2,
+      "tie": 2,
+      "directed_dag": 2
+    },
+    "train": {
+      "path": 18,
+      "cycle": 18,
+      "tree": 18,
+      "grid": 18,
+      "erdos_renyi": 18,
+      "barabasi_albert": 17,
+      "watts_strogatz": 17,
+      "disconnected": 41,
+      "isolated": 41,
+      "tie": 17,
+      "directed_dag": 17
+    },
+    "validation_iid": {
+      "path": 9,
+      "cycle": 9,
+      "tree": 9,
+      "grid": 9,
+      "erdos_renyi": 9,
+      "barabasi_albert": 9,
+      "watts_strogatz": 9,
+      "disconnected": 21,
+      "isolated": 20,
+      "tie": 8,
+      "directed_dag": 8
+    },
+    "development_diagnostic": {
+      "path": 15,
+      "cycle": 15,
+      "tree": 15,
+      "grid": 15,
+      "disconnected": 15,
+      "isolated": 15,
+      "tie": 15,
+      "directed_dag": 15
+    }
+  },
+  "feasibility_blocker": {
+    "policy": "Global exact-duplicate detection and zero cross-split isomorphism under configs/phase1a/proposed_protocol.json dataset.audit.",
+    "graph_fact": "The path and cycle generators are determined solely by n (up to isomorphism); tiny permits n=4..8 and the other splits permit n=8..32.",
+    "available_distinct_structures_per_family": 29,
+    "required_graphs_per_family": {
+      "path": 43,
+      "cycle": 43
+    },
+    "shortfall_per_family": 14,
+    "pigeonhole": "43 required > 29 available for each of path and cycle; duplicate rejection cannot be relaxed without a protocol change.",
+    "required_resolution": "A separately reviewed protocol revision and new authorization; not performed in this run."
+  },
+  "dataset": null,
+  "exact_control_results": null,
+  "duplicate_audit_results": null,
+  "reproducibility_results": null,
+  "generation_resources": null,
+  "counters": {
+    "accepted_formal_phase1a_datasets": 0,
+    "formal_phase1a_datasets_generated": 0,
+    "training_runs": 0,
+    "optimizer_steps": 0,
+    "gpu_experiments": 0,
+    "neural_iid_evaluations": 0,
+    "neural_development_diagnostic_evaluations": 0,
+    "ood_accesses": 0
+  },
+  "claim_boundary": "No formal Phase 1A dataset, neural checkpoint, neural evaluation, predictor fit, or OOD access was produced. The preflight stopped before generation because the approved protocol is internally infeasible."
+}

@@ -1,0 +1,24 @@
+{
+  "authorization_id": "phase1a-dataset-generation-20261130-add8669",
+  "decision": "GO for formal Phase 1A dataset generation and symbolic dataset verification",
+  "approved_by": "Human researcher (explicit Phase 1A formal dataset-generation authorization in session)",
+  "approval_reference": "Phase 1A Formal Dataset Generation Authorization",
+  "approval_date": "2026-11-30",
+  "source_commit": "add8669bcb719238ea5c61c83b61ee4f146fc23d",
+  "protocol_id": "neural-extrapolate-phase1a",
+  "protocol_version": "0.2.0",
+  "protocol_sha256": "c75b5b68a4a7e990ab56c71f6f1db803ab034ff08fb133dba4c12823b3a2c1c2",
+  "stages": [
+    "dataset_generation"
+  ],
+  "human_approved": true,
+  "execution_approval_recorded": true,
+  "dataset_generation": true,
+  "dataset_total_graphs": 492,
+  "authorized_dataset_builds": 1,
+  "training": false,
+  "gpu_authorized": false,
+  "ood_generation": false,
+  "ood_evaluation": false,
+  "scope": "Formal Phase 1A dataset generation and symbolic correctness/integrity verification only. No neural training, optimizer steps, GPU, neural IID or diagnostic evaluation, predictor fitting, OOD access, hyperparameter search, architecture change, or remote push."
+}
