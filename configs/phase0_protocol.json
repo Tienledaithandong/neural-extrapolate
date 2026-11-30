@@ -1,0 +1,314 @@
+{
+  "protocol_id": "neural-extrapolate-phase0",
+  "version": "1.0.0",
+  "frozen_at": "2026-11-30",
+  "status": "frozen-before-execution",
+  "authorization": {
+    "scope": "Phase 0 CPU-only reference validation, pilot dataset construction, and engineering smoke test",
+    "human_authorized": true,
+    "authorization_note": "Human researcher approved proceeding with Phase 0 using relevant available skills.",
+    "training_authorized": false,
+    "phase1_authorized": false
+  },
+  "research_question": "Can extrapolation failure of recurrent graph neural algorithmic reasoners be predicted by separating computational depth, local transition error, and graph topology?",
+  "phase0_claim_boundary": "This pilot tests infrastructure and exact references only. It does not test the research hypothesis or establish neural extrapolation behaviour.",
+  "algorithm_semantics": {
+    "bfs": "Synchronous level expansion; distances are unweighted; num_steps includes the terminal empty-frontier expansion; depth is the maximum finite distance.",
+    "bellman_ford": "Synchronous Jacobi relaxation with strictly positive integer weights; num_steps includes the terminal no-change round; depth is the number of productive relaxation rounds.",
+    "unreachable": "distance = +infinity, reachable = false, selected predecessor = -1, valid predecessor set empty",
+    "predecessor_certificate": "All valid predecessors are stored; selected predecessor is the smallest node id and is not claimed to be permutation-equivariant."
+  },
+  "master_seed": 20261130,
+  "pilot": {
+    "dataset_id": "phase0-pilot-v1",
+    "expected_instances": 38,
+    "max_nodes": 64,
+    "max_weight": 5,
+    "families": [
+      {
+        "name": "path",
+        "kind": "path",
+        "sizes": [
+          8,
+          16,
+          32,
+          64
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "cycle",
+        "kind": "cycle",
+        "sizes": [
+          8,
+          16,
+          32,
+          64
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "tree",
+        "kind": "tree",
+        "sizes": [
+          8,
+          16,
+          32,
+          64
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "grid",
+        "kind": "grid",
+        "shapes": [
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "erdos_renyi",
+        "kind": "erdos_renyi",
+        "specs": [
+          {
+            "n": 16,
+            "p": 0.25
+          },
+          {
+            "n": 32,
+            "p": 0.12
+          },
+          {
+            "n": 64,
+            "p": 0.06
+          },
+          {
+            "n": 32,
+            "p": 0.35
+          }
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "barabasi_albert",
+        "kind": "barabasi_albert",
+        "specs": [
+          {
+            "n": 16,
+            "m": 2
+          },
+          {
+            "n": 32,
+            "m": 2
+          },
+          {
+            "n": 64,
+            "m": 2
+          },
+          {
+            "n": 64,
+            "m": 3
+          }
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "watts_strogatz",
+        "kind": "watts_strogatz",
+        "specs": [
+          {
+            "n": 16,
+            "k": 4,
+            "p": 0.1
+          },
+          {
+            "n": 32,
+            "k": 4,
+            "p": 0.1
+          },
+          {
+            "n": 64,
+            "k": 4,
+            "p": 0.1
+          },
+          {
+            "n": 64,
+            "k": 6,
+            "p": 0.2
+          }
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "disconnected",
+        "kind": "disconnected",
+        "sizes": [
+          16,
+          32,
+          64
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "isolated",
+        "kind": "isolated",
+        "sizes": [
+          16,
+          32
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      },
+      {
+        "name": "tie",
+        "kind": "tie",
+        "sizes": [
+          6,
+          8
+        ],
+        "source": "zero",
+        "directed": false,
+        "weights": {
+          "min": 1,
+          "max": 1
+        }
+      },
+      {
+        "name": "directed_dag",
+        "kind": "directed_dag",
+        "sizes": [
+          16,
+          32,
+          64
+        ],
+        "source": "zero",
+        "directed": true,
+        "weights": {
+          "min": 1,
+          "max": 5
+        }
+      }
+    ]
+  },
+  "split_policy": {
+    "pilot": {
+      "name": "pilot",
+      "seed": 20261130,
+      "used_for": "engineering_validation",
+      "model_selection": false
+    },
+    "reserved_future_splits": {
+      "train": {
+        "seed": 20261131,
+        "generated": false
+      },
+      "validation": {
+        "seed": 20261132,
+        "generated": false
+      },
+      "ood_test": {
+        "seed": 20261133,
+        "generated": false,
+        "opened": false
+      }
+    },
+    "leakage_rule": "Future train, validation, and OOD test generators must use disjoint seeds; exact duplicate structures are rejected. Isomorphism groups must be reported before any split is used."
+  },
+  "independent_reference": {
+    "library": "networkx 3.6.1",
+    "bfs": "single_source_shortest_path_length",
+    "bellman_ford": "single_source_bellman_ford_path_length"
+  },
+  "gates": {
+    "decision_rule": "GO only if every gate passes; otherwise NO-GO. Thresholds are frozen and may not be changed after execution.",
+    "algorithm_exactness": {
+      "max_distance_mismatches": 0,
+      "max_reachability_mismatches": 0,
+      "max_convergence_failures": 0
+    },
+    "predecessor_integrity": {
+      "max_violations": 0
+    },
+    "permutation_equivariance": {
+      "max_distance_mismatches": 0,
+      "max_predecessor_set_mismatches": 0
+    },
+    "determinism": {
+      "max_rebuild_mismatches": 0
+    },
+    "dataset_integrity": {
+      "expected_instances": 38,
+      "max_exact_duplicate_instances": 0,
+      "require_isomorphism_audit": true,
+      "require_input_target_key_separation": true
+    },
+    "resources": {
+      "max_wall_seconds": 120,
+      "max_python_trace_peak_bytes": 268435456
+    },
+    "claim_boundary": {
+      "pilot_only": true,
+      "no_model_training": true,
+      "phase1_requires_new_authorization": true
+    }
+  }
+}

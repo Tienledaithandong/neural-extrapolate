@@ -93,6 +93,25 @@ Reason: The package is absent, and the checkpoint forbids unapproved installs.
 
 Status: active.
 
+## D-008 - Authorize Phase 0 pilot using relevant available skills
+
+Date: 2026-11-30
+
+Decision: Proceed with Phase 0 CPU-only reference validation, deterministic
+pilot generation, and an engineering smoke test. Use the existing project
+governance skills plus reviewed methodology from the downloaded skill
+collections. The frozen protocol is configs/phase0_protocol.json, SHA-256
+049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569.
+
+Reason: The human researcher authorized proceeding with Phase 0 using the
+skills available and needed for it.
+
+Boundaries: no model construction, no training, no Phase 1 evaluation, no
+opening of the reserved OOD-test split, and no remote push. Downloaded
+third-party skills are read as methodology; their scripts are not executed.
+
+Status: active.
+
 ## Deviation template
 
 - ID and date:
