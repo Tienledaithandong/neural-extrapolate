@@ -8,11 +8,11 @@ adjacency matrix. All arrays are canonicalised by source, then target.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
-from functools import cached_property
 import hashlib
 import json
-from typing import Iterable, Sequence
+from collections.abc import Iterable, Sequence
+from dataclasses import dataclass
+from functools import cached_property
 
 import networkx as nx
 import numpy as np
@@ -28,9 +28,10 @@ def _positive_integer_weights(weights: np.ndarray) -> np.ndarray:
     weights = np.asarray(weights)
     if np.issubdtype(weights.dtype, np.bool_):
         raise ValueError("edge weights must be positive integers, not booleans")
-    if not np.issubdtype(weights.dtype, np.integer):
-        if not np.all(np.isfinite(weights)) or not np.all(weights == np.floor(weights)):
-            raise ValueError("edge weights must be positive integers")
+    if not np.issubdtype(weights.dtype, np.integer) and (
+        not np.all(np.isfinite(weights)) or not np.all(weights == np.floor(weights))
+    ):
+        raise ValueError("edge weights must be positive integers")
     weights = weights.astype(np.int64, copy=False)
     if np.any(weights <= 0):
         raise ValueError("edge weights must be strictly positive")
@@ -57,7 +58,7 @@ class CSR:
         sources: np.ndarray,
         targets: np.ndarray,
         weights: np.ndarray,
-    ) -> "CSR":
+    ) -> CSR:
         counts = np.bincount(sources, minlength=num_nodes).astype(np.int64)
         indptr = np.empty(num_nodes + 1, dtype=np.int64)
         indptr[0] = 0
@@ -145,21 +146,22 @@ class SparseGraph:
         cls,
         num_nodes: int,
         edges: Iterable[Sequence[int]],
-        weights: int | Sequence[int] | None = None,
+        weights: float | Sequence[int] | np.ndarray | None = None,
         directed: bool = False,
-    ) -> "SparseGraph":
+    ) -> SparseGraph:
         """Build a graph from edges, adding reverse arcs when undirected."""
         edge_list = [(int(u), int(v)) for u, v in edges]
         if not edge_list:
             weight_values: list[int] = []
         elif weights is None:
             weight_values = [1] * len(edge_list)
-        elif np.isscalar(weights):
-            weight_values = [weights] * len(edge_list)
         else:
-            weight_values = list(weights)
-            if len(weight_values) != len(edge_list):
+            raw = np.asarray(weights)
+            if raw.ndim == 0:
+                raw = np.full(len(edge_list), raw.item())
+            elif raw.shape != (len(edge_list),):
                 raise ValueError("one weight is required per input edge")
+            weight_values = _positive_integer_weights(raw).tolist()
 
         arcs: list[tuple[int, int, int]] = []
         for edge, weight in zip(edge_list, weight_values):
@@ -178,7 +180,7 @@ class SparseGraph:
         )
 
     @classmethod
-    def from_networkx(cls, graph: nx.Graph, weight: str = "weight") -> "SparseGraph":
+    def from_networkx(cls, graph: nx.Graph, weight: str = "weight") -> SparseGraph:
         if set(graph.nodes) != set(range(graph.number_of_nodes())):
             raise ValueError("NetworkX nodes must be labelled 0 .. n-1")
         edges: list[tuple[int, int]] = []
@@ -243,14 +245,14 @@ class SparseGraph:
         encoded = json.dumps(payload, separators=(",", ":"), sort_keys=True).encode("utf-8")
         return hashlib.sha256(encoded).hexdigest()
 
-    def permuted(self, permutation: Sequence[int]) -> "SparseGraph":
+    def permuted(self, permutation: Sequence[int] | np.ndarray) -> SparseGraph:
         """Relabel nodes by permutation[old] = new."""
-        permutation = np.asarray(permutation, dtype=np.int64)
-        if permutation.shape != (self.num_nodes,):
+        labels = np.asarray(permutation, dtype=np.int64)
+        if labels.shape != (self.num_nodes,):
             raise ValueError("permutation must have one entry per node")
-        if not np.array_equal(np.sort(permutation), np.arange(self.num_nodes)):
+        if not np.array_equal(np.sort(labels), np.arange(self.num_nodes)):
             raise ValueError("permutation must be a bijection on [0, num_nodes)")
-        new_edges = permutation[self.edge_index]
+        new_edges = labels[self.edge_index]
         return SparseGraph(
             num_nodes=self.num_nodes,
             edge_index=new_edges,

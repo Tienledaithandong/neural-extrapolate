@@ -5,10 +5,10 @@ Algorithmic Reasoning.
 
 ## Current status
 
-Environment setup is complete for human review. Phase 0 execution is BLOCKED.
-There is an unvalidated scaffold for exact reference algorithms, but no pilot
-dataset, smoke test, model, training run, or result. Do not cite the scaffold as
-evidence.
+The Phase 0 CPU-only pilot is authorized and implemented against a frozen
+protocol. Deterministic tests cover the exact references, generators, and
+dataset serialization. The formal smoke run and its gate decision are not yet
+recorded; do not claim Phase 0 passed until they are.
 
 Read order:
 

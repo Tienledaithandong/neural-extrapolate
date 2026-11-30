@@ -1,1 +1,1 @@
-"""Algorithmic checks, independent references, and permutation audits."""
+"""Independent references, exactness checks, and permutation audits."""

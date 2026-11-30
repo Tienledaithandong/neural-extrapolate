@@ -6,8 +6,8 @@ from .graph import CSR, SparseGraph
 from .states import AlgorithmState, ConvergenceInfo, ShortestPathResult
 
 __all__ = [
-    "AlgorithmState",
     "CSR",
+    "AlgorithmState",
     "ConvergenceInfo",
     "ShortestPathResult",
     "SparseGraph",

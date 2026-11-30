@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass
-from typing import Sequence
 
 import numpy as np
 
@@ -169,7 +169,7 @@ def validate_predecessor_sets(
         if valid.size == 0:
             errors.append(f"reachable node {v} has no valid predecessor")
             continue
-        if predecessors[v] not in set(int(x) for x in valid):
+        if predecessors[v] not in {int(x) for x in valid}:
             errors.append(f"selected predecessor of {v} is not valid")
         if predecessors[v] != int(np.min(valid)):
             errors.append(f"selected predecessor of {v} is not the canonical minimum")

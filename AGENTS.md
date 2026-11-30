@@ -5,12 +5,14 @@ details live in docs/AGENT_WORKFLOW.md, docs/RESEARCH_GOVERNANCE.md,
 docs/SKILL_REGISTRY.md, and .dsh/skills/. Do not duplicate conflicting rules
 in CLAUDE.md. Claude Code is not the active harness for this project.
 
-## Current status: environment setup only
+## Current status: Phase 0 pilot authorized, smoke pending
 
-Phase 0 execution is BLOCKED pending explicit human review. The repository
-contains an unvalidated scaffold for exact algorithms. No pilot dataset, smoke
-test, neural model, model training, or Phase 1 experiment has been executed.
-Do not present scaffold code as evidence of correctness.
+The human researcher authorized the Phase 0 CPU-only pilot. The protocol is
+frozen at configs/phase0_protocol.json (SHA-256
+049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569). The
+exact-reference implementation has deterministic tests, but the frozen smoke
+run and its gate decision are not yet recorded. Do not claim Phase 0 passed
+until results/phase0/pilot/metrics.json exists and is reviewed.
 
 ## Instruction precedence
 
