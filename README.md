@@ -78,9 +78,11 @@ permutation-equivariant.
 | Implementation | controls, builder, untrained model, losses, metrics, training infrastructure, checkpoint evaluation CLI, tests |
 | OOD | reserved seed 20261133 ungenerated and closed |
 
-The proposed protocol is `configs/phase1a/proposed_protocol.json`. Its hash
-and the authorization block are recorded in
-`docs/phase1a/PREREGISTRATION.md`. The hash is not authorization.
+The proposed protocol is `configs/phase1a/proposed_protocol_v0.3.0.json`
+(PA-002 capacity amendment; SHA-256
+`dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714`). The
+v0.2.0 file, its hash, and its NO-GO evidence are preserved. See
+`docs/phase1a/PA002_CAPACITY_AMENDMENT.md`. The hash is not authorization.
 
 ## Reproduce Phase 0
 
@@ -89,7 +91,7 @@ pytest 9.1.1, and Python 3.13:
 
     python -m pytest -q
     python -m ruff check src tests experiments
-    python -m mypy --explicit-package-bases src
+    python -m mypy src
     python experiments/run_phase0_smoke.py --output results/phase0/pilot-rebuild
 
 The smoke command refuses a non-empty output directory and refuses any protocol
@@ -137,8 +139,9 @@ Full tree: docs/REPOSITORY_TREE.md.
 
 ## Next action
 
-Human review of the amended Phase 1A packet and its v0.2.0 protocol hash. Code
-and CPU-only tests are implemented; the next scientific step is a separate
-explicit execution authorization naming the approved hash, dataset build, and
-run budget. Training is not authorized by this implementation commit, and the
-OOD-test split remains closed.
+Human review of PA-002 and the v0.3.0 protocol hash. Code, CPU capacity
+preflight, and CPU-only tests are implemented; formal generation remains
+NO-GO. The next scientific step is a separate explicit execution
+authorization naming the approved hash, dataset build, and run budget.
+Training is not authorized by this checkpoint, and the OOD-test split remains
+closed.

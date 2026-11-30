@@ -1,0 +1,663 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "accepted": 1,
+      "actual_depth_max": 4,
+      "actual_depth_min": 4,
+      "distinct": 1,
+      "family": "path",
+      "n_max": 8,
+      "n_min": 8,
+      "probe_seed": 990001,
+      "rejections": {},
+      "requested": 1,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 1,
+      "actual_depth_max": 4,
+      "actual_depth_min": 4,
+      "distinct": 1,
+      "family": "cycle",
+      "n_max": 8,
+      "n_min": 8,
+      "probe_seed": 990018,
+      "rejections": {},
+      "requested": 1,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 1,
+      "actual_depth_max": 2,
+      "actual_depth_min": 2,
+      "distinct": 1,
+      "family": "tree",
+      "n_max": 5,
+      "n_min": 5,
+      "probe_seed": 990035,
+      "rejections": {},
+      "requested": 1,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 1,
+      "actual_depth_max": 2,
+      "actual_depth_min": 2,
+      "distinct": 1,
+      "family": "grid",
+      "n_max": 4,
+      "n_min": 4,
+      "probe_seed": 990052,
+      "rejections": {},
+      "requested": 1,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 2,
+      "actual_depth_max": 1,
+      "actual_depth_min": 1,
+      "distinct": 2,
+      "family": "disconnected",
+      "n_max": 8,
+      "n_min": 7,
+      "probe_seed": 990069,
+      "rejections": {},
+      "requested": 2,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 2,
+      "actual_depth_max": 3,
+      "actual_depth_min": 0,
+      "distinct": 2,
+      "family": "isolated",
+      "n_max": 7,
+      "n_min": 6,
+      "probe_seed": 990086,
+      "rejections": {},
+      "requested": 2,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 2,
+      "actual_depth_max": 2,
+      "actual_depth_min": 2,
+      "distinct": 2,
+      "family": "tie",
+      "n_max": 7,
+      "n_min": 4,
+      "probe_seed": 990103,
+      "rejections": {
+        "exact_structure_duplicate": 2
+      },
+      "requested": 2,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 2,
+      "actual_depth_max": 1,
+      "actual_depth_min": 1,
+      "distinct": 2,
+      "family": "directed_dag",
+      "n_max": 8,
+      "n_min": 7,
+      "probe_seed": 990120,
+      "rejections": {
+        "exact_structure_duplicate": 2
+      },
+      "requested": 2,
+      "split": "tiny",
+      "status": "PASS"
+    },
+    {
+      "accepted": 4,
+      "actual_depth_max": 8,
+      "actual_depth_min": 4,
+      "distinct": 4,
+      "family": "path",
+      "n_max": 17,
+      "n_min": 8,
+      "probe_seed": 990137,
+      "rejections": {
+        "exact_structure_duplicate": 3,
+        "source_depth_unavailable": 4
+      },
+      "requested": 4,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 4,
+      "actual_depth_max": 7,
+      "actual_depth_min": 5,
+      "distinct": 4,
+      "family": "cycle",
+      "n_max": 15,
+      "n_min": 10,
+      "probe_seed": 990154,
+      "rejections": {
+        "exact_structure_duplicate": 1
+      },
+      "requested": 4,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 39,
+      "actual_depth_max": 8,
+      "actual_depth_min": 3,
+      "distinct": 39,
+      "family": "tree",
+      "n_max": 32,
+      "n_min": 8,
+      "probe_seed": 990171,
+      "rejections": {},
+      "requested": 39,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 13,
+      "actual_depth_max": 7,
+      "actual_depth_min": 3,
+      "distinct": 13,
+      "family": "grid",
+      "n_max": 27,
+      "n_min": 12,
+      "probe_seed": 990188,
+      "rejections": {
+        "exact_structure_duplicate": 4,
+        "generator_rejected": 6,
+        "source_depth_unavailable": 1
+      },
+      "requested": 13,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 32,
+      "actual_depth_max": 8,
+      "actual_depth_min": 1,
+      "distinct": 32,
+      "family": "erdos_renyi",
+      "n_max": 32,
+      "n_min": 9,
+      "probe_seed": 990205,
+      "rejections": {},
+      "requested": 32,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 30,
+      "actual_depth_max": 7,
+      "actual_depth_min": 2,
+      "distinct": 30,
+      "family": "barabasi_albert",
+      "n_max": 30,
+      "n_min": 9,
+      "probe_seed": 990222,
+      "rejections": {},
+      "requested": 30,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 30,
+      "actual_depth_max": 8,
+      "actual_depth_min": 2,
+      "distinct": 30,
+      "family": "watts_strogatz",
+      "n_max": 32,
+      "n_min": 9,
+      "probe_seed": 990239,
+      "rejections": {},
+      "requested": 30,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 32,
+      "actual_depth_max": 8,
+      "actual_depth_min": 1,
+      "distinct": 32,
+      "family": "disconnected",
+      "n_max": 31,
+      "n_min": 10,
+      "probe_seed": 990256,
+      "rejections": {
+        "exact_structure_duplicate": 4,
+        "isomorphic_structure": 1
+      },
+      "requested": 32,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 8,
+      "actual_depth_max": 8,
+      "actual_depth_min": 3,
+      "distinct": 8,
+      "family": "isolated",
+      "n_max": 18,
+      "n_min": 8,
+      "probe_seed": 990273,
+      "rejections": {
+        "exact_structure_duplicate": 8,
+        "source_depth_unavailable": 32
+      },
+      "requested": 8,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 26,
+      "actual_depth_max": 8,
+      "actual_depth_min": 2,
+      "distinct": 26,
+      "family": "tie",
+      "n_max": 32,
+      "n_min": 9,
+      "probe_seed": 990290,
+      "rejections": {
+        "exact_structure_duplicate": 3
+      },
+      "requested": 26,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 22,
+      "actual_depth_max": 8,
+      "actual_depth_min": 1,
+      "distinct": 22,
+      "family": "directed_dag",
+      "n_max": 31,
+      "n_min": 8,
+      "probe_seed": 990307,
+      "rejections": {
+        "exact_structure_duplicate": 3
+      },
+      "requested": 22,
+      "split": "train",
+      "status": "PASS"
+    },
+    {
+      "accepted": 2,
+      "actual_depth_max": 4,
+      "actual_depth_min": 4,
+      "distinct": 2,
+      "family": "path",
+      "n_max": 9,
+      "n_min": 8,
+      "probe_seed": 990324,
+      "rejections": {
+        "source_depth_unavailable": 3
+      },
+      "requested": 2,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 2,
+      "actual_depth_max": 7,
+      "actual_depth_min": 5,
+      "distinct": 2,
+      "family": "cycle",
+      "n_max": 15,
+      "n_min": 10,
+      "probe_seed": 990341,
+      "rejections": {
+        "source_depth_unavailable": 4
+      },
+      "requested": 2,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 20,
+      "actual_depth_max": 8,
+      "actual_depth_min": 3,
+      "distinct": 20,
+      "family": "tree",
+      "n_max": 32,
+      "n_min": 8,
+      "probe_seed": 990358,
+      "rejections": {
+        "isomorphic_structure": 1
+      },
+      "requested": 20,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 6,
+      "actual_depth_max": 6,
+      "actual_depth_min": 3,
+      "distinct": 6,
+      "family": "grid",
+      "n_max": 30,
+      "n_min": 10,
+      "probe_seed": 990375,
+      "rejections": {
+        "exact_structure_duplicate": 1,
+        "generator_rejected": 2
+      },
+      "requested": 6,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 16,
+      "actual_depth_max": 7,
+      "actual_depth_min": 1,
+      "distinct": 16,
+      "family": "erdos_renyi",
+      "n_max": 32,
+      "n_min": 8,
+      "probe_seed": 990392,
+      "rejections": {},
+      "requested": 16,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 15,
+      "actual_depth_max": 8,
+      "actual_depth_min": 2,
+      "distinct": 15,
+      "family": "barabasi_albert",
+      "n_max": 31,
+      "n_min": 8,
+      "probe_seed": 990409,
+      "rejections": {},
+      "requested": 15,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 15,
+      "actual_depth_max": 7,
+      "actual_depth_min": 1,
+      "distinct": 15,
+      "family": "watts_strogatz",
+      "n_max": 29,
+      "n_min": 8,
+      "probe_seed": 990426,
+      "rejections": {
+        "source_depth_unavailable": 1
+      },
+      "requested": 15,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 16,
+      "actual_depth_max": 8,
+      "actual_depth_min": 1,
+      "distinct": 16,
+      "family": "disconnected",
+      "n_max": 29,
+      "n_min": 11,
+      "probe_seed": 990443,
+      "rejections": {
+        "exact_structure_duplicate": 2
+      },
+      "requested": 16,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 2,
+      "actual_depth_max": 8,
+      "actual_depth_min": 4,
+      "distinct": 2,
+      "family": "isolated",
+      "n_max": 17,
+      "n_min": 10,
+      "probe_seed": 990460,
+      "rejections": {
+        "source_depth_unavailable": 4
+      },
+      "requested": 2,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 13,
+      "actual_depth_max": 8,
+      "actual_depth_min": 2,
+      "distinct": 13,
+      "family": "tie",
+      "n_max": 29,
+      "n_min": 8,
+      "probe_seed": 990477,
+      "rejections": {},
+      "requested": 13,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 13,
+      "actual_depth_max": 8,
+      "actual_depth_min": 1,
+      "distinct": 13,
+      "family": "directed_dag",
+      "n_max": 32,
+      "n_min": 8,
+      "probe_seed": 990494,
+      "rejections": {},
+      "requested": 13,
+      "split": "validation_iid",
+      "status": "PASS"
+    },
+    {
+      "accepted": 8,
+      "actual_depth_max": 16,
+      "actual_depth_min": 10,
+      "distinct": 8,
+      "family": "path",
+      "n_max": 32,
+      "n_min": 17,
+      "probe_seed": 990511,
+      "rejections": {
+        "exact_structure_duplicate": 4
+      },
+      "requested": 8,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "accepted": 6,
+      "actual_depth_max": 16,
+      "actual_depth_min": 11,
+      "distinct": 6,
+      "family": "cycle",
+      "n_max": 32,
+      "n_min": 22,
+      "probe_seed": 990528,
+      "rejections": {},
+      "requested": 6,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "accepted": 24,
+      "actual_depth_max": 15,
+      "actual_depth_min": 9,
+      "distinct": 24,
+      "family": "tree",
+      "n_max": 32,
+      "n_min": 17,
+      "probe_seed": 990545,
+      "rejections": {
+        "source_depth_unavailable": 3
+      },
+      "requested": 24,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "accepted": 8,
+      "actual_depth_max": 14,
+      "actual_depth_min": 9,
+      "distinct": 8,
+      "family": "grid",
+      "n_max": 32,
+      "n_min": 24,
+      "probe_seed": 990562,
+      "rejections": {
+        "exact_structure_duplicate": 2,
+        "generator_rejected": 4,
+        "source_depth_unavailable": 2
+      },
+      "requested": 8,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "accepted": 22,
+      "actual_depth_max": 16,
+      "actual_depth_min": 9,
+      "distinct": 22,
+      "family": "disconnected",
+      "n_max": 32,
+      "n_min": 16,
+      "probe_seed": 990579,
+      "rejections": {
+        "exact_structure_duplicate": 4,
+        "isomorphic_structure": 1
+      },
+      "requested": 22,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "accepted": 8,
+      "actual_depth_max": 16,
+      "actual_depth_min": 9,
+      "distinct": 8,
+      "family": "isolated",
+      "n_max": 32,
+      "n_min": 14,
+      "probe_seed": 990596,
+      "rejections": {
+        "exact_structure_duplicate": 1
+      },
+      "requested": 8,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "accepted": 22,
+      "actual_depth_max": 16,
+      "actual_depth_min": 9,
+      "distinct": 22,
+      "family": "tie",
+      "n_max": 31,
+      "n_min": 12,
+      "probe_seed": 990613,
+      "rejections": {
+        "exact_structure_duplicate": 3
+      },
+      "requested": 22,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "accepted": 22,
+      "actual_depth_max": 16,
+      "actual_depth_min": 9,
+      "distinct": 22,
+      "family": "directed_dag",
+      "n_max": 32,
+      "n_min": 12,
+      "probe_seed": 990630,
+      "rejections": {},
+      "requested": 22,
+      "split": "development_diagnostic",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Per-family probes do not exercise global cross-family duplicate competition.",
+    "Path structures generated by tree probes are not rejected here; preflight handles deterministic structures only.",
+    "Passing a bounded probe is evidence, not proof, of formal generation success."
+  ],
+  "probe_scope": "Independent synthetic feasibility probes; one family/split at a time; no formal seed stream and no formal dataset artifact.",
+  "probe_seed_base": 990001,
+  "probe_seed_rule": "990001 + case_index * 17, where case_index follows split order tiny, train, validation_iid, development_diagnostic and family order in family_allocations.",
+  "protocol_sha256": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714",
+  "stress_cycle_diagnostic_8": {
+    "cases": [
+      {
+        "accepted": 8,
+        "depth_max": 16,
+        "depth_min": 9,
+        "distinct": 8,
+        "n_max": 32,
+        "n_min": 19,
+        "rejections": {},
+        "seed": 880001,
+        "status": "PASS"
+      },
+      {
+        "accepted": 6,
+        "failed_ordinal": 6,
+        "rejections": {
+          "exact_structure_duplicate": 103
+        },
+        "seed": 880998,
+        "status": "FAIL",
+        "target": 15
+      },
+      {
+        "accepted": 7,
+        "failed_ordinal": 7,
+        "rejections": {
+          "exact_structure_duplicate": 104
+        },
+        "seed": 881995,
+        "status": "FAIL",
+        "target": 16
+      },
+      {
+        "accepted": 8,
+        "depth_max": 16,
+        "depth_min": 11,
+        "distinct": 8,
+        "n_max": 32,
+        "n_min": 22,
+        "rejections": {
+          "exact_structure_duplicate": 2
+        },
+        "seed": 882992,
+        "status": "PASS"
+      },
+      {
+        "accepted": 7,
+        "failed_ordinal": 7,
+        "rejections": {
+          "exact_structure_duplicate": 100
+        },
+        "seed": 883989,
+        "status": "FAIL",
+        "target": 16
+      }
+    ],
+    "decision": "Do not allocate 8 diagnostic cycles; use 6 and reallocate 2 slots to tree.",
+    "failed": 3,
+    "passed": 2,
+    "reason": "Candidate diagnostic cycle quota of 8 was stress-tested because target-depth fallback can consume high-n cycle structures before later target ordinals.",
+    "seed_rule": "880001 + i * 997 for i=0..4"
+  },
+  "total_requested": 492
+}

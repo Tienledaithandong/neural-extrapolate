@@ -28,6 +28,12 @@ TRAIN_ROLE = "optimization"
 TUNE_ROLE = "internal_tune"
 MAX_FIXTURE_GRAPHS = 24
 REJECTION_LIMIT = 100
+DETERMINISTIC_FAMILIES = frozenset(
+    {"path", "cycle", "grid", "disconnected", "isolated", "tie", "directed_dag"}
+)
+STOCHASTIC_FAMILIES = frozenset(
+    {"tree", "erdos_renyi", "barabasi_albert", "watts_strogatz"}
+)
 
 
 class DatasetGenerationError(RuntimeError):
@@ -159,6 +165,33 @@ def _allocate_families(count: int, families: list[str], fixed: dict[str, int] | 
 
 def _family_allocation(protocol: dict[str, Any], split: str, count: int) -> dict[str, int]:
     families = _families(protocol, split)
+    declared = protocol["dataset"].get("family_allocations")
+    if declared is not None:
+        if set(declared) != set(SPLIT_NAMES):
+            raise DatasetGenerationError("family_allocations must name every split exactly once")
+        declared_split = declared[split]
+        if not isinstance(declared_split, dict):
+            raise DatasetGenerationError(f"family_allocations[{split}] must be a mapping")
+        unknown = sorted(
+            name
+            for name, value in declared_split.items()
+            if name not in families and int(value) != 0
+        )
+        if unknown:
+            raise DatasetGenerationError(
+                f"family_allocations[{split}] names families outside the split: {unknown}"
+            )
+        allocation = {family: int(declared_split.get(family, 0)) for family in families}
+        if any(value < 0 for value in allocation.values()):
+            raise DatasetGenerationError(f"family_allocations[{split}] has a negative count")
+        total = sum(allocation.values())
+        if total != count:
+            if protocol.get("_fixture"):
+                return _allocate_families(count, families)
+            raise DatasetGenerationError(
+                f"family_allocations[{split}] totals {total}, expected {count}"
+            )
+        return allocation
     if split == "tiny" and count >= 12:
         fixed = {
             "isolated": 2,
@@ -210,6 +243,20 @@ def _grid_size(n: int, rng: np.random.Generator) -> tuple[int, int] | None:
     return pairs[int(rng.integers(0, len(pairs)))]
 
 
+def _grid_graph(n: int, rows: int, cols: int) -> SparseGraph:
+    if rows * cols != n or rows < 2 or cols < 2:
+        raise DatasetGenerationError("invalid grid dimensions")
+    edges = []
+    for row in range(rows):
+        for col in range(cols):
+            node = row * cols + col
+            if col + 1 < cols:
+                edges.append((node, node + 1))
+            if row + 1 < rows:
+                edges.append((node, node + cols))
+    return _from_edges(n, edges)
+
+
 def _make_graph(family: str, n: int, target: int, rng: np.random.Generator) -> SparseGraph | None:
     if family == "path":
         return _from_edges(n, [(i, i + 1) for i in range(n - 1)])
@@ -225,15 +272,7 @@ def _make_graph(family: str, n: int, target: int, rng: np.random.Generator) -> S
         if size is None:
             return None
         rows, cols = size
-        edges = []
-        for row in range(rows):
-            for col in range(cols):
-                node = row * cols + col
-                if col + 1 < cols:
-                    edges.append((node, node + 1))
-                if row + 1 < rows:
-                    edges.append((node, node + cols))
-        return _from_edges(n, edges)
+        return _grid_graph(n, rows, cols)
     if family == "erdos_renyi":
         p = float(rng.uniform(0.04, 0.22))
         seed = int(rng.integers(0, np.iinfo(np.int32).max))
@@ -335,6 +374,352 @@ def _is_duplicate(
 def _register(graph: SparseGraph, known_hashes: set[str], known_by_key: dict[tuple[bool, int], list[nx.Graph]]) -> None:
     known_hashes.add(graph.structure_hash())
     known_by_key.setdefault((graph.directed, graph.num_nodes), []).append(graph.to_networkx())
+
+
+@dataclass
+class _StructureRecord:
+    family: str
+    graph: SparseGraph
+    targets: set[int] = field(default_factory=set)
+
+
+def _capacity_target_values(
+    protocol: dict[str, Any], allocations: dict[str, dict[str, int]], family: str
+) -> list[int]:
+    values: set[int] = set()
+    for split in SPLIT_NAMES:
+        if allocations[split].get(family, 0) <= 0:
+            continue
+        spec = protocol["dataset"][split]
+        low, high = int(spec["depth_min"]), int(spec["depth_max"])
+        values.update(range(low, high + 1))
+    return sorted(values)
+
+
+def _deterministic_records(
+    protocol: dict[str, Any], allocations: dict[str, dict[str, int]]
+) -> list[_StructureRecord]:
+    dataset = protocol["dataset"]
+    max_nodes = int(dataset["max_nodes"])
+    n_values: set[int] = set()
+    for split in SPLIT_NAMES:
+        if not any(value > 0 for value in allocations[split].values()):
+            continue
+        spec = dataset[split]
+        low, high = int(spec["n_min"]), int(spec["n_max"])
+        n_values.update(range(low, min(high, max_nodes) + 1))
+    records: list[_StructureRecord] = []
+    by_family: dict[tuple[str, bool, int], list[_StructureRecord]] = defaultdict(list)
+    seen_by_family: dict[str, set[str]] = defaultdict(set)
+    for family in sorted(DETERMINISTIC_FAMILIES):
+        if not any(allocations[split].get(family, 0) > 0 for split in SPLIT_NAMES):
+            continue
+        targets = _capacity_target_values(protocol, allocations, family)
+        target_specific = family in {"disconnected", "tie", "directed_dag"}
+        seen_hashes = seen_by_family[family]
+        for n in sorted(n_values):
+            candidates: list[tuple[int, SparseGraph]] = []
+            if family == "grid":
+                for rows in range(2, int(np.sqrt(n)) + 1):
+                    if n % rows == 0 and n // rows >= 2:
+                        candidates.append((0, _grid_graph(n, rows, n // rows)))
+            else:
+                for target in targets if target_specific else [0]:
+                    try:
+                        graph = _make_graph(
+                            family, n, target, np.random.default_rng(0)
+                        )
+                    except DatasetGenerationError:
+                        continue
+                    if graph is not None:
+                        candidates.append((target, graph))
+            for target, graph in candidates:
+                digest = graph.structure_hash()
+                if digest in seen_hashes:
+                    continue
+                candidate = graph.to_networkx()
+                existing: _StructureRecord | None = None
+                for record in by_family[(family, graph.directed, n)]:
+                    if nx.is_isomorphic(record.graph.to_networkx(), candidate):
+                        existing = record
+                        break
+                if existing is not None:
+                    if target_specific:
+                        existing.targets.add(target)
+                    seen_hashes.add(digest)
+                    continue
+                record = _StructureRecord(family=family, graph=graph)
+                if target_specific:
+                    record.targets.add(target)
+                records.append(record)
+                by_family[(family, graph.directed, n)].append(record)
+                seen_hashes.add(digest)
+    return records
+
+
+def _source_profile(graph: SparseGraph) -> list[tuple[int, int, bool, bool]]:
+    profile: list[tuple[int, int, bool, bool]] = []
+    for source in range(graph.num_nodes):
+        result = run_bfs(graph, source)
+        outgoing = graph.out_csr.indptr[source] != graph.out_csr.indptr[source + 1]
+        profile.append(
+            (source, int(result.convergence.depth), bool(result.reachable.all()), outgoing)
+        )
+    return profile
+
+
+def _allowed_structures(
+    protocol: dict[str, Any],
+    split: str,
+    family: str,
+    records: list[_StructureRecord],
+    profile_cache: dict[str, list[tuple[int, int, bool, bool]]],
+) -> set[int]:
+    spec = protocol["dataset"][split]
+    low_n, high_n = int(spec["n_min"]), int(spec["n_max"])
+    low_d, high_d = int(spec["depth_min"]), int(spec["depth_max"])
+    require_outgoing = bool(spec.get("source_outgoing_required", False))
+    require_unreachable = family in {"disconnected", "isolated"}
+    target_specific = family in {"disconnected", "tie", "directed_dag"}
+    allowed: set[int] = set()
+    for index, record in enumerate(records):
+        graph = record.graph
+        if not (low_n <= graph.num_nodes <= high_n):
+            continue
+        if target_specific and not (record.targets & set(range(low_d, high_d + 1))):
+            continue
+        depths = profile_cache.setdefault(graph.structure_hash(), _source_profile(graph))
+        for _, depth, all_reachable, outgoing in depths:
+            if require_outgoing and not outgoing:
+                continue
+            if require_unreachable and all_reachable:
+                continue
+            if low_d <= depth <= high_d:
+                allowed.add(index)
+                break
+        if (
+            split == "tiny"
+            and family == "isolated"
+            and any(depth == 0 and not outgoing for _, depth, _, outgoing in depths)
+        ):
+            allowed.add(index)
+    return allowed
+
+
+def _maximum_matching(adjacency: list[list[int]], right_size: int) -> tuple[int, list[int]]:
+    pair_u = [-1] * len(adjacency)
+    pair_v = [-1] * right_size
+
+    def augment(slot: int, seen: list[bool]) -> bool:
+        for structure in adjacency[slot]:
+            if seen[structure]:
+                continue
+            seen[structure] = True
+            other = pair_v[structure]
+            if other == -1 or augment(other, seen):
+                pair_u[slot] = structure
+                pair_v[structure] = slot
+                return True
+        return False
+
+    matched = 0
+    for slot in range(len(adjacency)):
+        if augment(slot, [False] * right_size):
+            matched += 1
+    return matched, pair_u
+
+
+def _structure_class_ids(records: list[_StructureRecord]) -> list[int]:
+    """Map each record to one global isomorphism class.
+
+    Records from different families can describe the same graph (for example the
+    4-cycle in cycle, grid, and tie). The matching must count that graph once,
+    not once per family.
+    """
+    class_ids = [-1] * len(records)
+    representatives: dict[tuple[bool, int], list[tuple[int, int]]] = defaultdict(list)
+    next_class = 0
+    for index, record in enumerate(records):
+        key = (record.graph.directed, record.graph.num_nodes)
+        candidate = record.graph.to_networkx()
+        for class_id, representative in representatives[key]:
+            if nx.is_isomorphic(records[representative].graph.to_networkx(), candidate):
+                class_ids[index] = class_id
+                break
+        else:
+            class_ids[index] = next_class
+            representatives[key].append((next_class, index))
+            next_class += 1
+    return class_ids
+
+
+def _shared_structure_counts(records: list[_StructureRecord]) -> dict[str, int]:
+    grouped: dict[tuple[bool, int], list[_StructureRecord]] = defaultdict(list)
+    for record in records:
+        grouped[(record.graph.directed, record.graph.num_nodes)].append(record)
+    shared: dict[str, int] = defaultdict(int)
+    for group in grouped.values():
+        for left in range(len(group)):
+            for right in range(left + 1, len(group)):
+                first, second = group[left], group[right]
+                if first.family == second.family:
+                    continue
+                if nx.is_isomorphic(
+                    first.graph.to_networkx(), second.graph.to_networkx()
+                ):
+                    key = "|".join(sorted((first.family, second.family)))
+                    shared[key] += 1
+    return dict(sorted(shared.items()))
+
+
+def capacity_preflight(
+    protocol: dict[str, Any], *, fixture: bool = False
+) -> dict[str, Any]:
+    """Check necessary structural capacity before any graph is generated.
+
+    Deterministic families are enumerated combinatorially and matched against
+    the requested split quotas. Stochastic family capacity is not proven here;
+    the returned limitations state that empirical rejection sampling remains a
+    separate feasibility question.
+    """
+    dataset = protocol["dataset"]
+    counts = _split_counts(protocol, fixture)
+    max_nodes = int(dataset["max_nodes"])
+    allocations: dict[str, dict[str, int]] = {}
+    for split in SPLIT_NAMES:
+        spec = dataset[split]
+        low_n, high_n = int(spec["n_min"]), int(spec["n_max"])
+        low_d, high_d = int(spec["depth_min"]), int(spec["depth_max"])
+        if low_n < 1 or high_n < low_n or high_n > max_nodes:
+            raise DatasetGenerationError(f"{split} has an invalid node-size range")
+        if low_d < 0 or high_d < low_d:
+            raise DatasetGenerationError(f"{split} has an invalid depth range")
+        allocation = _family_allocation(protocol, split, counts[split])
+        if sum(allocation.values()) != counts[split]:
+            raise DatasetGenerationError(f"{split} family allocation has the wrong total")
+        if not fixture:
+            minimum = int(spec.get("min_per_family", 0))
+            for family in _families(protocol, split):
+                if allocation[family] < minimum:
+                    raise DatasetGenerationError(
+                        f"{split} family {family} has {allocation[family]} < min_per_family {minimum}"
+                    )
+        allocations[split] = allocation
+    if not fixture:
+        tiny_spec = dataset["tiny"]
+        tiny = allocations["tiny"]
+        if sum(1 for value in tiny.values() if value > 0) < int(tiny_spec.get("min_families", 0)):
+            raise DatasetGenerationError("tiny split covers too few families")
+        if tiny.get("directed_dag", 0) < int(tiny_spec.get("min_directed", 0)):
+            raise DatasetGenerationError("tiny split has too few directed graphs")
+        if tiny.get("tie", 0) < int(tiny_spec.get("min_tie", 0)):
+            raise DatasetGenerationError("tiny split has too few tie graphs")
+        unreachable = tiny.get("disconnected", 0) + tiny.get("isolated", 0)
+        if unreachable < int(tiny_spec.get("min_unreachable", 0)):
+            raise DatasetGenerationError("tiny split has too few graphs with unreachable nodes")
+        diagnostic = allocations["development_diagnostic"]
+        if sum(1 for value in diagnostic.values() if value > 0) < int(
+            dataset["development_diagnostic"].get("min_families", 0)
+        ):
+            raise DatasetGenerationError("development diagnostic covers too few families")
+    rejection_limit = int(dataset["audit"].get("rejection_limit_per_instance", -1))
+    if rejection_limit != REJECTION_LIMIT:
+        raise DatasetGenerationError(
+            f"rejection limit {rejection_limit} does not match the bounded builder limit "
+            f"{REJECTION_LIMIT}"
+        )
+    records = _deterministic_records(protocol, allocations)
+    class_ids = _structure_class_ids(records)
+    family_records: dict[str, list[int]] = defaultdict(list)
+    for index, record in enumerate(records):
+        family_records[record.family].append(index)
+    profile_cache: dict[str, list[tuple[int, int, bool, bool]]] = {}
+    allowed: dict[tuple[str, str], set[int]] = {}
+    slots: list[tuple[str, str]] = []
+    for split in SPLIT_NAMES:
+        for family in _families(protocol, split):
+            count = allocations[split].get(family, 0)
+            if count <= 0:
+                continue
+            if family in DETERMINISTIC_FAMILIES:
+                keys = family_records.get(family, [])
+                local_records = [records[index] for index in keys]
+                local_allowed = _allowed_structures(
+                    protocol, split, family, local_records, profile_cache
+                )
+                mapping = {local: keys[local] for local in range(len(keys))}
+                global_allowed = {class_ids[mapping[local]] for local in local_allowed}
+                if not global_allowed:
+                    raise DatasetGenerationError(
+                        f"{split} family {family} has no structure compatible with "
+                        f"its node/depth/source constraints"
+                    )
+                if len(global_allowed) < count:
+                    raise DatasetGenerationError(
+                        f"{split} family {family} needs {count} unique structures but only "
+                        f"{len(global_allowed)} satisfy its node/depth/source constraints"
+                    )
+                allowed[(split, family)] = global_allowed
+                slots.extend((split, family) for _ in range(count))
+            elif family not in STOCHASTIC_FAMILIES:
+                raise DatasetGenerationError(f"unsupported family {family}")
+            elif int(dataset[split]["depth_min"]) > max_nodes - 1:
+                raise DatasetGenerationError(
+                    f"{split} depth_min cannot fit any generated graph"
+                )
+    adjacency: list[list[int]] = []
+    for split, family in slots:
+        adjacency.append(sorted(allowed[(split, family)]))
+    class_count = len(set(class_ids)) if records else 0
+    matched, _ = _maximum_matching(adjacency, class_count)
+    if matched != len(slots):
+        raise DatasetGenerationError(
+            f"simultaneous deterministic capacity is insufficient: matched {matched} "
+            f"of {len(slots)} required graphs"
+        )
+    capacity: dict[str, dict[str, Any]] = {}
+    for family in sorted(DETERMINISTIC_FAMILIES):
+        required = sum(allocations[split].get(family, 0) for split in SPLIT_NAMES)
+        if required == 0:
+            continue
+        capacity[family] = {
+            "available_structures": len(family_records.get(family, [])),
+            "required_structures": required,
+            "per_split_available": {
+                split: len(allowed.get((split, family), set()))
+                for split in SPLIT_NAMES
+                if allocations[split].get(family, 0) > 0
+            },
+        }
+    return {
+        "status": "necessary_checks_passed",
+        "protocol_version": str(protocol.get("version", "")),
+        "counts": counts,
+        "family_allocations": allocations,
+        "deterministic_capacity": capacity,
+        "shared_deterministic_structures": _shared_structure_counts(records),
+        "stochastic_families": sorted(
+            family
+            for family in STOCHASTIC_FAMILIES
+            if any(allocations[split].get(family, 0) > 0 for split in SPLIT_NAMES)
+        ),
+        "matching": {"required_slots": len(slots), "matched_slots": matched},
+        "limitations": [
+            (
+                "Deterministic capacity matching is necessary, not sufficient: random "
+                "node/dimension selection and bounded rejection can still fail."
+            ),
+            (
+                "Stochastic family reachability is not proven; independent synthetic "
+                "probes are required before claiming generation feasibility."
+            ),
+            (
+                "Path structures are also valid trees; tree sampling must reject them "
+                "under the unchanged global isomorphism policy."
+            ),
+            "This preflight does not consume any registered formal seed stream.",
+        ],
+    }
 
 
 def _generate_split(
@@ -644,6 +1029,7 @@ def _manifest(
 
 def generate_instances(protocol: dict[str, Any], *, fixture: bool = False) -> tuple[list[Phase1AInstance], list[dict[str, Any]]]:
     counts = _split_counts(protocol, fixture)
+    capacity_preflight(protocol, fixture=fixture)
     master = int(protocol["seeds"]["master"]["train"])
     validation_master = int(protocol["seeds"]["master"]["validation"])
     known_hashes: set[str] = set()
@@ -758,6 +1144,7 @@ __all__ = [
     "DatasetBundle",
     "DatasetGenerationError",
     "Phase1AInstance",
+    "capacity_preflight",
     "derive_seed",
     "generate_dataset",
     "generate_instances",

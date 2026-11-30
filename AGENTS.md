@@ -21,18 +21,24 @@ Phase 1A received a conditional scientific GO for protocol correction and
 CPU-only implementation/verification; execution remains unauthorized. The
 reserved OOD-test split remains ungenerated and closed.
 
-A Phase 1A implementation packet is present under `docs/phase1a/` with
-protocol `configs/phase1a/proposed_protocol.json` version 0.2.0. Its status is
-`proposed-pending-execution-approval`. The packet contains controls, a dataset
-builder, an untrained model, losses, metrics, training infrastructure, tests,
-and documentation. It contains no formal Phase 1A dataset, checkpoint from a
-training run, optimizer-step log, or result. Formal dataset generation,
-training, GPU workloads, predictor fitting, and OOD evaluation remain
-unauthorized. A protocol hash, passing test, or commit is not execution
-authorization.
+A Phase 1A implementation packet is present under `docs/phase1a/`. The
+v0.2.0 protocol and its NO-GO evidence are preserved at
+`configs/phase1a/proposed_protocol.json`. PA-002 adds the capacity-aware
+v0.3.0 draft at `configs/phase1a/proposed_protocol_v0.3.0.json`; its status is
+`proposed-pending-execution-approval`. See
+`docs/phase1a/PA002_CAPACITY_AMENDMENT.md`. The packet contains controls, a
+dataset builder, an untrained model, losses, metrics, training infrastructure,
+tests, CPU capacity preflight, and documentation. It contains no formal Phase
+1A dataset, checkpoint from a training run, optimizer-step log, or result.
+Formal dataset generation, training, GPU workloads, predictor fitting, and OOD
+evaluation remain unauthorized. A protocol hash, passing test, or commit is
+not execution authorization.
 
-Current Phase 1A counters: formal datasets generated 0; training runs 0;
-optimizer steps 0; GPU experiments 0; OOD accesses 0.
+Current Phase 1A counters: formal datasets generated 0; accepted formal
+instances 0; training runs 0; optimizer steps 0; GPU experiments 0; neural IID
+evaluations 0; neural diagnostic evaluations 0; OOD accesses 0. Synthetic
+capacity probes are recorded separately in
+`results/phase1a/pa002_synthetic_probe.json` and are not formal instances.
 
 ## Instruction precedence
 

@@ -1,0 +1,155 @@
+{
+  "counts": {
+    "development_diagnostic": 120,
+    "tiny": 12,
+    "train": 240,
+    "validation_iid": 120
+  },
+  "deterministic_capacity": {
+    "cycle": {
+      "available_structures": 29,
+      "per_split_available": {
+        "development_diagnostic": 15,
+        "tiny": 5,
+        "train": 10,
+        "validation_iid": 10
+      },
+      "required_structures": 13
+    },
+    "directed_dag": {
+      "available_structures": 373,
+      "per_split_available": {
+        "development_diagnostic": 156,
+        "tiny": 19,
+        "train": 199,
+        "validation_iid": 199
+      },
+      "required_structures": 59
+    },
+    "disconnected": {
+      "available_structures": 225,
+      "per_split_available": {
+        "development_diagnostic": 113,
+        "tiny": 9,
+        "train": 170,
+        "validation_iid": 170
+      },
+      "required_structures": 72
+    },
+    "grid": {
+      "available_structures": 30,
+      "per_split_available": {
+        "development_diagnostic": 14,
+        "tiny": 3,
+        "train": 27,
+        "validation_iid": 27
+      },
+      "required_structures": 28
+    },
+    "isolated": {
+      "available_structures": 29,
+      "per_split_available": {
+        "development_diagnostic": 22,
+        "tiny": 5,
+        "train": 11,
+        "validation_iid": 11
+      },
+      "required_structures": 20
+    },
+    "path": {
+      "available_structures": 29,
+      "per_split_available": {
+        "development_diagnostic": 23,
+        "tiny": 5,
+        "train": 10,
+        "validation_iid": 10
+      },
+      "required_structures": 15
+    },
+    "tie": {
+      "available_structures": 329,
+      "per_split_available": {
+        "development_diagnostic": 148,
+        "tiny": 11,
+        "train": 172,
+        "validation_iid": 172
+      },
+      "required_structures": 63
+    }
+  },
+  "family_allocations": {
+    "development_diagnostic": {
+      "cycle": 6,
+      "directed_dag": 22,
+      "disconnected": 22,
+      "grid": 8,
+      "isolated": 8,
+      "path": 8,
+      "tie": 22,
+      "tree": 24
+    },
+    "tiny": {
+      "barabasi_albert": 0,
+      "cycle": 1,
+      "directed_dag": 2,
+      "disconnected": 2,
+      "erdos_renyi": 0,
+      "grid": 1,
+      "isolated": 2,
+      "path": 1,
+      "tie": 2,
+      "tree": 1,
+      "watts_strogatz": 0
+    },
+    "train": {
+      "barabasi_albert": 30,
+      "cycle": 4,
+      "directed_dag": 22,
+      "disconnected": 32,
+      "erdos_renyi": 32,
+      "grid": 13,
+      "isolated": 8,
+      "path": 4,
+      "tie": 26,
+      "tree": 39,
+      "watts_strogatz": 30
+    },
+    "validation_iid": {
+      "barabasi_albert": 15,
+      "cycle": 2,
+      "directed_dag": 13,
+      "disconnected": 16,
+      "erdos_renyi": 16,
+      "grid": 6,
+      "isolated": 2,
+      "path": 2,
+      "tie": 13,
+      "tree": 20,
+      "watts_strogatz": 15
+    }
+  },
+  "limitations": [
+    "Deterministic capacity matching is necessary, not sufficient: random node/dimension selection and bounded rejection can still fail.",
+    "Stochastic family reachability is not proven; independent synthetic probes are required before claiming generation feasibility.",
+    "Path structures are also valid trees; tree sampling must reject them under the unchanged global isomorphism policy.",
+    "This preflight does not consume any registered formal seed stream."
+  ],
+  "matching": {
+    "matched_slots": 270,
+    "required_slots": 270
+  },
+  "protocol_sha256": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714",
+  "protocol_version": "0.3.0",
+  "shared_deterministic_structures": {
+    "cycle|grid": 1,
+    "cycle|tie": 1,
+    "grid|tie": 1
+  },
+  "status": "necessary_checks_passed",
+  "stochastic_families": [
+    "barabasi_albert",
+    "erdos_renyi",
+    "tree",
+    "watts_strogatz"
+  ]
+}
