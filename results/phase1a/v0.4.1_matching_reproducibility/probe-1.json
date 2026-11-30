@@ -1,0 +1,23 @@
+{
+  "assignments_sha256": "962d0607bbb16772f7bcc2fa7a6ace0889e73cfc2a5675a339ba1d441feb946c",
+  "canonical_fields_sha256": "9414597b905c0a8b5b06f1de663644204895f41d19084635b9980f9e6f72b0b1",
+  "cardinality": 270,
+  "class_count": 1042,
+  "class_order_sha256": "bd2dcc4160a00e0bb1d73ed63fa715b13de9cc8ffff1a65e81bd4f4109c54e62",
+  "elapsed_seconds": 5.881293,
+  "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+  "pid": 25656,
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "pythonhashseed": "1",
+  "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+  "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+  "staged": {
+    "dataset_content_sha256": "d7c10009e70b423d7f701715d6582ec1e020100f419090c06000109c698d74a3",
+    "graphs": 7,
+    "input_content_sha256": "6138e1e008138495d12bcbf5c1b80ce17d6a0081dbb77faca8f4407af0e7f85c",
+    "matching_has_alternative": true,
+    "sources_sha256": "09853fa9ff72f4cb35284b2a57fb3ca592ad95c68003e8568a30890cac0aba1f",
+    "target_content_sha256": "aed6432dd2c5bdc1cab0a4f0209ffcbb2fe0ac05a82c37962ae25651b4f93c52"
+  },
+  "witnesses_sha256": "2f144bbaa1e4a644a0427b8277cbae6315190d3e89ea6c98df04ca5c7cb39fec"
+}

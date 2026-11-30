@@ -1,0 +1,23 @@
+{
+  "protocol": "configs/phase1a/proposed_protocol_v0.4.1.json",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "pytest": {
+    "command": "python -m pytest -q",
+    "status": "PASS",
+    "passed": 94,
+    "failed": 0,
+    "duration_seconds": 53.26
+  },
+  "ruff": {
+    "command": "python -m ruff check .",
+    "status": "PASS",
+    "output": "All checks passed!"
+  },
+  "mypy": {
+    "command": "python -m mypy src tests experiments/phase1a/probe_matching_determinism.py",
+    "status": "PASS",
+    "files": 39,
+    "output": "Success: no issues found in 39 source files"
+  },
+  "note": "Synthetic verification only; no formal dataset generation, training, optimizer step, GPU, neural evaluation, or OOD access."
+}

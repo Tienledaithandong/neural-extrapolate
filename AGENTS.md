@@ -45,14 +45,23 @@ generation, training, GPU workloads, predictor fitting, and OOD evaluation
 remain unauthorized. A protocol hash, passing test, or commit is not execution
 authorization.
 
+PA-004 freezes candidate v0.4.1 at
+`configs/phase1a/proposed_protocol_v0.4.1.json` (SHA-256
+`4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09`).
+It replaces NetworkX assignment selection with ordered Kuhn matching and
+preserves every v0.4.0 dataset, model, training, gate, and OOD constraint. The
+candidate is pending human review; it is not a dataset-build or training
+authorization. See `docs/phase1a/PA004_DETERMINISTIC_MATCHING.md`.
+
 Current Phase 1A counters: formal dataset builds attempted 1 (D0); accepted
 formal datasets 0; accepted formal instances 0; training runs 0; optimizer
 steps 0; GPU experiments 0; neural IID evaluations 0; neural diagnostic
 evaluations 0; OOD accesses 0. Synthetic capacity probes are recorded
 separately in
-`results/phase1a/pa002_synthetic_probe.json` and
-`results/phase1a/pa003_synthetic_feasibility.json` and are not formal
-instances.
+`results/phase1a/pa002_synthetic_probe.json`,
+`results/phase1a/pa003_synthetic_feasibility.json`, and
+`results/phase1a/v0.4.1_matching_reproducibility/summary.json` and are not
+formal instances.
 
 ## Instruction precedence
 

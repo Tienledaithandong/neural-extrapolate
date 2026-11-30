@@ -3,7 +3,9 @@
 The v0.4.0 builder uses this module after a v0.3.0 build demonstrated that
 aggregate capacity matching was not materialized. Deterministic families are
 consumed as a bipartite matching witness; stochastic families retain bounded
-rejection sampling against the complete deterministic reservation.
+rejection sampling against the complete deterministic reservation. The v0.4.1
+correction selects that witness with ordered Kuhn matching over integer slot
+and class indices, not NetworkX assignment selection.
 """
 
 from __future__ import annotations
@@ -137,7 +139,7 @@ class DatasetSlot:
 class StructuralClass:
     class_id: int
     graph: SparseGraph
-    families: set[str]
+    families: tuple[str, ...]
     structure_hash: str
     options: tuple[SourceOption, ...]
 
@@ -381,14 +383,17 @@ def enumerate_deterministic_candidates(
                             StructuralClass(
                                 class_id=class_id,
                                 graph=graph,
-                                families={family},
+                                families=(family,),
                                 structure_hash=digest,
                                 options=_source_options(graph),
                             )
                         )
                         by_key[key].append(class_id)
                     exact_hashes[digest] = class_id
-                classes[class_id].families.add(family)
+                if family not in classes[class_id].families:
+                    classes[class_id].families = tuple(
+                        sorted((*classes[class_id].families, family))
+                    )
     ordered = sorted(
         classes,
         key=lambda item: (item.graph.directed, item.graph.num_nodes, item.structure_hash),
@@ -441,23 +446,48 @@ def _witness_for(slot: DatasetSlot, structural_class: StructuralClass) -> SlotWi
     )
 
 
+def _ordered_maximum_matching(
+    adjacency: list[list[int]], right_size: int
+) -> list[int]:
+    """Kuhn augmenting paths over explicitly ordered integer indices."""
+    pair_left = [-1] * len(adjacency)
+    pair_right = [-1] * right_size
+
+    def augment(left: int, seen: list[bool]) -> bool:
+        for right in adjacency[left]:
+            if seen[right]:
+                continue
+            seen[right] = True
+            other = pair_right[right]
+            if other == -1 or augment(other, seen):
+                pair_left[left] = right
+                pair_right[right] = left
+                return True
+        return False
+
+    for left in range(len(adjacency)):
+        augment(left, [False] * right_size)
+    return pair_left
+
+
 def maximum_bipartite_matching(
     left: Iterable[str], edges: Mapping[str, Sequence[str]]
 ) -> dict[str, str]:
-    """Maximum-cardinality matching with deterministic node insertion order."""
+    """Maximum-cardinality matching with stable integer node indices."""
     left_nodes = sorted(set(left))
-    right_nodes = sorted({right for slot_id in left_nodes for right in edges.get(slot_id, ())})
-    graph = nx.Graph()
-    graph.add_nodes_from(left_nodes)
-    graph.add_nodes_from(right_nodes)
-    for slot_id in left_nodes:
-        for right in sorted(set(edges.get(slot_id, ()))):
-            graph.add_edge(slot_id, right)
-    maximum = nx.algorithms.bipartite.maximum_matching(graph, top_nodes=left_nodes)
+    right_nodes = sorted(
+        {right for slot_id in left_nodes for right in edges.get(slot_id, ())}
+    )
+    right_index = {node: index for index, node in enumerate(right_nodes)}
+    adjacency = [
+        [right_index[right] for right in sorted(set(edges.get(slot_id, ())))]
+        for slot_id in left_nodes
+    ]
+    pair_left = _ordered_maximum_matching(adjacency, len(right_nodes))
     return {
-        slot_id: str(right)
-        for slot_id, right in maximum.items()
-        if slot_id in left_nodes and str(right) in right_nodes
+        slot_id: right_nodes[right]
+        for slot_id, right in zip(left_nodes, pair_left)
+        if right != -1
     }
 
 
@@ -477,25 +507,20 @@ def match_dataset_slots(
         compatible.sort(key=lambda item: item[0])
         candidates[slot.slot_id] = compatible
     candidate_counts = {key: len(value) for key, value in candidates.items()}
-    maximum = maximum_bipartite_matching(
-        (slot.slot_id for slot in deterministic_slots),
-        {
-            slot.slot_id: [str(class_id) for class_id, _ in candidates[slot.slot_id]]
-            for slot in deterministic_slots
-        },
-    )
+    adjacency = [
+        [class_id for class_id, _ in candidates[slot.slot_id]]
+        for slot in deterministic_slots
+    ]
+    pair_left = _ordered_maximum_matching(adjacency, len(classes))
     assignments: dict[str, SlotWitness] = {}
-    for slot in deterministic_slots:
-        right = maximum.get(slot.slot_id)
-        if right is None:
+    for slot, class_id in zip(deterministic_slots, pair_left):
+        if class_id == -1:
             continue
-        class_id = int(right)
-        witness = next(
+        assignments[slot.slot_id] = next(
             witness
             for candidate_id, witness in candidates[slot.slot_id]
             if candidate_id == class_id
         )
-        assignments[slot.slot_id] = witness
     unmatched = tuple(
         slot.slot_id for slot in deterministic_slots if slot.slot_id not in assignments
     )
@@ -630,10 +655,10 @@ def constructive_preflight(
         raise base.DatasetGenerationError("matching assigned one structure class twice")
     deterministic_required = {
         family: sum(allocations[split].get(family, 0) for split in base.SPLIT_NAMES)
-        for family in base.DETERMINISTIC_FAMILIES
+        for family in sorted(base.DETERMINISTIC_FAMILIES)
     }
     deterministic_capacity: dict[str, dict[str, int]] = {}
-    for family in base.DETERMINISTIC_FAMILIES:
+    for family in sorted(base.DETERMINISTIC_FAMILIES):
         required = deterministic_required[family]
         if required == 0:
             continue
@@ -988,7 +1013,10 @@ def materialize_constructive_instances(
     known_by_key: dict[tuple[bool, int], list[nx.Graph]] = defaultdict(list)
     reserved_hashes: set[str] = set()
     reserved_by_key: dict[tuple[bool, int], list[nx.Graph]] = defaultdict(list)
-    for witness in result.assignments.values():
+    for slot in result.slots:
+        if not slot.deterministic:
+            continue
+        witness = result.assignments[slot.slot_id]
         base._register(witness.graph, known_hashes, known_by_key)
         reserved_hashes.add(witness.structure_hash)
         reserved_by_key.setdefault(
