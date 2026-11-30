@@ -1,0 +1,36 @@
+{
+  "authorization_id": "phase1a-dataset-generation-20261130-pa002-v030",
+  "decision": "GO for formal Phase 1A dataset generation and CPU-only symbolic verification",
+  "approved_by": "Human researcher (PA-002 approval and formal dataset-generation authorization in session)",
+  "approval_reference": "NeuralExtrapolate PA-002 Approval and Formal Dataset Generation",
+  "approval_date": "2026-11-30",
+  "source_commit": "5ed9c1519210c02c0fd3aca04f951dada0e082e2",
+  "protocol_id": "neural-extrapolate-phase1a",
+  "protocol_version": "0.3.0",
+  "protocol_sha256": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714",
+  "protocol_config": "configs/phase1a/proposed_protocol_v0.3.0.json",
+  "attempt_id": "phase1a-v0.3.0-build-001",
+  "attempt_registered": true,
+  "stages": [
+    "dataset_generation",
+    "dataset_verification"
+  ],
+  "human_approved": true,
+  "execution_approval_recorded": true,
+  "dataset_generation": true,
+  "dataset_total_graphs": 492,
+  "authorized_dataset_builds": 1,
+  "symbolic_verification": true,
+  "training": false,
+  "gpu_authorized": false,
+  "ood_generation": false,
+  "ood_evaluation": false,
+  "resource_limits": {
+    "cpu_only": true,
+    "max_wall_minutes": 30,
+    "max_memory_gib": 8,
+    "network_access": false,
+    "ood_access": false
+  },
+  "scope": "Formal Phase 1A dataset generation and CPU-only symbolic correctness/integrity verification only. No neural training, optimizer steps, GPU, neural IID or diagnostic evaluation, predictor fitting, OOD access, hyperparameter search, architecture change, protocol change, or remote push."
+}

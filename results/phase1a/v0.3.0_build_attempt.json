@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "experiments/phase1a/build_dataset.py",
+    "--config",
+    "configs/phase1a/proposed_protocol_v0.3.0.json",
+    "--output",
+    "data/phase1a/v0.3.0",
+    "--authorization",
+    "authorization/phase1a_dataset_generation_v0.3.0.json"
+  ],
+  "exit_code": 1,
+  "peak_rss_bytes": 57597952,
+  "peak_rss_mib": 54.9296875,
+  "stderr": "Traceback (most recent call last):\n  File \"C:\\LENAMTIEN\\research\\Computational AI foundation\\neural-extrapolate\\experiments\\phase1a\\build_dataset.py\", line 50, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"C:\\LENAMTIEN\\research\\Computational AI foundation\\neural-extrapolate\\experiments\\phase1a\\build_dataset.py\", line 26, in main\n    bundle = generate_dataset(\n        protocol,\n    ...<4 lines>...\n        write=True,\n    )\n  File \"C:\\LENAMTIEN\\research\\Computational AI foundation\\neural-extrapolate\\src\\data\\phase1a.py\", line 1120, in generate_dataset\n    instances, rejections = generate_instances(protocol, fixture=fixture)\n                            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\LENAMTIEN\\research\\Computational AI foundation\\neural-extrapolate\\src\\data\\phase1a.py\", line 1042, in generate_instances\n    _generate_split(protocol, split, counts[split], seed_master, known_hashes, known_by_key, rejections)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\LENAMTIEN\\research\\Computational AI foundation\\neural-extrapolate\\src\\data\\phase1a.py\", line 803, in _generate_split\n    raise DatasetGenerationError(json.dumps(detail, sort_keys=True))\ndata.phase1a.DatasetGenerationError: {\"attempts\": 100, \"family\": \"grid\", \"ordinal\": 43, \"reasons\": [[\"exact_structure_duplicate\", 43], [\"generator_rejected\", 26], [\"source_depth_unavailable\", 31]], \"split\": \"development_diagnostic\", \"target_depth\": 12}\n",
+  "stdout": "",
+  "wall_seconds": 11.70069960001274
+}

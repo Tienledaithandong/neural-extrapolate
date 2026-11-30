@@ -1,0 +1,133 @@
+{
+  "approved_source_commit": "5ed9c1519210c02c0fd3aca04f951dada0e082e2",
+  "authorization": {
+    "approved_dataset_builds": 1,
+    "attempt_id": "phase1a-v0.3.0-build-001",
+    "id": "phase1a-dataset-generation-20261130-pa002-v030",
+    "path": "authorization/phase1a_dataset_generation_v0.3.0.json",
+    "resource_limits": {
+      "cpu_only": true,
+      "max_memory_gib": 8,
+      "max_wall_minutes": 30,
+      "network_access": false,
+      "ood_access": false
+    },
+    "sha256": "772217fc52b83658fb638ab5feceb9d167712a72b299d50253be83c37173b234"
+  },
+  "build": {
+    "attempt_file": "results/phase1a/v0.3.0_build_attempt.json",
+    "attempt_sha256": "0ffda57b7ac089600307db527777a40c808ac11da75614dc2bb1dadfde9a8ebe",
+    "canonical_output_directory_created": false,
+    "command": [
+      "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "experiments/phase1a/build_dataset.py",
+      "--config",
+      "configs/phase1a/proposed_protocol_v0.3.0.json",
+      "--output",
+      "data/phase1a/v0.3.0",
+      "--authorization",
+      "authorization/phase1a_dataset_generation_v0.3.0.json"
+    ],
+    "exit_code": 1,
+    "failure": {
+      "attempts": 100,
+      "attempts_total": 100,
+      "candidate_n_values": "not recorded by builder at exhaustion",
+      "family": "grid",
+      "family_ordinal_explanation": "diagnostic order path(8), cycle(6), tree(24), then grid; global ordinal 43 is the sixth grid instance (family index 5)",
+      "family_ordinal_zero_based": 5,
+      "global_split_ordinal_zero_based": 43,
+      "reasons": [
+        [
+          "exact_structure_duplicate",
+          43
+        ],
+        [
+          "generator_rejected",
+          26
+        ],
+        [
+          "source_depth_unavailable",
+          31
+        ]
+      ],
+      "rejection_counts": {
+        "exact_structure_duplicate": 43,
+        "generator_rejected": 26,
+        "source_depth_unavailable": 31
+      },
+      "split": "development_diagnostic",
+      "target_depth": 12
+    },
+    "formal_artifacts_written": [],
+    "generated_before_failure": {
+      "derivation": "completed split counts 12+240+120 plus 43 accepted diagnostic instances preceding zero-based split ordinal 43",
+      "development_diagnostic_accepted_before_failure": 43,
+      "diagnostic_family_counts_before_failure": {
+        "cycle": 6,
+        "grid": 5,
+        "path": 8,
+        "tree": 24
+      },
+      "persisted_as_formal_dataset": false,
+      "tiny": 12,
+      "total_in_memory": 415,
+      "train": 240,
+      "validation_iid": 120
+    },
+    "peak_rss_bytes": 57597952,
+    "peak_rss_mib": 54.9296875,
+    "wall_seconds": 11.70069960001274
+  },
+  "counters": {
+    "accepted_formal_datasets": 0,
+    "accepted_formal_instances": 0,
+    "gpu_experiments": 0,
+    "neural_diagnostic_evaluations": 0,
+    "neural_iid_evaluations": 0,
+    "ood_accesses": 0,
+    "optimizer_steps": 0,
+    "training_runs": 0
+  },
+  "decision": "NO-GO for dataset acceptance. Preserve failure evidence; do not accept partial data; no protocol amendment authorized.",
+  "head_at_preflight": "5ed9c1519210c02c0fd3aca04f951dada0e082e2",
+  "not_run": {
+    "deterministic_regeneration": "canonical build did not succeed; no regeneration attempted",
+    "distribution_audit": "no formal dataset",
+    "neural_training": "not authorized and not attempted",
+    "ood_access": "none",
+    "symbolic_verification": "no formal dataset; generation failed before arrays/manifest were written"
+  },
+  "preflight": {
+    "canonical_output_absent_before_build": true,
+    "capacity_preflight_matching": {
+      "matched_slots": 270,
+      "required_slots": 270
+    },
+    "capacity_preflight_status": "necessary_checks_passed",
+    "historical_v020_preserved": true,
+    "historical_v020_status": "NO-GO",
+    "ood_reserved_seed_and_domain_blocked": true,
+    "phase0_dataset_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "phase0_hashes_verified": true,
+    "tests": {
+      "mypy": "no issues in 23 source files",
+      "pytest": "75 passed",
+      "ruff": "all checks passed"
+    },
+    "worktree_clean_before_authorization": true
+  },
+  "protocol": {
+    "path": "configs/phase1a/proposed_protocol_v0.3.0.json",
+    "sha256": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714",
+    "version": "0.3.0"
+  },
+  "recorded_on": "2026-11-30",
+  "status": "NO-GO",
+  "witness_enforcement": {
+    "deterministic_matching_is_feasibility_only": true,
+    "evidence": "capacity_preflight discards the pair_u witness from _maximum_matching; _generate_split samples only from registered seeds and constraints. The 270/270 match did not constrain target-specific selection, so bounded rejection failed at diagnostic grid ordinal 43.",
+    "witness_consumed_by_generator": false,
+    "witness_returned_by_capacity_preflight": false
+  }
+}
