@@ -1,0 +1,8 @@
+{
+  "best_internal_tune_first_reach": 1.0,
+  "elapsed_seconds": 7.591751699976157,
+  "max_cuda_allocated_bytes": 0,
+  "seed": 42,
+  "stage": "tiny-overfit",
+  "steps": 500
+}

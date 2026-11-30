@@ -1,0 +1,100 @@
+{
+  "accepted_d0_graphs": 12,
+  "approved_command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-c",
+    "import subprocess, sys; sys.exit(subprocess.run([sys.executable, *sys.argv[1:]], timeout=1800).returncode)",
+    "experiments/phase1a/run_training.py",
+    "--config",
+    "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "--stage",
+    "tiny-overfit",
+    "--seed",
+    "42",
+    "--device",
+    "cpu",
+    "--dataset",
+    "data/phase1a/v0.4.1-d0",
+    "--output",
+    "results/phase1a/tiny-seed42",
+    "--authorization",
+    "authorization/phase1a_training_v0.4.1_e001.json"
+  ],
+  "dataset_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "dataset_manifest_file_sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+  "device": "cpu",
+  "executable": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "file_sha256": {
+    "configs/phase0_protocol.json": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+    "configs/phase1a/proposed_protocol_v0.4.1.json": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "data/phase1a/v0.4.1-d0/inputs.npz": "53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64",
+    "data/phase1a/v0.4.1-d0/manifest.json": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+    "data/phase1a/v0.4.1-d0/targets.npz": "3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f",
+    "results/phase0/pilot/inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+    "results/phase0/pilot/manifest.json": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+    "results/phase0/pilot/metrics.json": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+    "results/phase0/pilot/run_manifest.json": "ed2b14954ad9a5bddb2c32629ef39ca42c7ef1ae4844e61ea803cf35e274ac74",
+    "results/phase0/pilot/targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979"
+  },
+  "fresh_output_and_authorization": true,
+  "historical_no_go_evidence": {
+    "v0.2.0": [
+      "d0c7400",
+      "authorization/phase1a_dataset_generation.json",
+      "configs/phase1a/proposed_protocol.json",
+      "results/phase1a/preflight.json",
+      "docs/phase1a/DATASET_GENERATION_REPORT.md"
+    ],
+    "v0.3.0": [
+      "d6e090e",
+      "authorization/phase1a_dataset_generation_v0.3.0.json",
+      "configs/phase1a/proposed_protocol_v0.3.0.json",
+      "results/phase1a/v0.3.0_build_attempt.json",
+      "results/phase1a/v0.3.0_build_evidence.json",
+      "docs/phase1a/DATASET_GENERATION_V030_REPORT.md"
+    ],
+    "v0.4.0": [
+      "b98e9e3",
+      "data/phase1a/v0.4.0-d0",
+      "configs/phase1a/proposed_protocol_v0.4.0.json",
+      "authorization/phase1a_dataset_generation_v0.4.0_d0.json",
+      "docs/phase1a/PA003_CONSTRUCTIVE_ALLOCATION.md",
+      "results/phase1a/v0.4.0_d0_build_run.json",
+      "results/phase1a/v0.4.0_d0_decision.json",
+      "results/phase1a/v0.4.0_d0_oracle_checks.json",
+      "results/phase1a/v0.4.0_d0_preflight.json",
+      "results/phase1a/v0.4.0_d0_quality_checks.json",
+      "results/phase1a/v0.4.0_d0_regeneration.json"
+    ]
+  },
+  "initial_worktree_clean": true,
+  "ood_accesses": 0,
+  "packages": {
+    "mypy": "2.4.1",
+    "networkx": "3.6.1",
+    "numpy": "2.5.2",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "ruff": "0.17.3",
+    "torch": "2.11.0+cu128"
+  },
+  "phase0_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "precision": "FP32",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "resources": {
+    "max_wall_seconds": 1800,
+    "process_rss_stop_bytes": 8589934592
+  },
+  "run_environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "runtime_trainable_parameters": 42498,
+  "source_commit": "12297a495b2e716a4c102b8661b2754ad188cf51",
+  "status": "PASS",
+  "torch_interop_threads": 8,
+  "torch_intraop_threads": 1
+}

@@ -1,0 +1,21 @@
+{
+  "mypy": {
+    "command": "python -m mypy src tests experiments/phase1a/probe_matching_determinism.py",
+    "exit_code": 0,
+    "files": 39,
+    "status": "PASS"
+  },
+  "pytest": {
+    "command": "python -m pytest -q",
+    "exit_code": 0,
+    "passed": 94,
+    "scope": "Repository unit tests on synthetic CPU fixtures.",
+    "seconds": 51.43,
+    "status": "PASS"
+  },
+  "ruff": {
+    "command": "python -m ruff check .",
+    "exit_code": 0,
+    "status": "PASS"
+  }
+}

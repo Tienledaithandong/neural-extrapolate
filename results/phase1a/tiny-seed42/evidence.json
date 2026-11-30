@@ -1,0 +1,54 @@
+{
+  "accepted_d0_and_historical_integrity": "PASS",
+  "authorization_sha256": "99f0d32593fd4700fb1b550041578f425364ac23e7ba550bb56197a855dad9ab",
+  "checkpoint_review": {
+    "dtype": "float32",
+    "finite_parameters": true,
+    "loader": "torch.load(map_location='cpu', weights_only=True)",
+    "optimizer_state_steps": [
+      500
+    ],
+    "parameter_count": 42498,
+    "provenance_matches_approved_protocol_and_d0": true
+  },
+  "counters": {
+    "accepted_d0_instances": 12,
+    "accepted_d0_milestones": 1,
+    "actual_training_runs": 1,
+    "authorized_e001_training_runs": 1,
+    "formal_d1_d2_d3_generations": 0,
+    "gpu_experiments": 0,
+    "neural_diagnostic_evaluations": 0,
+    "neural_iid_evaluations": 0,
+    "ood_accesses": 0,
+    "optimizer_steps": 500
+  },
+  "dataset_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "dataset_manifest_file_sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+  "decision": "PASS",
+  "evaluation_scope": "The 12 accepted tiny D0 training graphs",
+  "experiment": "E001",
+  "file_sha256": {
+    "authorization/phase1a_training_v0.4.1_e001.json": "99f0d32593fd4700fb1b550041578f425364ac23e7ba550bb56197a855dad9ab",
+    "results/phase1a/tiny-seed42/E001.md": "e418c29d16c63ce13f8daff9df466e364d10c1d52e43bb6f9e71388251cff9e2",
+    "results/phase1a/tiny-seed42/checkpoint.pt": "ba0c1bf3f47472a5c08aecd19ed40f4bb19a444fcfee287fd79b36f0295c567a",
+    "results/phase1a/tiny-seed42/command_run.json": "6cd3da1e442bfa03adfda4cf6917b6eba9b403af596fa7ff842a67dad42b89c8",
+    "results/phase1a/tiny-seed42/events.jsonl": "bd5c4bb90ad80c90f66e9cd98bbbace40d3b0f703c79bb3fb32a290b3a75c5ec",
+    "results/phase1a/tiny-seed42/post_integrity.json": "f7f92d651c9e7b6d8ef785567cb256ab9057a331c1503e007571653b19906aa3",
+    "results/phase1a/tiny-seed42/predictions.json": "579f3e99022ef62ca5a229c34eb3fbc027f4298db675bf8a7b9a023f710db7fb",
+    "results/phase1a/tiny-seed42/preflight.json": "8503bb2fc68051d63db5f48d4953c1458a30f4b2929fb6e45559c0b5170362ea",
+    "results/phase1a/tiny-seed42/quality.json": "0135f5fbedd3ca87bee0f5bb7253dfa68ad20a8ec227cf55d3ccfa7b3f21c3ed",
+    "results/phase1a/tiny-seed42/run_manifest.json": "6c2300bd9def237535e10e4e3a4d4c6f08c1cba126026f7a1ae059d99a3968d7",
+    "results/phase1a/tiny-seed42/selected_checkpoint_evaluation.json": "2b63dadbccce4644c8636bf36772667e9781b3b80d3572ae186d04517bf95077",
+    "results/phase1a/tiny-seed42/training_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/phase1a/tiny-seed42/training_stdout.txt": "231380132bba49bde2f82a9697d530dfdebfa40a49ae8e8008b28271d192a18e"
+  },
+  "overall_three_seed_g5_gate": "OPEN",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "quality_checks": "PASS",
+  "seed_42_learnability_feasibility": "PASS",
+  "selected_checkpoint_sha256": "ba0c1bf3f47472a5c08aecd19ed40f4bb19a444fcfee287fd79b36f0295c567a",
+  "source_commit": "12297a495b2e716a4c102b8661b2754ad188cf51",
+  "stop_reason": "first scheduled 12/12 graph-exact evaluation",
+  "successful_evaluation_step": 500
+}

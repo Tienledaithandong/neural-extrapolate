@@ -1,0 +1,3 @@
+events.jsonl -text
+run_manifest.json -text
+training_stdout.txt -text
