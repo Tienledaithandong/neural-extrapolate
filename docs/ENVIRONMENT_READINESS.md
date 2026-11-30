@@ -26,7 +26,7 @@ cross-check. That does not validate future models.
 | CPU-only Phase 0 | PASS | Formal run on CPU; torch not imported; gpu_used false |
 | GPU bound recorded | PASS | RTX 4060 Laptop, 8,188 MiB, driver 581.86; not used |
 | RAM bound recorded | PASS | 16,309,932,288 bytes |
-| Model cap enforceable | PASS for planning | Future cap is <1,000,000 trainable parameters; no model exists to count |
+| Model cap enforceable | PASS for implemented baseline | `BFS-MPNN-GRU-64` has 42,498 runtime trainable parameters, below the <1,000,000 cap; no trained checkpoint exists |
 | Git checkpointing | PASS | Local commits; no remote configured or pushed |
 | Canonical rules | PASS | AGENTS.md is canonical; CLAUDE.md intentionally absent |
 | Research governance | PASS | Frozen protocol and gate decision recorded |

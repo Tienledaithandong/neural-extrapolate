@@ -20,11 +20,13 @@ This is engineering validation. No neural model has been trained, and the
 research hypothesis is untested. Do not cite Phase 0 as evidence about
 extrapolation.
 
-A Phase 1A scientific planning packet now exists under `docs/phase1a/`.
-Its status is **proposed, pending human approval**. It proposes one small BFS
-model, exact controls, a 492-graph dataset, and pre-registered gates. No
-Phase 1A dataset has been generated, no implementation exists, and no
-training, GPU experiment, or OOD evaluation is authorized.
+A Phase 1A implementation packet now exists under `docs/phase1a/`. Its status
+is **proposed, pending execution approval**. A conditional scientific GO
+authorized protocol correction and CPU-only implementation/verification of one
+small BFS model, exact controls, a dataset builder, metrics, and training
+infrastructure. No formal Phase 1A dataset has been generated, no checkpoint
+has been trained, and no training, GPU experiment, predictor fitting, or OOD
+evaluation is authorized.
 
 Detailed Phase 0 result: docs/PHASE0_RESULTS.md.
 Machine-readable gate report: results/phase0/pilot/metrics.json.
@@ -71,8 +73,9 @@ permutation-equivariant.
 | Dataset | 12 tiny + 240 train (192 optimization + 48 tune) + 120 IID validation + 120 diagnostic = 492 |
 | Exact controls | MAX-REACH and MIN-PLUS, 0 mismatches |
 | Seeds | 42, 43, 44 |
-| Runs | 6 proposed; 0 authorized |
+| Runs | 6 proposed; 0 authorized, 0 executed |
 | Gates | G1-G10 proposed; none passed |
+| Implementation | controls, builder, untrained model, losses, metrics, training infrastructure, checkpoint evaluation CLI, tests |
 | OOD | reserved seed 20261133 ungenerated and closed |
 
 The proposed protocol is `configs/phase1a/proposed_protocol.json`. Its hash
@@ -97,10 +100,10 @@ results/phase0/pilot; do not overwrite it.
 
     configs/        frozen Phase 0 protocol and proposed Phase 1A protocol
     docs/           protocols, results, environment, governance, limitations
-    docs/phase1a/   proposed Phase 1A scientific planning packet
+    docs/phase1a/   proposed Phase 1A implementation and protocol packet
     experiments/    deterministic Phase 0 dataset build and frozen smoke gates
     results/        immutable Phase 0 artifacts
-    src/            algorithms, data, evaluation, and empty future modules
+    src/            algorithms, data, models, losses, metrics, training infrastructure
     tests/          deterministic unit and integration tests
     .dsh/skills/    eight project-specific instruction skills
 
@@ -109,9 +112,10 @@ Full tree: docs/REPOSITORY_TREE.md.
 ## Scope and constraints
 
 - Phase 0 is CPU-only and complete.
-- Phase 1A is planning-only until explicit human authorization.
-- No Phase 1A dataset, model, training, GPU run, or OOD evaluation is
-  authorized.
+- Phase 1A implementation and CPU-only synthetic verification are authorized
+  under the conditional GO.
+- Formal Phase 1A dataset generation, training/optimizer steps, GPU runs,
+  predictor fitting, and OOD evaluation are not authorized.
 - Future models must stay below 1,000,000 trainable parameters and fit the
   8 GB RTX 4060 Laptop VRAM budget; both must be measured, not assumed.
 - Sparse graphs; NumPy, NetworkX, PyTorch, pytest.
@@ -133,7 +137,8 @@ Full tree: docs/REPOSITORY_TREE.md.
 
 ## Next action
 
-Human review of the Phase 1A planning packet. If the human approves
-implementation, the next step is code and dry-run tests, not training.
-Training requires a separate explicit authorization naming the approved
-protocol hash and run budget. The OOD-test split remains closed.
+Human review of the amended Phase 1A packet and its v0.2.0 protocol hash. Code
+and CPU-only tests are implemented; the next scientific step is a separate
+explicit execution authorization naming the approved hash, dataset build, and
+run budget. Training is not authorized by this implementation commit, and the
+OOD-test split remains closed.

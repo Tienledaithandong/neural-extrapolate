@@ -4,6 +4,7 @@ import json
 import tempfile
 from dataclasses import replace
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 
@@ -18,13 +19,13 @@ from data.dataset import (
     load_npz,
     write_pilot_dataset,
 )
-from data.generators import generate_pilot_instances, load_protocol
+from data.generators import PilotInstance, generate_pilot_instances, load_protocol
 
 ROOT = Path(__file__).resolve().parents[1]
 PROTOCOL_PATH = ROOT / "configs" / "phase0_protocol.json"
 
 
-def _three_instances():
+def _three_instances() -> tuple[dict[str, Any], list[PilotInstance]]:
     protocol = load_protocol(PROTOCOL_PATH)
     all_instances = generate_pilot_instances(protocol)
     return protocol, [

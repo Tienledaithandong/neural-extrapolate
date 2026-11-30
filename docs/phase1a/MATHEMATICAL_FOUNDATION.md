@@ -72,10 +72,11 @@ The outer maximum over an empty set is `0`; the inner maximum over an
 empty set is also `0`. Because the state is Boolean, `max` is logical OR.
 
 The two recurrences are not interchangeable as complete BFS models.
-`r` tracks reachability only. It does not encode distance or first-reach
-time. The min-plus recurrence is required to produce distances directly.
-First-reach times can also be recovered from the round at which `r`
-changes, but then the change detector is part of the algorithm.
+The terminal reachability state `r(T)` alone does not encode distance or
+first-reach time. The full trajectory does: the first round at which `r`
+changes is the exact distance. The min-plus recurrence instead propagates
+distances directly. A first-reach readout from the MAX trajectory is
+therefore a legitimate exact control; a terminal-state readout is not.
 
 This distinction is a required correction to the shorthand in the Phase 1A
 brief, not a change to the BFS oracle.
@@ -159,6 +160,21 @@ are disjoint and their union over `t >= 0` is the reachable set.
 at the first round of reachability. Disjointness follows from uniqueness of
 `tau(v)`. QED.
 
+**Proposition 1 (first reach recovers distance).** For every node `v`,
+`tau(v) = d(s,v)` when `v` is reachable, and the implementation uses the
+integer sentinel `tau(v) = -1` when it is not. Consequently the first-reach
+readout of the MAX-REACH trajectory recovers the
+exact unweighted BFS distance; the terminal MAX-REACH state alone does not.
+
+**Proof.** If `d(s,v) = k < inf`, Corollary 1 gives `r_v(t) = 0` for `t < k`
+and `r_v(t) = 1` for `t >= k`. Thus the first positive round is exactly `k`.
+Conversely, if `tau(v) = k`, then `r_v(k) = 1` while `r_v(k-1) = 0`, so a path
+of length at most `k` exists and no path of length at most `k-1` exists; the
+shortest path length is `k`. If no path exists, the trajectory is never
+positive and the sentinel is `-1`. The terminal state is a single Boolean and
+is identical for all finite distances once visited, so it cannot recover the
+distance. QED.
+
 ## 5. Zero-parameter exact message-passing controls
 
 Two controls are required, because reachability and distance are different
@@ -191,10 +207,13 @@ with `d(0)` as in Section 2 and the convention `1 + inf = inf`. This
 computes exact unweighted distances and first-reach times. It is also
 parameter-free.
 
-`MAX-REACH` cannot by itself distinguish a node at distance 1 from one at
-distance 7. `MIN-PLUS` is therefore the exact control for distance and
-first-reach claims. A control suite that checks only reachability is
-insufficient for the Phase 1A metrics.
+The terminal `MAX-REACH` state cannot by itself distinguish a node at
+distance 1 from one at distance 7, because both are a single visited bit.
+The **first-reach readout** `tau(v)` does recover the exact distance by
+Proposition 1. `MIN-PLUS` is the independent direct distance control and
+also recovers first reach. The implementation therefore checks both controls,
+including trajectories, frontiers, first-reach values, MIN-PLUS distances,
+and terminal rounds, against `run_bfs`; any mismatch is a hard failure.
 
 ## 6. What the exact control establishes about expressivity
 

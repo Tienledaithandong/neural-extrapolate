@@ -1,9 +1,10 @@
 # Phase 1A Preregistration
 
-Status: **proposed, pending human approval**.
-Protocol: neural-extrapolate-phase1a, version 0.1.0.
+Status: **proposed, pending execution approval**. Implementation is authorized
+under the conditional scientific GO; execution is not.
+Protocol: neural-extrapolate-phase1a, version 0.2.0.
 Proposed protocol SHA-256:
-`2761d59dc070d755aed19113a3bcdeb709308eda14b5af041bfb8d8a597df80a`.
+`c75b5b68a4a7e990ab56c71f6f1db803ab034ff08fb133dba4c12823b3a2c1c2`.
 
 This hash identifies the proposed configuration only. It is not an
 authorization, a freeze, or evidence that any gate passed.
@@ -13,16 +14,19 @@ authorization, a freeze, or evidence that any gate passed.
 | Field | Value |
 |---|---|
 | Planning authorized | yes, by the Phase 1A planning instruction |
-| Human approval of this packet | not recorded |
+| Implementation authorized | yes, conditional scientific GO for CPU-only implementation and lightweight synthetic tests |
+| Human approval of execution | not recorded |
+| Dataset generation authorized | no |
 | Training authorized | no |
 | GPU experiments authorized | no |
 | OOD evaluation authorized | no |
 | Authorized training runs | 0 |
-| Authorized datasets | none generated |
+| Authorized datasets | 0 generated |
 
 A future approval must record the approver, date, protocol hash, authorized
-stages, run count, and any amendments. An approval that names a different
-hash does not authorize this protocol.
+stages, approved seeds, run count, dataset content hash, and any amendments.
+An approval that names a different hash or dataset does not authorize this
+protocol.
 
 ## 2. Phase 0 preservation
 
@@ -60,11 +64,11 @@ DFS, Dijkstra, and MST are out of scope.
 
 | ID | Hypothesis | Falsified if |
 |---|---|---|
-| H1A | The model can overfit the 12-graph tiny set | G5 fails for any seed |
-| H1B | The model learns the local BFS transition given oracle state | G6 fails |
-| H1C | The model executes BFS autonomously on untouched IID validation graphs | G7 fails |
-| H1D | Graph-level failure is associated with depth, topology, or local error | Predictor analysis is inconclusive, or P4 does not improve on simpler sets |
-| H0A | The baseline is no better than trivial all-unvisited, all-visited, or source-only behavior | The baseline beats all three trivial baselines on G6 and G7 |
+| F1 (alias H1A) | The model can overfit the 12-graph tiny set | G5 fails for any seed |
+| F2 (alias H1B) | The model learns the oracle-conditioned BFS transition with latent carryover | G6 fails |
+| F3 (alias H1C) | The model executes BFS autonomously on untouched IID validation graphs | G7 fails |
+| D1-D3 (alias H1D) | Graph-level failure is associated with depth, oracle-conditioned transition error, or topology | Predictor analysis is inconclusive, or P4 does not improve on simpler sets |
+| F0 (alias H0A) | The baseline is no better than trivial all-unvisited, all-visited, or source-only behavior | The baseline beats all three trivial baselines on G6 and G7 |
 
 The three trivial baselines are fixed: `all-unvisited` emits zero for every
 non-source node at every round; `all-visited` emits one for every node at
@@ -72,9 +76,17 @@ every round; `source-only` emits one only at the source. The source is hard
 visited at `t = 0` in all cases. No size-only node-state baseline is used;
 size is tested only in the graph-level P0 failure predictor.
 
-H0A is a sanity check, not a scientific contribution. H1A-H1C are
-confirmatory for this protocol. H1D is exploratory. No hypothesis about OOD
-extrapolation is tested.
+F0 is a sanity check, not a scientific contribution. F1-F3 are confirmatory
+feasibility gates for this protocol. D1-D3 are exploratory. No hypothesis
+about OOD extrapolation is tested.
+
+Project hypotheses H0-H3 are preserved separately: H0 (no component adds
+beyond a size-only baseline), H1 (depth predicts extrapolation failure), H2
+(local transition error adds beyond depth/topology), and H3 (observable
+topology adds beyond depth/local error). Phase 1A does not replace or confirm
+these hypotheses. `D0` is the size-only benchmark; `D1-D3` are exploratory
+associations with H1-H3; the carried latent state means D2 is not a pure
+local-error test.
 
 ## 5. Fixed design
 
@@ -99,20 +111,27 @@ extrapolation is tested.
 Dataset: 12 tiny, 240 train (192 optimization + 48 internal tune), 120
 untouched IID validation, 120 development diagnostic graphs. Train/validation
 depth 1-8; diagnostic depth 9-16. Graph-grouped splits; exact duplicate and
-isomorphism audits; no OOD generation. The internal tune split selects the
-main-run checkpoint and diagnostic model seed; it is never a reported
-endpoint. The tiny stage is evaluated every 500 steps on all 12 tiny graphs;
-G5 records the first all-exact step and uses no internal tune split.
+isomorphism audits; no OOD generation. The internal tune split selects each run's
+checkpoint independently; it is never a reported endpoint and never selects a
+best seed. The tiny stage is evaluated every 500 steps on all 12 tiny graphs;
+G5 records the first all-exact step for each seed and uses no internal tune
+split.
 
 ## 6. Primary and secondary endpoints
 
 **Primary confirmatory endpoints**
 
-1. G5: 12/12 tiny graphs exact for 3/3 seeds within 5,000 steps.
-2. G6: TF-sequence balanced visited-state accuracy >= 0.98 on untouched IID
-   validation.
-3. G7: autonomous graph exact first-reach accuracy >= 0.90 on untouched IID
-   validation.
+1. G5: 12/12 tiny graphs exact for each of seeds 42, 43, and 44 individually
+   within 5,000 steps.
+2. G6: raw-thresholded balanced visited-state accuracy >= 0.98 under
+   `oracle_conditioned` inputs on untouched IID validation, for each seed
+   individually.
+3. G7: monotonicity-corrected autonomous graph-exact first-reach accuracy >=
+   0.90 on untouched IID validation, for each seed individually.
+
+Every seed is reported with its per-seed value plus the across-seed mean and
+standard deviation. No best seed, replacement seed, or seed-level exclusion is
+permitted.
 
 **Secondary execution endpoints**
 
@@ -120,7 +139,8 @@ G5 records the first all-exact step and uses no internal tune split.
 - unreachable-node ever-false-positive rate;
 - premature, delayed, and missed reach rates;
 - first-error-step distribution;
-- teacher-forced transition error;
+- oracle-conditioned transition error with latent carryover, including raw
+  and corrected representations separately;
 - autonomous rollout error and final error;
 - predicted convergence agreement;
 - permutation hard-state mismatches and float error.
@@ -136,16 +156,16 @@ All gates must pass for a Phase 1A GO. G0 is a precondition.
 
 | Gate | Pass criterion |
 |---|---|
-| G0 | Human approval recorded; training authorized; run count within budget |
+| G0 | Execution approval recorded; human approval and training explicitly authorized; run count within budget |
 | G1 | Six Phase 0 hashes and dataset content hash unchanged; commits present |
 | G2 | MAX-REACH and MIN-PLUS controls match oracle on all Phase 1A dataset graphs, all splits; 0 mismatches |
 | G3 | Runtime trainable parameters = 42,498 and < 1,000,000 |
 | G4 | Up to 20 graphs per split (all 12 tiny); hard-state mismatch = 0; float logit error <= 1e-5 |
-| G5 | 12/12 tiny graphs exact for 3/3 seeds within 5,000 steps |
-| G6 | TF-sequence untouched-IID balanced visited-state accuracy >= 0.98; both classes present |
-| G7 | Autonomous untouched-IID graph exact first-reach accuracy >= 0.90 |
+| G5 | 12/12 tiny graphs exact for each of seeds 42, 43, 44 individually within 5,000 steps |
+| G6 | Raw-thresholded untouched-IID balanced visited-state accuracy >= 0.98 under oracle-conditioned inputs, each seed individually; both classes present |
+| G7 | Monotonicity-corrected autonomous untouched-IID graph-exact first-reach accuracy >= 0.90, each seed individually |
 | G8 | Peak CUDA allocated < 6 GiB; <= 30 min/run; <= 3 h total |
-| G9 | Config, seeds, checkpoints, raw metrics, environment complete; same-seed exact on CPU or <= 1e-6 on GPU |
+| G9 | Dataset regeneration is byte-identical; checkpoint inference is deterministic on CPU; full training provenance is complete. A full same-seed training replication is a separate authorization, not an extra Phase 1A run. |
 | G10 | No OOD seed use, file, target, or evaluation |
 
 Thresholds are not to be changed after observing results. A failure is
@@ -158,8 +178,10 @@ reported as a failure.
   feature selection, or threshold selection.
 - Graph-level bootstrap intervals use 1,000 resamples over graphs.
 - No node-level or timestep-level independent-sample claims.
-- The failure predictor is fitted only after the model seed and checkpoint are
-  selected on internal tune and the diagnostic split is opened.
+- Failure predictors are not fitted under the current implementation
+  authorization. If later authorized, fitting starts only after all three
+  checkpoints are frozen and the diagnostic split is opened; seed 42 is
+  pre-specified for the primary exploratory analysis.
 - Predictor features P1/P3/P4 are labeled oracle-assisted.
 - The predictor experiment is inconclusive if fewer than 10 failures or
   10 successes occur, prevalence is outside [0.10, 0.90], or the selected
@@ -171,7 +193,7 @@ reported as a failure.
 1. G1 fails: stop before any dataset generation. G2 fails: stop before
    model training.
 2. G3 parameter mismatch: stop before the first optimizer step.
-3. G5 fails: stop before main training.
+3. G5 fails for any seed: stop before main training.
 4. Resource ceiling exceeded: stop the run and report.
 5. G6 or G7 fails: NO-GO for Phase 1B; no threshold tuning or extra seeds.
 6. Any OOD access: stop and report a protocol violation.

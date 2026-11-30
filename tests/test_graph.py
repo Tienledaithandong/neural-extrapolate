@@ -53,7 +53,7 @@ def test_rejects_self_loops_duplicates_and_bad_weights() -> None:
     with pytest.raises(ValueError, match="positive"):
         SparseGraph.from_edges(2, [(0, 1)], weights=[0])
     with pytest.raises(ValueError, match="integer"):
-        SparseGraph.from_edges(2, [(0, 1)], weights=[1.5])
+        SparseGraph.from_edges(2, [(0, 1)], weights=[1.5])  # type: ignore[list-item]
     with pytest.raises(ValueError, match="booleans"):
         SparseGraph.from_edges(2, [(0, 1)], weights=[True])
 

@@ -15,18 +15,24 @@ Protocol: configs/phase0_protocol.json (SHA-256
 source commit: 73c9bd42bd441b945229f4bb5739e322b679f989. See
 docs/PHASE0_RESULTS.md and results/phase0/pilot/metrics.json.
 
-This is engineering validation only. No neural model exists, no training has
-run, and the depth/local-error/topology hypothesis is untested. Phase 1A
-planning is authorized; Phase 1A execution and every training run require a
-new frozen protocol and explicit human authorization. The reserved OOD-test
-split remains ungenerated and closed.
+This is engineering validation only. No neural model has been trained, no
+optimizer step has run, and the project H0-H3 failure hypotheses are untested.
+Phase 1A received a conditional scientific GO for protocol correction and
+CPU-only implementation/verification; execution remains unauthorized. The
+reserved OOD-test split remains ungenerated and closed.
 
-A Phase 1A scientific planning packet is present under `docs/phase1a/` with
-proposed protocol `configs/phase1a/proposed_protocol.json`. Its status is
-`proposed-pending-human-approval`. The packet contains no implementation,
-dataset, checkpoint, run, or result. No Phase 1A dataset generation, model
-implementation, training, GPU experiment, or OOD evaluation is authorized.
-A protocol hash or a planning commit is not authorization.
+A Phase 1A implementation packet is present under `docs/phase1a/` with
+protocol `configs/phase1a/proposed_protocol.json` version 0.2.0. Its status is
+`proposed-pending-execution-approval`. The packet contains controls, a dataset
+builder, an untrained model, losses, metrics, training infrastructure, tests,
+and documentation. It contains no formal Phase 1A dataset, checkpoint from a
+training run, optimizer-step log, or result. Formal dataset generation,
+training, GPU workloads, predictor fitting, and OOD evaluation remain
+unauthorized. A protocol hash, passing test, or commit is not execution
+authorization.
+
+Current Phase 1A counters: formal datasets generated 0; training runs 0;
+optimizer steps 0; GPU experiments 0; OOD accesses 0.
 
 ## Instruction precedence
 
@@ -64,9 +70,10 @@ When instructions conflict, stop and ask the human researcher.
 
 - Phase 0 is CPU-only.
 - No neural-network training is authorized in Phase 0.
-- Phase 1A planning is authorized. No Phase 1A dataset generation, model
-  implementation, training, GPU experiment, or OOD evaluation begins until
-  explicit human authorization names the approved protocol and budget.
+- Phase 1A implementation and CPU-only synthetic verification are authorized
+  under the conditional GO. Formal dataset generation, training, GPU
+  experiments, and OOD evaluation require a separate explicit authorization
+  naming the approved protocol hash and budget.
 - Future neural models must have fewer than 1,000,000 trainable parameters and
   must fit within 8 GB VRAM on the RTX 4060 Laptop GPU. Profile before running.
 - Do not use pretrained language models, external inference APIs, or unreviewed

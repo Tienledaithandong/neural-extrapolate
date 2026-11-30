@@ -1,9 +1,11 @@
 # Research Plan
 
 Status: Phase 0 complete with a mechanical GO for Phase 1 planning.
-Phase 1A scientific planning packet is proposed and pending human approval.
-No Phase 1A dataset, model, training run, GPU experiment, or OOD evaluation
-is authorized. This document is a plan, not a result.
+Phase 1A received a conditional scientific GO for protocol correction and
+CPU-only implementation/verification. Its implementation packet is proposed
+and pending execution approval. No formal Phase 1A dataset, training run,
+optimizer step, GPU experiment, predictor fit, or OOD evaluation is authorized.
+This document is a plan, not a result.
 
 ## 1. Question
 
@@ -31,8 +33,8 @@ decomposition, which remains a later confirmatory question.
 |---|---|
 | Phase 0 | complete; 7/7 frozen gates passed; human acceptance pending |
 | Phase 1A planning | this packet; proposed |
-| Phase 1A implementation | not authorized |
-| Phase 1A dataset generation | not authorized |
+| Phase 1A implementation | authorized: CPU-only conditional GO |
+| Phase 1A formal dataset generation | not authorized |
 | Phase 1A training / GPU | not authorized |
 | Phase 1B OOD evaluation | not authorized |
 
@@ -47,9 +49,10 @@ a clean planning commit is not human authorization.
 - **H1 (depth).** After controlling for graph size and observable topology,
   instances that require more synchronous rounds have higher failure rates
   and larger errors.
-- **H2 (local transition error).** Teacher-forced local transition error adds
-  out-of-sample predictive information about graph-level failure beyond
-  depth and topology.
+- **H2 (local transition error).** Transition error adds out-of-sample
+  predictive information about graph-level failure beyond depth and topology.
+  Phase 1A can only probe the oracle-conditioned version with latent
+  carryover, which is not a pure local-error measure.
 - **H3 (topology).** Observable topology descriptors add out-of-sample
   predictive information beyond depth and local transition error.
 - **H0 (null).** None of the three components adds information beyond a
@@ -60,17 +63,23 @@ design, OOD split, or confirmatory analysis needed to test them.
 
 ### 3.2 Phase 1A hypotheses
 
-- **H1A (tiny learnability).** The model can fit the 12-graph tiny set.
-- **H1B (local transition).** The model learns the one-step BFS transition
-  under oracle-state input.
-- **H1C (autonomous execution).** The model executes BFS autonomously on
-  IID validation graphs with high graph-exact first-reach accuracy.
-- **H1D (exploratory failure association).** Graph-level failure is
-  associated with depth, observable topology, or local transition error.
+Phase 1A uses separate feasibility identifiers; historical `H1A-H1D` names
+are aliases only and do not replace project H0-H3.
 
-Falsification: H1A fails if G5 fails; H1B fails if G6 fails; H1C fails if
-G7 fails; H1D is exploratory and is not a gate. A failed gate is reported,
-not repaired by changing thresholds or adding runs.
+- **F0 (alias H0A; trivial-baseline sanity).** The trained baseline beats
+  all-unvisited, all-visited, and source-only behavior.
+- **F1 (alias H1A; tiny learnability).** The model can fit the 12-graph tiny set.
+- **F2 (alias H1B; oracle-conditioned transition).** The model learns the
+  next-state transition under oracle-conditioned inputs with latent carryover.
+- **F3 (alias H1C; autonomous execution).** The model executes BFS
+  autonomously on IID validation with high graph-exact first-reach accuracy.
+- **D1-D3 (alias H1D; exploratory failure association).** Graph-level failure
+  is associated with depth, oracle-conditioned transition error, or topology.
+
+Falsification: F1 fails if G5 fails for any seed; F2 fails if G6 fails for any
+seed; F3 fails if G7 fails for any seed; D1-D3 are exploratory and are not a
+gate. A failed gate is reported, not repaired by changing thresholds or
+adding runs.
 
 ## 4. Operational definitions
 
@@ -91,11 +100,12 @@ reported separately. The number of improved labels is not depth.
 
 ### 4.3 Local transition error
 
-Phase 1A measures `TF-sequence`: the model receives the oracle observed
-state at each round but carries its own latent hidden state. This is
-`oracle-state input, latent carryover`, not an oracle hidden-state
-intervention. The model's own-state one-step error is a separate question;
-`TF-reset` is explicitly not implemented.
+Phase 1A measures the **oracle-conditioned transition error with latent
+carryover**: the model receives the oracle observed state at each round but
+carries its own latent hidden state. This is not an oracle hidden-state
+intervention, not a pure local one-step error, and not a Markovian model. The
+model's own-state one-step error is a separate question; a state-reset
+diagnostic is explicitly not implemented.
 
 ### 4.4 Topology
 
@@ -164,9 +174,10 @@ sampling, mixed precision, Optuna, extra seeds, or distributed training.
 ### 6.5 Gates
 
 G1 Phase 0 integrity; G2 exact controls; G3 parameter count; G4 permutation
-equivariance; G5 12/12 tiny exact for 3/3 seeds; G6 TF-sequence balanced
-visited accuracy >= 0.98 on untouched IID validation; G7 autonomous graph
-exact first-reach >= 0.90 on untouched IID validation;
+equivariance; G5 12/12 tiny exact for each of seeds 42, 43, and 44; G6 raw
+thresholded oracle-conditioned balanced visited accuracy >= 0.98 on untouched
+IID validation; G7 autonomous graph-exact first-reach >= 0.90 on untouched IID
+validation;
 G8 resource ceilings; G9 reproducibility; G10 OOD isolation. G0 requires
 recorded human approval before any execution.
 

@@ -65,8 +65,9 @@ main run may stop before 20,000 steps. It may not extend beyond 20,000.
 8. Freeze checkpoints, then evaluate untouched IID validation and the
    permutation checks.
 9. If G6 or G7 fails, declare NO-GO for Phase 1B and do not tune.
-10. Open the development diagnostic split only after the model seed is
-    selected on internal tune; fit the pre-registered failure predictors.
+10. Freeze all three checkpoints. The primary exploratory diagnostic uses
+    pre-specified seed 42; all seeds are reported descriptively. Failure
+    predictors are not fitted under the current authorization.
 
 No stage may be skipped because an earlier stage looked promising. A failed
 gate is a result, not an invitation to add runs.
@@ -101,21 +102,32 @@ Every run records:
 
 A run without these fields is not a confirmatory artifact.
 
+Reproducibility is reported at three separate levels: dataset regeneration
+(byte-identical arrays and content hash), checkpoint inference (same checkpoint
+and input, deterministic CPU hard states and logits within the stated
+tolerance), and full training replication (requires a separately authorized
+rerun and is not claimed). No extra training run is performed to assert the
+third level.
+
 ## 6. Current authorization
 
 | Activity | Status |
 |---|---|
 | Phase 1A planning | authorized |
-| Dataset generation | not authorized |
-| Model implementation | not authorized |
-| Training | not authorized |
+| Model/control/test implementation | authorized, CPU-only conditional GO |
+| Formal dataset generation | not authorized |
+| Dataset target access for model evaluation | not authorized |
+| Training / optimizer steps | not authorized |
 | GPU experiments | not authorized |
-| OOD evaluation | not authorized |
+| Failure-predictor fitting | not authorized |
+| OOD generation or evaluation | not authorized |
 | Package installation | not authorized |
 
 The proposed six runs are a budget request for later human approval, not an
-authorization. A protocol hash, a passing documentation check, or a
-successful planning commit does not authorize execution.
+authorization. A protocol hash, a passing test suite, implementation commit, or
+documentation check does not authorize dataset generation or execution. The
+current implementation counters are: formal datasets generated 0, training
+runs 0, optimizer steps 0, GPU experiments 0, OOD accesses 0.
 
 ## 7. Budget rationale
 

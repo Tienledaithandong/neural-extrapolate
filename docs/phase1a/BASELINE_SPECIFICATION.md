@@ -1,7 +1,9 @@
 # Phase 1A Baseline Specification
 
-Status: proposed; no model, training loop, dataset, or checkpoint exists yet.
-Primary task: synchronous BFS on finite sparse graphs.
+Status: proposed-pending-execution-approval; the model, losses, metrics, and
+training infrastructure are implemented but no formal dataset, training run,
+optimizer step, or checkpoint from a run exists. Primary task: synchronous BFS
+on finite sparse graphs.
 
 This specification defines one learned baseline. It is deliberately the
 smallest architecture that exposes the scientific question. No architecture
@@ -54,36 +56,38 @@ It predicts rounds `t = 1, ..., n` only. The initial state is not a target.
 
 ## 3. Graph batch representation
 
-Let a batch contain `B` graphs. Nodes and arcs are concatenated; no dense
-adjacency matrix is materialized.
+Let a batch contain `B` graphs. Nodes are padded to a common node dimension
+`N = max_g n_g`; no dense adjacency matrix is materialized.
 
 | Tensor | Shape | Meaning |
 |---|---|---|
 | `edge_index` | `[2, E]`, int64 | row 0 source, row 1 destination; arcs offset per graph |
-| `node_batch` | `[N]`, int64 | graph index for every node |
-| `graph_ptr` | `[B+1]`, int64 | node offsets per graph |
-| `source` | `[N]`, float32 | 1 at the source, 0 elsewhere |
-| `x` | `[N, 3]`, float32 | `[visited, frontier, source]` |
-| `h` | `[N, 64]`, float32 | latent node state |
+| `edge_batch` | `[E]`, int64 | graph index for every arc |
+| `node_mask` | `[B, N]`, bool | true for real nodes, false for padded positions |
+| `source` | `[B]`, int64 | source node index per graph |
+| `x` | `[B, N, 3]`, float32 | `[visited, frontier, source]` |
+| `h` | `[B, N, 64]`, float32 | latent node state |
 
 `E` counts directed arcs. Undirected graphs contribute two arcs per edge.
-There are no cross-graph arcs and no padding nodes. `N = graph_ptr[-1]`.
-
-`T_max(g) = n_g`, the number of nodes in graph `g`. A batched rollout loops
-`t = 1, ..., max_g n_g` and freezes graph `g` after `n_g` rounds. Metrics
-are computed only for `t <= n_g`. The global loop bound is a batch
-implementation detail, not an oracle depth.
+There are no cross-graph arcs. Padding positions are masked, carry no target,
+and never enter a loss. `T_max(g) = n_g`; a batched rollout loops
+`t = 1, ..., max_g n_g`. Metrics are computed only for `t <= n_g`; later
+positions are masked. The global loop bound is a batch implementation
+detail, not an oracle depth.
 
 ## 4. Encoder
 
 ```text
-x_v(0) = [ r_v(0), f_v(0), source_v ]
-h_v(0) = ReLU( W_e2 ReLU( W_e1 x_v(0) + b_e1 ) + b_e2 )
+x_v(t) = [ r_v(t), f_v(t), source_v ]
+z_v(t) = ReLU( W_e2 ReLU( W_e1 x_v(t) + b_e1 ) + b_e2 )
+h_v(0) = 0
 ```
 
-`W_e1` is `[64, 3]`, `W_e2` is `[64, 64]`. There is no separate zero
-hidden initialization; the encoded initial state is the GRU initial hidden
-state.
+`W_e1` is `[64, 3]`, `W_e2` is `[64, 64]`. The latent GRU state starts at
+exactly zero for every node and batch. The encoded per-round features `z`
+supply incoming messages; the raw current features `x` are concatenated with
+the aggregated message as the GRU input. The latent state is not initialized
+from the encoded initial state.
 
 Why encode `source` instead of hard-coding source visited forever? The
 source indicator is an input feature and the monotonic rollout rule
@@ -96,34 +100,39 @@ the transition-learning problem.
 At round `t`, for every arc `(u, v)`:
 
 ```text
-m_{u -> v}(t) = ReLU( W_m2 ReLU( W_m1 [h_u(t); h_v(t)] + b_m1 ) + b_m2 )
+m_{u -> v}(t) = ReLU( W_m2 ReLU( W_m1 [z_u(t); z_v(t)] + b_m1 ) + b_m2 )
 ```
 
-`W_m1` is `[64, 128]`, `W_m2` is `[64, 64]`. The final ReLU makes every
-message nonnegative, so zero is a neutral value for the empty-neighborhood
-case.
+Messages use the encoded current features `z`, not the GRU latent state
+`h`; the latent state enters only through the GRU update. `W_m1` is `[64, 128]`, `W_m2` is `[64, 64]`. The final ReLU makes every
+message nonnegative. The implementation still excludes the zero initial value
+from the reduction, so the empty-neighborhood value is explicit rather than a
+side effect of message nonnegativity.
 
 For each destination `v`:
 
 ```text
-a_v(t) = max( 0, max_{u in N^-(v)} m_{u -> v}(t) )
+a_v(t) = max_{u in N^-(v)} m_{u -> v}(t)    if N^-(v) is nonempty
+a_v(t) = 0                                  otherwise
 ```
 
 In a batch, this is a segmented maximum over destination indices. The
-implementation may use `torch.zeros(...).index_reduce_(0, dst, messages,
-"amax", include_self=True)`. The initial zero implements the empty-set
-value. No self-loop is added; persistence is carried by the GRU hidden
-state and the explicit `r_v(t)` input.
+implementation uses `torch.zeros(...).scatter_reduce_(0, dst, messages,
+"amax", include_self=False)`. The zero-initialized output remains zero when a
+destination has no observed incoming message. No self-loop is added;
+persistence is carried by the GRU hidden state and the explicit `r_v(t)`
+input.
 
 The GRU update is
 
 ```text
-input_v(t) = [ a_v(t); x_v(t) ]
+input_v(t) = [ x_v(t); a_v(t) ]
 h_v(t+1) = GRU( input_v(t), h_v(t) )
 ```
 
-with input dimension `64 + 3 = 67` and hidden dimension 64. The same GRU
-and the same message MLP are used at every round.
+with input dimension `3 + 64 = 67` and hidden dimension 64; the raw three
+features precede the aggregated message. The same GRU and the same message
+MLP are used at every round.
 
 ## 6. Decoder and hard state
 
@@ -140,7 +149,7 @@ frontier head is an auxiliary training signal.
 During autonomous rollout, visited state is monotone:
 
 ```text
-r_hat_v(t+1) = r_hat_v(t) OR ( sigmoid(logit_r,v(t+1)) >= 0.5 )
+r_hat_v(t+1) = r_hat_v(t) OR ( sigmoid(logit_r,v(t+1)) > 0.5 )
 f_hat_v(t+1) = r_hat_v(t+1) AND NOT r_hat_v(t)
 x_hat_v(t+1) = [ r_hat_v(t+1), f_hat_v(t+1), source_v ]
 ```
@@ -155,6 +164,16 @@ constraint, not a learned transition and not an oracle input. It also
 prevents the model from un-visiting a node, which the exact algorithm never
 does.
 
+The raw thresholded state is `1[logit > 0]` before OR-correction. The
+corrected state is the OR above. Even in oracle-conditioned mode, the
+corrected state uses the previous corrected prediction, never the oracle
+visited target; oracle truth enters only through the observed input and the
+comparison target. Every intervention is recorded; raw and corrected
+correctness are separate outputs. A prediction that is only correct
+after correction is not counted as raw correctness. The corrected state is
+used for autonomous rollout and graph-exact first-reach gates; the raw state
+is used for raw balanced accuracy and G6.
+
 The first predicted reach time is
 
 ```text
@@ -162,21 +181,24 @@ tau_hat(v) = first t >= 0 with r_hat_v(t) = 1,
 ```
 or `-1`/`never` if the node is not visited by `T_max(g) = n_g`.
 
-## 7. Teacher forcing and oracle-state evaluation
+## 7. Oracle-conditioned evaluation and autonomous rollout
 
 Three modes must be kept distinct.
 
-### 7.1 Sequence teacher forcing (`TF-sequence`)
+### 7.1 Oracle-conditioned transitions (`oracle_conditioned`)
 
 At each round, replace the model input state with the oracle state
 `x_v(t)`, but carry the model hidden state `h_v(t)` from the previous
-teacher-forced round. Predict `x_v(t+1)` and compare it with the oracle.
+oracle-conditioned round. Predict `x_v(t+1)` and compare it with the oracle.
 
-This measures one-step output error given the correct observed state. The
-hidden state is still the model latent state, not an oracle hidden state.
-Reports must say `oracle-state input, latent carryover`.
+This is the **oracle-conditioned transition error with latent carryover**.
+It conditions on the correct observed state, but the hidden state carries
+history and is not an oracle hidden state. It is therefore not a pure local
+one-step transition error and does not define a Markovian model. Reports
+must use that exact label and must not describe the result as a local or
+memoryless error.
 
-### 7.2 State-reset diagnostic (`TF-reset`, not implemented in Phase 1A)
+### 7.2 State-reset diagnostic (not implemented in Phase 1A)
 
 Re-encode the oracle state at each round and discard the latent history.
 This is an explicit-state Markovian diagnostic, not the recurrent model.
@@ -223,6 +245,9 @@ reject any mismatch. The cap is 1,000,000; the baseline uses 4.25% of it.
 
 ## 9. Initialization and determinism
 
+- Every run constructs a fresh `BFS-MPNN-GRU-64`; no checkpoint, weight, or
+  optimizer state is inherited across seeds or stages. Tiny and main runs are
+  separate fresh initializations.
 - Set Python, NumPy, and PyTorch seeds from the model seed before model
   construction and data-order generation.
 - Initialize every Linear weight and every GRU `weight_ih`/`weight_hh` with
@@ -254,10 +279,12 @@ reject any mismatch. The cap is 1,000,000; the baseline uses 4.25% of it.
 | Main budget | 20,000 optimizer steps per seed |
 | Tiny-overfit budget | 5,000 optimizer steps per seed |
 | Evaluation interval | every 500 steps |
-| Early stopping | patience 10 evaluations on internal tune graph exact (main runs); tiny stops at first all-exact checkpoint |
+| Early stopping | patience 10 evaluations without improving the lexicographic internal-tune criterion (main runs); tiny stops at first all-exact checkpoint |
 | Seeds | 42, 43, 44 |
 
-Training uses `TF-sequence`. No scheduled sampling is used in Phase 1A; it
+Training uses `oracle_conditioned` inputs with the exact label
+**oracle-conditioned transition error with latent carryover**. No scheduled
+sampling is used in Phase 1A; it
 would add an unregistered curriculum variable. The loss is applied at every
 round `t = 1, ..., n_g` and every node, including unreachable nodes, whose
 visited/frontier targets are zero.
@@ -265,8 +292,9 @@ visited/frontier targets are zero.
 The 240-graph train pool is split once into 192 optimization graphs and 48
 internal tune graphs; the tune split is selected by the deterministic
 graph-grouped rule in the data protocol. Main-run checkpoint selection uses
-internal tune graph exact first-reach accuracy, then balanced visited-state
-accuracy, then lower internal tune loss. IID validation is never consulted
+internal tune graph-exact first-reach accuracy (corrected autonomous), then
+raw-thresholded balanced visited-state accuracy under oracle-conditioned
+inputs, then lower internal tune loss. IID validation is never consulted
 for early stopping, checkpoint selection, or seed selection.
 
 Tiny-overfit runs are a learnability check, not a generalization estimate.
@@ -274,15 +302,17 @@ They are evaluated on all 12 tiny graphs every 500 steps and stop at the first
 all-exact checkpoint or at 5,000 steps. G5 records the first exact step per
 seed; no internal tune split is used for the tiny stage.
 
-All three seeds are reported. The model seed used for the failure-prediction
-diagnostic is selected on internal tune and recorded before the diagnostic
-split is opened.
+All three seeds are reported with per-seed values and mean/standard
+deviation. No best seed is selected. The primary exploratory
+diagnostic uses pre-specified seed 42, fixed before the diagnostic split is
+opened; seeds 43 and 44 are descriptive robustness checks.
 
 ## 11. Batching, masking, and edge cases
 
-- No padding nodes. The batch is a concatenation with explicit offsets.
-- The segment-max includes the initial zero for every node, implementing
-  the empty-neighborhood semantics.
+- Padded node positions are masked. The batch uses a common node dimension
+  and an arc graph-index vector, not a concatenated segment representation.
+- The segment-max reduces only observed incoming messages; the zero-
+  initialized output implements the empty-neighborhood semantics.
 - Unreachable nodes are not removed from training. They teach the model to
   keep visited at zero. They are handled separately in the unreachable
   false-positive metric.
@@ -298,15 +328,22 @@ split is opened.
 
 ## 12. Inference and evaluation outputs
 
-For each graph and round, the baseline exports:
+For each graph and round, the baseline exports five distinct prediction
+representations plus audit data:
 
-- visited probability and hard visited state;
-- auxiliary frontier logit and derived frontier state;
-- first predicted reach time per node;
-- predicted convergence round, defined as the first empty derived frontier;
-- per-round correctness indicators against the oracle;
-- graph-level exact flag;
-- permutation-check tensors when selected.
+- `raw_logit`: the visited logit before any threshold or correction;
+- `raw_thresholded`: `1[raw_logit > 0]`, the only representation used for raw
+  correctness and for G6;
+- `monotonicity_corrected`: `previous_corrected OR raw_thresholded`;
+- `derived_frontier`: `monotonicity_corrected AND NOT previous_corrected`;
+- `auxiliary_frontier`: `1[auxiliary_frontier_logit > 0]`, a separate head
+  that is never substituted for the derived frontier in rollout.
+
+It also exports first predicted reach time per node, predicted convergence
+round (first empty derived frontier), per-round correctness indicators for
+both raw and corrected states, monotonicity-intervention masks and counts,
+graph-level exact flags, and permutation-check tensors when selected. A
+corrected prediction is never silently counted as a raw correct prediction.
 
 Raw per-node and per-round arrays are retained so that metrics can be
 recomputed without rerunning the model. Aggregate metrics alone are not
@@ -323,7 +360,7 @@ sufficient for audit.
 - No positional or structural encodings beyond the source indicator and
   the explicit algorithmic state.
 - No architecture search, hyperparameter sweep, or seed expansion.
-- No training in this planning task.
+- No training is authorized in the implementation task.
 
 ## 14. Known risks in the specification
 
@@ -334,8 +371,8 @@ sufficient for audit.
 2. The auxiliary frontier head is not used for rollout. If it diverges from
    the derived frontier, that is a diagnostic finding, not a reason to
    switch the primary output after the fact.
-3. The latent GRU state remains unobservable. No teacher-forcing result may
-   be described as an oracle hidden-state result.
+3. The latent GRU state remains unobservable. No oracle-conditioned result
+   may be described as an oracle hidden-state result.
 4. The 42,498-parameter count is analytical and must be verified at runtime
    before any training step.
 5. The model may learn a shortcut from the explicit state rather than a

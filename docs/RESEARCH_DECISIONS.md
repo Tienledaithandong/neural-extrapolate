@@ -223,7 +223,39 @@ experiment, or OOD evaluation is authorized. Authorized training runs: 0.
 The 98%/90% gates are proposed, not calibrated. A protocol hash is not
 authorization.
 
-Status: proposed-pending-human-approval.
+Status: historical; superseded by D-014 for implementation and execution status.
+
+## D-014 - Phase 1A conditional GO: implementation only, execution still closed
+
+Date: 2026-11-30
+
+Decision: Accept the Phase 1A review's conditional scientific GO for protocol
+correction, CPU-only implementation, and lightweight synthetic verification.
+Protocol v0.2.0 records amendment PA-001, covering all seven review findings.
+Formal dataset
+generation, optimizer steps, neural training, GPU workloads, predictor fitting,
+and OOD access remain unauthorized. The packet status is
+`proposed-pending-execution-approval`.
+
+Reason: The review found scientific defects in the planned first-reach
+control claim, prediction-representation accounting, diagnostic naming,
+multi-seed gate reporting, predictor nomenclature and preprocessing, and
+reproducibility scope. Implementation is needed to test those corrections
+mechanically, but implementation is not execution authorization.
+
+Evidence: docs/phase1a/PROTOCOL_AMENDMENT_001.md; `pytest` CPU suite; Ruff and
+Mypy results; the untrained model and builders in `src/` and `experiments/`.
+Protocol v0.2.0 SHA-256:
+`c75b5b68a4a7e990ab56c71f6f1db803ab034ff08fb133dba4c12823b3a2c1c2`.
+No formal dataset, training run, optimizer-step log, or result exists.
+
+Boundaries: formal datasets generated 0; training runs 0; optimizer steps 0;
+GPU experiments 0; OOD accesses 0. The v0.1.0 hash and historical planning
+record are preserved. Any execution requires a new explicit authorization
+naming the v0.2.0 hash and budget.
+
+Status: active; implementation complete for this authorization, execution
+pending.
 
 ## Deviation template
 

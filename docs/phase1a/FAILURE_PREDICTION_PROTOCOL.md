@@ -4,9 +4,10 @@ Status: proposed, exploratory, and dependent on observing enough model
 failures. No predictor has been fitted.
 
 This experiment asks whether graph-level BFS rollout failure is associated
-with computational depth, graph topology, or local transition error. It is
-not a confirmatory test of the H1-H3 theory and it is not a deployable
-failure-warning system in Phase 1A.
+with computational depth, graph topology, or oracle-conditioned transition
+error with latent carryover. It is not a confirmatory test of the H1-H3
+theory and it is not a deployable failure-warning system in Phase 1A.
+No predictor is fitted under the current implementation authorization.
 
 ## 1. Data source and leakage boundary
 
@@ -18,12 +19,12 @@ Predictor rows are whole graphs, never individual nodes or timesteps.
 | Development diagnostic | primary predictor development and evaluation |
 | Reserved OOD test | forbidden; never generated or opened |
 
-The model checkpoint and seed are selected on the 48-graph internal tune
-split before the development diagnostic split is opened. IID validation is
-not used for this selection. The selected seed is recorded. All three seeds
-may be reported descriptively, but the primary predictor analysis uses the
-pre-selected seed so that rows are not repeated across seeds as if they were
-independent.
+Each seed's checkpoint is selected independently on the 48-graph internal
+tune split before the development diagnostic split is opened. IID validation
+is not used for this selection, and no seed is selected by performance. The
+primary predictor analysis uses pre-specified seed 42; seeds 43 and 44 are
+descriptive robustness checks. Rows from different seeds are never pooled as
+independent samples.
 
 The development diagnostic split has BFS depth 9-16 while training has
 depth 1-8. It is a near-OOD development resource. Results from it are
@@ -52,31 +53,33 @@ target. A graph with one wrong node and a graph with every node wrong are
 both `failure = 1`; the continuous target preserves that difference.
 
 Graph exact success is the complement of `failure`. The target is computed
-from the autonomous rollout, not from teacher forcing.
+from the autonomous rollout, not from oracle-conditioned inputs.
 
 ## 3. Predictors
 
-Four pre-specified feature sets are compared. A size-only baseline `P0` is
-included to show whether topology adds anything beyond graph size.
+Five pre-specified feature sets are compared. These predictors are **not
+fitted or run in the Phase 1A implementation task** (`fitting_authorized =
+false`); only their definitions and evaluation rules are frozen.
 
-| ID | Features | Availability |
-|---|---|---|
-| P0 | `n`, `m`, density | observable before execution |
-| P1 | exact BFS depth | oracle-assisted |
-| P2 | topology statistics | observable before execution |
-| P3 | local transition-error summaries | oracle-assisted |
-| P4 | P1 + P2 + P3 | mixed; not deployable |
+| ID | Name | Features | Availability |
+|---|---|---|---|
+| P0 | `P0_basic_structural` | `n`, `m`, density | observable basic structural baseline |
+| P1 | `P1_oracle_depth` | exact BFS depth | oracle-assisted |
+| P2 | `P2_observable_topology` | topology statistics | observable, deployable |
+| P3 | `P3_oracle_local_error` | oracle-conditioned transition-error summaries | oracle-assisted |
+| P4 | `P4_combined_oracle_assisted` | P1 + P2 + P3 | mixed; not deployable |
 
 ### 3.1 P1: computational depth
 
-P1 contains `depth` and `log1p(depth)`. Depth is the exact BFS depth from
-the source. It requires running the oracle, so P1 is an oracle-assisted
-diagnostic. A deployable depth estimate is not available in Phase 1A.
+`P1_oracle_depth` contains `depth` and `log1p(depth)`. Depth is the exact BFS
+depth from the source. It requires running the oracle, so P1 is an
+oracle-assisted diagnostic. A deployable depth estimate is not available in
+Phase 1A.
 
 ### 3.2 P2: observable topology
 
-P2 contains only features computable from the graph and source without
-running BFS:
+`P2_observable_topology` contains only features computable from the graph
+and source without running BFS:
 
 - `log1p(n)`, `log1p(m)`, density;
 - mean degree, maximum degree, degree variance;
@@ -89,19 +92,21 @@ No distance, diameter, eccentricity, reachable fraction, depth, or
 oracle-derived feature is allowed in P2. Degree and component features are
 structural, not target leakage.
 
-### 3.3 P3: local transition error
+### 3.3 P3: oracle-conditioned transition error
 
-P3 summarizes `TF-sequence` local errors:
+`P3_oracle_local_error` summarizes the **oracle-conditioned transition error
+with latent carryover**. The features are:
 
-- mean balanced one-step error over rounds with both classes;
-- maximum balanced one-step error;
+- mean balanced error over rounds with both classes;
+- maximum balanced error;
 - error at the first predicted round;
-- error at the final predicted round.
+- error at the final predicted round;
+- monotonicity-correction rate, kept as a separate feature.
 
-Every P3 feature uses oracle next-state targets or oracle state inputs. P3
-is oracle-assisted and cannot be computed at deployment without the
-algorithm's answer. It is a diagnostic probe of the local-error hypothesis,
-not a deployable warning signal.
+Every P3 feature uses oracle next-state targets or oracle state inputs and
+the carried latent state. P3 is oracle-assisted and cannot be computed at
+deployment without the algorithm's answer. It is not a pure local or
+Markovian error probe; reports must use the full diagnostic label.
 
 If a graph has no round with both classes, its mean and maximum balanced
 error are undefined. Such a graph is excluded from P3 and P4 analyses; the
@@ -111,9 +116,10 @@ difference is computed on one fixed row set.
 
 ### 3.4 P4: combined
 
-P4 concatenates P1, P2, and P3. It is also oracle-assisted because it
-contains P1 and P3. If P4 does not outperform simpler sets, that is a
-negative result and must be reported.
+`P4_combined_oracle_assisted` concatenates P1, P2, and P3. It is also
+oracle-assisted because it contains P1 and P3, and is not deployable. If P4
+does not outperform simpler sets, that is a negative result and must be
+reported.
 
 ## 4. Predictor models
 
@@ -124,10 +130,14 @@ Only two low-capacity estimators are used:
 | binary failure | L2 logistic regression | `C = 1.0` |
 | continuous error | ridge regression | `alpha = 1.0` |
 
-Features are standardized using training-fold means and standard deviations
-only. No feature selection, interaction search, polynomial expansion, tree
-ensemble, boosting, or hyperparameter tuning is performed. The same
-preprocessing is applied to every feature set.
+All preprocessing is fitted **inside each training fold**: imputation (if
+needed), standardization means and standard deviations, and any other
+transformation are estimated from that fold's training rows only and then
+applied unchanged to its test rows. No target, test-fold statistic, or
+full-dataset statistic enters preprocessing. No feature selection,
+interaction search, polynomial expansion, tree ensemble, boosting, or
+hyperparameter tuning is performed. The same fold-local preprocessing rule is
+applied to every feature set.
 
 The logistic intercept is fitted; no class weighting is used, so predicted
 probabilities remain comparable for log loss and Brier score. Balanced
@@ -144,9 +154,12 @@ Fold assignment is stratified by family and, for the binary target, by
 failure status where possible. The fold seed is fixed before seeing model
 outcomes. There is no random node-level or timestep-level split.
 
-Each graph contributes one row. A graph with multiple model seeds does not
-contribute multiple rows to the primary analysis. The selected seed is
-frozen first; other seeds are descriptive robustness checks.
+Each graph contributes one row per reported seed, but the primary analysis
+does not pool seed rows as independent samples. The primary exploratory row
+set is the pre-specified seed 42, frozen before the diagnostic split is
+opened; seeds 43 and 44 are descriptive robustness checks. No seed is chosen
+because it performed better. Graph-grouped folds are fixed before outcomes
+are inspected and are reused across predictor comparisons.
 
 ## 6. Metrics and comparisons
 
@@ -165,10 +178,14 @@ Continuous target:
 - R-squared, with the caveat that it is unstable at small sample sizes.
 
 Primary contrast: P4 versus P1 on binary log loss. Secondary contrasts: P4
-versus P2, P4 versus P3, and P1 versus P2. Report paired differences over
-the same graphs with 95% percentile intervals from 1,000 graph-level
-bootstrap resamples. Apply Holm correction to the secondary p-values; label
-uncorrected exploratory intervals as such.
+versus P2, P4 versus P3, and P1 versus P2. Every paired comparison uses the
+**identical eligible graph groups** and the same fold assignment for both
+predictors. If P3/P4 are undefined for a graph, that graph is excluded from
+both sides of the affected contrast, and the exclusion count is reported; no
+imputation or predictor-specific row set is allowed. Report paired differences
+with 95% percentile intervals from 1,000 graph-level bootstrap resamples.
+Apply Holm correction to the secondary p-values; label uncorrected
+exploratory intervals as such.
 
 Do not declare a predictor useful from a single favorable fold, a single
 metric, or an in-sample fit.

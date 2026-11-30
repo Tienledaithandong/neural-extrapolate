@@ -1,8 +1,11 @@
 # Phase 1A Research Plan
 
-Status: proposed planning packet; pending human approval.
+Status: proposed planning and implementation packet; pending human approval
+of execution.
 Primary task: BFS. Neural Bellman-Ford is deferred.
-Authorized now: planning and documentation. Authorized training runs: 0.
+Authorized now: planning, protocol correction, CPU-only implementation, and
+synthetic verification. Formal dataset generation, training, GPU work, and
+OOD evaluation remain unauthorized. Authorized training runs: 0.
 
 This document is the entry point for the Phase 1A packet. Detailed
 specifications are in the companion files:
@@ -14,6 +17,7 @@ specifications are in the companion files:
 - `FAILURE_PREDICTION_PROTOCOL.md`
 - `COMPUTE_BUDGET.md`
 - `PREREGISTRATION.md`
+- `PROTOCOL_AMENDMENT_001.md`
 - `../../configs/phase1a/proposed_protocol.json`
 
 ## 1. Phase 0 evidence audit
@@ -94,7 +98,8 @@ true visited mask into the input of an arbitrary GRU does not create an
 oracle hidden state. Phase 1A therefore:
 
 - exposes the algorithmic state `[visited, frontier, source]` explicitly;
-- labels teacher forcing as `oracle-state input, latent carryover`;
+- labels the diagnostic as **oracle-conditioned transition error with latent
+  carryover**, not as pure local or Markovian error;
 - prohibits describing it as an oracle hidden-state intervention;
 - lists an explicit-state Markovian model as a separate, untrained
   diagnostic control.
@@ -107,7 +112,7 @@ intervals. It does not split nodes or timesteps randomly.
 
 ### 3.4 Oracle-assisted predictors are not deployable
 
-Exact BFS depth and local transition error require oracle execution. They
+Exact BFS depth and oracle-conditioned transition error require oracle execution. They
 are labeled oracle-assisted. P4 is not a deployable warning system. P2
 topology is observable, but it is not assumed to be sufficient.
 
@@ -162,7 +167,7 @@ is made for exact max message passing, BFS, or the baseline.
 | Established evidence | Phase 0 symbolic BFS/Bellman-Ford exactness and determinism on 38 pilot graphs; the mathematical equivalence of the max recurrence and reachability |
 | Established mathematical control (to be verified) | A zero-parameter MAX-REACH MPNN represents the BFS reachability kernel; a MIN-PLUS control represents distances |
 | Assumptions | In-distribution graphs with n <= 32 and depth 1-8 are a meaningful first learnability regime; a 240-graph training pool is enough for a first signal; a 64-wide GRU is a reasonable baseline |
-| Hypotheses | H1A tiny-set learnability; H1B local transition learning; H1C autonomous IID execution; H1D exploratory failure association with depth/topology/local error |
+| Hypotheses | Phase 1A feasibility identifiers F0-F3 and exploratory diagnostic identifiers D0-D3; project H0-H3 are preserved separately and are not replaced |
 | Proposed experiments | Exact controls; tiny overfit; main training; IID validation; permutation checks; diagnostic failure prediction |
 | Not tested | OOD extrapolation, depth generalization, Bellman-Ford learning, causal failure mechanisms, architecture superiority |
 
@@ -171,7 +176,7 @@ is made for exact max message passing, BFS, or the baseline.
 | Experiment | Question | Primary measurement |
 |---|---|---|
 | Exact controls | Do MAX-REACH and MIN-PLUS match the oracle? | 0 mismatches |
-| A: one-step | Can the model learn the local transition given oracle state? | TF-sequence balanced error |
+| A: oracle-conditioned | Can the model predict the next state given oracle state and latent carryover? | raw-thresholded balanced error |
 | B: rollout | Can it execute autonomously from the initial state? | graph exact first-reach, BA, frontier F1 |
 | C: failure prediction | Are failures associated with depth, topology, or local error? | graph-level log loss / Brier / AUC |
 
@@ -188,8 +193,9 @@ master seed 20261133 is never used.
 
 Internal tune selects the early-stopping checkpoint and the diagnostic model
 seed. Primary gates use untouched IID validation after checkpoint freeze. The
-diagnostic split is opened only after that selection is recorded. Metrics include TF-sequence balanced visited
-accuracy, autonomous balanced visited accuracy, frontier F1, graph exact
+diagnostic split is opened only after all per-seed checkpoints are recorded.
+Metrics include raw-thresholded oracle-conditioned balanced visited accuracy,
+autonomous balanced visited accuracy, frontier F1, graph exact
 first-reach, unreachable false-positive rate,
 premature/delayed/missed reach, first-error step, and permutation error.
 
@@ -202,15 +208,18 @@ premature/delayed/missed reach, first-error step, and permutation error.
 | G2 Expressivity control | MAX-REACH and MIN-PLUS match the oracle on all Phase 1A dataset graphs, all splits; 0 mismatches |
 | G3 Model validity | Runtime trainable parameter count equals 42,498 and is < 1,000,000 |
 | G4 Equivariance | Up to 20 graphs per split (all 12 tiny); hard-state mismatch 0; max float logit error <= 1e-5 |
-| G5 Learnability | 12/12 tiny graphs exact for 3/3 seeds within 5,000 steps |
-| G6 IID transition | TF-sequence balanced visited-state accuracy >= 0.98 on untouched IID validation; both classes present |
-| G7 IID rollout | Autonomous graph exact first-reach accuracy >= 0.90 on untouched IID validation |
+| G5 Learnability | For each of seeds 42, 43, 44 individually: 12/12 tiny graphs exact within 5,000 steps; no best-seed substitution |
+| G6 IID transition | Raw-thresholded balanced visited-state accuracy >= 0.98 under `oracle_conditioned` inputs, on untouched IID validation, for each seed individually; both classes present |
+| G7 IID rollout | Monotonicity-corrected autonomous graph-exact first-reach accuracy >= 0.90 on untouched IID validation, for each seed individually |
 | G8 Resources | Peak CUDA allocated < 6 GiB; <= 30 min per run; <= 3 h total |
-| G9 Reproducibility | Config, seeds, checkpoints, raw metrics, environment; same-seed rerun exact on CPU or <= 1e-6 on GPU |
+| G9 Reproducibility | Three separate levels: (i) dataset regeneration byte-identical; (ii) checkpoint inference deterministic under fixed CPU settings; (iii) full same-seed training replication requires a separately authorized rerun. No extra training run is performed to assert level (iii). |
 | G10 Isolation | No OOD seed use, file, target, or evaluation; assertion passes |
 
 G5 is checked every 500 steps on all 12 tiny graphs; it uses the first
-all-exact checkpoint per seed, or fails at 5,000 steps.
+all-exact checkpoint for each seed independently, or fails at 5,000 steps.
+G5, G6, and G7 must pass for all three seeds individually. Report every
+per-seed value plus mean and standard deviation; no best-seed selection,
+cherry-picking, or replacement run is permitted.
 
 ### 7.1 Threshold review
 
@@ -230,8 +239,30 @@ on graph-level autonomous failure and normalized error. P1/P3/P4 are
 oracle-assisted. The primary analysis uses the development diagnostic split
 with five graph-grouped folds and fixed regularization. If failures are too
 rare or too common, the experiment is inconclusive; failures are not
-manufactured. The checkpoint and seed are fixed on internal tune before the
-diagnostic split is opened; IID validation is not used for selection.
+manufactured. Each seed's checkpoint is fixed on internal tune before the diagnostic split
+is opened. The primary exploratory diagnostic uses pre-specified seed 42; all
+seeds are descriptive. No seed is selected by performance, and IID validation
+is not used for selection.
+
+## 8.1 Hypothesis identifier mapping
+
+Project hypotheses H0-H3 are preserved. Phase 1A adds feasibility and
+diagnostic identifiers only; it does not redefine or replace the project
+hypotheses.
+
+| Project hypothesis | Preserved meaning | Phase 1A relation |
+|---|---|---|
+| H0 | No component adds information beyond a size-only baseline | D0: `P0_basic_structural` is the size-only benchmark for D1-D3; F0 is a separate trivial-baseline sanity check, not H0 |
+| H1 | Computational depth predicts extrapolation failure | D1: exploratory depth association |
+| H2 | Local transition error adds information beyond depth and topology | D2: exploratory oracle-conditioned transition-error association; the diagnostic carries latent state, so this is not a pure local-error test |
+| H3 | Observable topology adds information beyond depth and local error | D3: exploratory topology association |
+
+The project hypotheses are not replaced. Phase 1A feasibility identifiers
+are separate: `F0` trivial-baseline sanity; `F1` tiny-set learnability;
+`F2` oracle-conditioned transition learnability with latent carryover;
+`F3` autonomous IID execution feasibility. `D0-D3` are exploratory
+diagnostic associations. None of these identifiers is confirmatory evidence
+for H0-H3, and no causal claim is made.
 
 ## 9. Compute summary
 
@@ -251,8 +282,8 @@ No Optuna, mixed precision, distributed training, extra seeds, or OOD.
    unconstrained recurrent models.
 4. **Explicit-state shortcut.** The model may learn to copy the state rather
    than a depth-general transition. Phase 1A cannot distinguish these.
-5. **Latent-state unobservability.** Teacher forcing cannot isolate the GRU
-   hidden state.
+5. **Latent-state unobservability.** Oracle-conditioned inputs cannot isolate
+   the GRU hidden state; the diagnostic carries latent history.
 6. **Diagnostic split shift.** Depth 9-16 is near-OOD. Failure associations
    there may not transfer to the reserved OOD test.
 7. **Confounded topology.** Family, size, density, depth, and source
@@ -266,15 +297,15 @@ No Optuna, mixed precision, distributed training, extra seeds, or OOD.
 
 ## 11. Decision
 
-**GO recommendation for Phase 1A implementation, subject to human approval
-of this packet.** This means permission to implement the dataset builder,
-exact controls, model, tests, and dry-run checks, not permission to train.
+**Conditional scientific GO for protocol correction and lightweight CPU-only
+implementation verification.** The implementation is authorized; dataset
+generation, optimizer steps, neural training, GPU workloads, and OOD access
+remain unauthorized.
 
-**NO-GO for training, GPU experiments, and OOD evaluation until a separate
-explicit authorization records the approved protocol hash.**
-
-The first training command must not run from this planning commit. The
-implementation must pass dry-run checks and parameter/control tests first.
+**NO-GO for dataset generation, training, GPU experiments, and OOD evaluation
+until a separate explicit authorization records the approved protocol hash and
+run budget.** Passing tests or committing implementation code is not execution
+authorization.
 
 ## 12. Exact next commands proposed for later authorization
 
@@ -283,7 +314,8 @@ After implementation and approval, the first non-training execution is:
 ```text
 python experiments/phase1a/build_dataset.py \
   --config configs/phase1a/proposed_protocol.json \
-  --output data/phase1a/v0
+  --output data/phase1a/v0 \
+  --authorization <authorization.json>
 ```
 
 After dataset audit and exact-control checks pass, the first training
@@ -295,7 +327,8 @@ python experiments/phase1a/run_training.py \
   --stage tiny-overfit \
   --seed 42 \
   --device cuda \
-  --output results/phase1a/tiny-seed42
+  --output results/phase1a/tiny-seed42 \
+  --authorization <authorization.json>
 ```
 
 These commands do not exist yet. They are proposed interfaces, not
