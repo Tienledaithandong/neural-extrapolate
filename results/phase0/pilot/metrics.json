@@ -1,0 +1,136 @@
+{
+  "all_gates_passed": true,
+  "dataset": {
+    "content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "counts": {
+      "arcs": 4050,
+      "instances": 38,
+      "nodes": 1267
+    },
+    "dataset_id": "phase0-pilot-v1",
+    "family_counts": {
+      "barabasi_albert": 4,
+      "cycle": 4,
+      "directed_dag": 3,
+      "disconnected": 3,
+      "erdos_renyi": 4,
+      "grid": 4,
+      "isolated": 2,
+      "path": 4,
+      "tie": 2,
+      "tree": 4,
+      "watts_strogatz": 4
+    },
+    "files": {
+      "inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979"
+    },
+    "input_content_sha256": "f46a45c3a0cb18cb90edf766cc0272611468d5e1923bdfc611b7df0c532f2246",
+    "manifest_sha256": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+    "target_content_sha256": "245b1f573049c801af24e85143b4f27c89db0e51ba809bc0590f8f380dd522a5"
+  },
+  "decision": "GO",
+  "decision_scope": "Phase 0 infrastructure only; GO does not confirm the research hypothesis or authorize training.",
+  "failed_gates": [],
+  "gates": {
+    "algorithm_exactness": {
+      "convergence_failures": 0,
+      "metadata_mismatches": 0,
+      "networkx_distance_mismatches": 0,
+      "networkx_reachability_mismatches": 0,
+      "passed": true,
+      "stored_distance_mismatches": 0,
+      "stored_reachability_mismatches": 0,
+      "structure_hash_mismatches": 0
+    },
+    "claim_boundary": {
+      "passed": true,
+      "torch_imported": false,
+      "training_authorized": false
+    },
+    "dataset_integrity": {
+      "exact_duplicate_instances": 0,
+      "expected_instances": 38,
+      "forbidden_input_keys": [],
+      "input_keys_exact": true,
+      "instances": 38,
+      "isomorphism_audit_complete": true,
+      "key_overlap": [],
+      "passed": true,
+      "target_keys_exact": true
+    },
+    "determinism": {
+      "content_hash_match": true,
+      "passed": true,
+      "rebuild_array_mismatches": 0
+    },
+    "permutation_equivariance": {
+      "checked_nodes": 1267,
+      "distance_mismatches": 0,
+      "passed": true,
+      "predecessor_set_mismatches": 0
+    },
+    "predecessor_integrity": {
+      "passed": true,
+      "violations": 0
+    },
+    "resources": {
+      "max_python_trace_peak_bytes": 268435456,
+      "max_wall_seconds": 120,
+      "passed": true,
+      "peak_traced_bytes": 3813275,
+      "wall_seconds": 1.875969
+    }
+  },
+  "limitations": [
+    "This pilot validates infrastructure and exact references; it contains no neural model and no extrapolation outcome.",
+    "The 38-instance pilot is not a representative benchmark and supports no population-level inference.",
+    "Structural isomorphism is audited greedily and is not a proof that future split boundaries are leakage-free.",
+    "NPZ container bytes can differ across rebuilds because ZIP timestamps are not canonical; determinism is asserted over array content hashes."
+  ],
+  "measurements": {
+    "algorithm_instance_runs": 76,
+    "convergence_failures": 0,
+    "dataset_manifest_counts": {
+      "arcs": 4050,
+      "instances": 38,
+      "nodes": 1267
+    },
+    "error_samples": [],
+    "instance_count": 38,
+    "max_bellman_ford_depth": 63,
+    "max_bfs_depth": 63,
+    "max_num_steps": 64,
+    "metadata_mismatches": 0,
+    "networkx_distance_mismatches": 0,
+    "networkx_reachability_mismatches": 0,
+    "nodes_checked": 1267,
+    "peak_traced_bytes": 3813275,
+    "permutation_distance_mismatches": 0,
+    "permutation_predecessor_set_mismatches": 0,
+    "predecessor_tie_nodes": 444,
+    "predecessor_violations": 0,
+    "rebuild_array_mismatches": 0,
+    "rebuild_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "stored_distance_mismatches": 0,
+    "stored_reachability_mismatches": 0,
+    "structure_hash_mismatches": 0,
+    "unreachable_nodes": 120,
+    "wall_seconds": 1.875969
+  },
+  "protocol": {
+    "frozen_at": "2026-11-30",
+    "protocol_id": "neural-extrapolate-phase0",
+    "sha256": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+    "version": "1.0.0"
+  },
+  "run": {
+    "cpu_only": true,
+    "finished_at": "2026-11-30T02:11:34.742868Z",
+    "source_commit": "73c9bd42bd441b945229f4bb5739e322b679f989",
+    "source_worktree_dirty": false,
+    "started_at": "2026-11-30T02:11:32.864587Z",
+    "training_executed": false
+  },
+  "status": "pass"
+}

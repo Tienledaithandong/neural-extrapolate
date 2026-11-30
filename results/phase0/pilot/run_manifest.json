@@ -1,0 +1,57 @@
+{
+  "command": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe experiments/run_phase0_smoke.py --output results/phase0/pilot",
+  "dataset": {
+    "content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "counts": {
+      "arcs": 4050,
+      "instances": 38,
+      "nodes": 1267
+    },
+    "dataset_id": "phase0-pilot-v1",
+    "family_counts": {
+      "barabasi_albert": 4,
+      "cycle": 4,
+      "directed_dag": 3,
+      "disconnected": 3,
+      "erdos_renyi": 4,
+      "grid": 4,
+      "isolated": 2,
+      "path": 4,
+      "tie": 2,
+      "tree": 4,
+      "watts_strogatz": 4
+    },
+    "files": {
+      "inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979"
+    },
+    "input_content_sha256": "f46a45c3a0cb18cb90edf766cc0272611468d5e1923bdfc611b7df0c532f2246",
+    "manifest_sha256": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+    "target_content_sha256": "245b1f573049c801af24e85143b4f27c89db0e51ba809bc0590f8f380dd522a5"
+  },
+  "decision": "GO",
+  "environment": {
+    "cpu_count": 16,
+    "gpu_used": false,
+    "networkx": "3.6.1",
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "torch_imported": false
+  },
+  "files": {
+    "dataset_manifest": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+    "inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+    "metrics": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+    "targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979"
+  },
+  "finished_at": "2026-11-30T02:11:34.743745Z",
+  "metrics_sha256": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+  "protocol_sha256": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+  "run_id": "phase0-pilot-smoke-v1",
+  "source_commit": "73c9bd42bd441b945229f4bb5739e322b679f989",
+  "source_worktree_dirty": false,
+  "started_at": "2026-11-30T02:11:32.864587Z",
+  "status": "pass"
+}

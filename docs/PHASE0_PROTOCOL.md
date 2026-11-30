@@ -6,6 +6,11 @@ Frozen: 2026-11-30
 Machine-readable source: configs/phase0_protocol.json
 SHA-256: 049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569
 
+> Correction 2026-11-30: the Design section previously said "10 families" while
+> listing 11 and while the frozen JSON specified 11. This Markdown typo is
+> corrected to 11. The machine-readable protocol was not changed, so its hash
+> remains 049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569.
+
 ## Authorization and boundary
 
 The human researcher authorized Phase 0 CPU-only reference validation, pilot
@@ -20,7 +25,7 @@ estimate a neural scaling law.
 
 ## Design
 
-- 38 deterministic graphs across 10 families:
+- 38 deterministic graphs across 11 families:
   path, cycle, tree, grid, Erdos-Renyi, Barabasi-Albert, Watts-Strogatz,
   disconnected, isolated-node, tie-heavy, and directed DAG.
 - At most 64 nodes. Undirected graphs are stored as paired arcs.

@@ -112,6 +112,89 @@ third-party skills are read as methodology; their scripts are not executed.
 
 Status: active.
 
+## D-009 - Correct protocol Markdown family count without changing the frozen protocol
+
+Date: 2026-11-30
+
+Decision: Correct the Markdown protocol's "10 families" typo to "11 families".
+The machine-readable protocol remains unchanged at SHA-256
+049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569.
+
+Reason: The list and the frozen JSON both contain 11 families. The Markdown
+typo was discovered before the formal run and corrected before execution.
+
+Evidence: docs/PHASE0_PROTOCOL.md correction note; configs/phase0_protocol.json
+family count.
+
+Impact: Documentation only. No data, gate, seed, or threshold changed. No rerun
+was required because the formal run had not started.
+
+Status: complete.
+
+## D-010 - Phase 0 pilot GO for Phase 1 planning only
+
+Date: 2026-11-30
+
+Decision: Record the Phase 0 pilot as GO for Phase 1 planning. All seven frozen
+gates passed on 38 instances. This does not authorize training, Phase 1
+execution, or opening the reserved OOD-test split.
+
+Reason: The formal run at source commit
+73c9bd42bd441b945229f4bb5739e322b679f989 produced metrics.json with
+all_gates_passed true and failed_gates empty.
+
+Evidence: results/phase0/pilot/metrics.json and run_manifest.json;
+docs/PHASE0_RESULTS.md. Key measurements: 0 exactness and predecessor
+violations, 0 permutation mismatches over 1,267 nodes, 0 rebuild array
+mismatches, 1.875969 s wall time, and 3,813,275 bytes Python traced peak.
+
+Boundaries: The pilot establishes engineering consistency only. It contains no
+neural model and no hypothesis test. It does not establish that depth, local
+transition error, or topology predicts neural extrapolation failure.
+
+Supersedes: D-005 for the tested exact-reference scope only. D-001 remains a
+historical record of the pre-authorization state.
+
+Status: active; Phase 1 planning authorized, Phase 1 execution not authorized.
+
+## D-011 - Quarantine downloaded external skill repositories
+
+Date: 2026-11-30
+
+Decision: Treat the downloaded Superpowers, Ponytail, CodeGraph, and Scientific
+Agent Skills repositories under
+C:\LENAMTIEN\research\Computational AI foundation\external-skills as read-only
+methodology sources. Do not copy them into .dsh/skills, activate them in the
+harness, install their dependencies, or execute their scripts.
+
+Reason: The human requested the repositories be downloaded, but downloading is
+not scientific validation or harness activation. Third-party code remains
+untrusted.
+
+Evidence: docs/SKILL_REGISTRY.md and docs/AGENT_WORKFLOW.md record the
+quarantine and the specific methodology read. The formal Phase 0 run imported
+no third-party skill code.
+
+Impact: No project skill was replaced. Project governance and frozen protocols
+take precedence over external guidance.
+
+Status: active.
+## D-012 - Phase 0 mechanical GO is a recommendation, not human acceptance
+
+Date: 2026-11-30
+
+Decision: Treat the smoke runner's GO, metrics.json decision, and D-010 as the
+mechanical result of the frozen gates. Human acceptance is still required
+before Phase 1 is treated as authorized.
+
+Reason: Research governance assigns gate approval to the human researcher, not
+to the agent or the runner. The run can decide PASS/FAIL mechanically; it
+cannot self-approve a phase transition.
+
+Impact: Phase 1A planning may be prepared as a proposal. No training, Phase 1
+execution, or OOD-test generation is authorized.
+
+Status: active.
 ## Deviation template
 
 - ID and date:

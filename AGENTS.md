@@ -5,14 +5,21 @@ details live in docs/AGENT_WORKFLOW.md, docs/RESEARCH_GOVERNANCE.md,
 docs/SKILL_REGISTRY.md, and .dsh/skills/. Do not duplicate conflicting rules
 in CLAUDE.md. Claude Code is not the active harness for this project.
 
-## Current status: Phase 0 pilot authorized, smoke pending
+## Current status: Phase 0 mechanical GO; human acceptance pending
 
-The human researcher authorized the Phase 0 CPU-only pilot. The protocol is
-frozen at configs/phase0_protocol.json (SHA-256
-049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569). The
-exact-reference implementation has deterministic tests, but the frozen smoke
-run and its gate decision are not yet recorded. Do not claim Phase 0 passed
-until results/phase0/pilot/metrics.json exists and is reviewed.
+The CPU-only Phase 0 pilot passed all seven frozen gates on 38 instances. The
+runner's decision is a GO recommendation for Phase 1 planning, not a
+self-approved phase transition.
+Protocol: configs/phase0_protocol.json (SHA-256
+049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569). Formal run
+source commit: 73c9bd42bd441b945229f4bb5739e322b679f989. See
+docs/PHASE0_RESULTS.md and results/phase0/pilot/metrics.json.
+
+This is engineering validation only. No neural model exists, no training has
+run, and the depth/local-error/topology hypothesis is untested. Phase 1A
+planning is authorized; Phase 1A execution and every training run require a
+new frozen protocol and explicit human authorization. The reserved OOD-test
+split remains ungenerated and closed.
 
 ## Instruction precedence
 
