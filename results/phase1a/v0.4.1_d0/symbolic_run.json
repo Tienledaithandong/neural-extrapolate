@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "experiments/phase1a/verify_d0.py",
+    "--dataset",
+    "data/phase1a/v0.4.1-d0",
+    "--protocol",
+    "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "--output",
+    "results/phase1a/v0.4.1_d0/symbolic.json"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-11-30T11:16:18Z",
+  "limit_hit": null,
+  "peak_observed_rss_bytes": 65998848,
+  "started_at": "2026-11-30T11:16:12Z",
+  "stderr": "",
+  "stdout": "{\r\n  \"arcs\": 88,\r\n  \"checks\": {\r\n    \"allocation\": 0,\r\n    \"artifact_integrity\": 0,\r\n    \"authorization\": 0,\r\n    \"bfs_networkx\": 0,\r\n    \"depth_constraints\": 0,\r\n    \"first_reach\": 0,\r\n    \"frontier_visited_timing\": 0,\r\n    \"global_uniqueness\": 0,\r\n    \"graph_source\": 0,\r\n    \"input_target_separation\": 0,\r\n    \"max_reach_trajectory\": 0,\r\n    \"min_plus_distance\": 0,\r\n    \"ood_isolation\": 0,\r\n    \"reservations\": 0,\r\n    \"terminal_no_change\": 0,\r\n    \"unreachable\": 0\r\n  },\r\n  \"content_sha256\": \"b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d\",\r\n  \"dataset_dir\": \"data\\\\phase1a\\\\v0.4.1-d0\",\r\n  \"depth_counts\": {\r\n    \"0\": 1,\r\n    \"1\": 2,\r\n    \"2\": 6,\r\n    \"3\": 3\r\n  },\r\n  \"deterministic_graphs\": 11,\r\n  \"families\": {\r\n    \"cycle\": 1,\r\n    \"directed_dag\": 2,\r\n    \"disconnected\": 2,\r\n    \"grid\": 1,\r\n    \"isolated\": 2,\r\n    \"path\": 1,\r\n    \"tie\": 2,\r\n    \"tree\": 1\r\n  },\r\n  \"graphs\": 12,\r\n  \"inputs_sha256\": \"53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64\",\r\n  \"isomorphism_pairs_checked\": 13,\r\n  \"manifest_sha256\": \"b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e\",\r\n  \"mismatch_total\": 0,\r\n  \"nodes\": 58,\r\n  \"problems\": [],\r\n  \"protocol_sha256\": \"4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09\",\r\n  \"reservations\": {\r\n    \"before_stochastic_sampling\": true,\r\n    \"class_count\": 270,\r\n    \"matched_slots\": 270,\r\n    \"required_slots\": 270\r\n  },\r\n  \"status\": \"D0_CHECKS_PASSED\",\r\n  \"targets_sha256\": \"3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f\",\r\n  \"unreachable_count\": 4,\r\n  \"zero_depth_count\": 1\r\n}\r\n\r\n",
+  "wall_seconds": 6.0095
+}

@@ -1,0 +1,39 @@
+{
+  "approval_date": "2026-11-30",
+  "approval_recorded_at": "2026-11-30T11:16:06Z",
+  "approval_reference": "NeuralExtrapolate \u2014 PA-004 Approval and Final D0 Execution",
+  "approved_by": "Human researcher (PA-004 approval in this session)",
+  "attempt_id": "phase1a-v0.4.1-d0-build-001",
+  "attempt_registered": true,
+  "authorization_id": "phase1a-dataset-generation-20261130-pa004-v041-d0",
+  "authorized_dataset_builds": 1,
+  "authorized_independent_regenerations": 1,
+  "dataset_generation": true,
+  "dataset_total_graphs": 12,
+  "decision": "GO for formal D0 generation and CPU-only symbolic verification under protocol v0.4.1",
+  "execution_approval_recorded": true,
+  "gpu_authorized": false,
+  "human_approved": true,
+  "milestone": "D0",
+  "ood_evaluation": false,
+  "ood_generation": false,
+  "protocol_config": "configs/phase1a/proposed_protocol_v0.4.1.json",
+  "protocol_id": "neural-extrapolate-phase1a",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "protocol_version": "0.4.1",
+  "resource_limits": {
+    "cpu_only": true,
+    "max_memory_gib": 8,
+    "max_wall_minutes": 10,
+    "network_access": false,
+    "ood_access": false
+  },
+  "scope": "One canonical D0 build at data/phase1a/v0.4.1-d0 and exactly one isolated cross-process D0 regeneration for validation.",
+  "source_commit": "ad97defb1a4068f12bc44031383505ec8fa7806f",
+  "stages": [
+    "dataset_generation",
+    "dataset_verification"
+  ],
+  "symbolic_verification": true,
+  "training": false
+}

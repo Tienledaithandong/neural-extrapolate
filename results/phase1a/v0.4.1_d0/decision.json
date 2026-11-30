@@ -1,0 +1,49 @@
+{
+  "acceptance": "GO",
+  "artifact_file_sha256": {
+    "inputs.npz": "53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64",
+    "manifest.json": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+    "targets.npz": "3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f"
+  },
+  "authorization": {
+    "canonical_builds_consumed": 1,
+    "independent_regenerations_consumed": 1,
+    "path": "authorization/phase1a_dataset_generation_v0.4.1_d0.json",
+    "sha256": "b8cc3fc757c7fdffcd393edd317374c948a677199d736ad2e1bc709ff39475b8"
+  },
+  "counters": {
+    "accepted_d0_instances": 12,
+    "accepted_d0_milestones": 1,
+    "accepted_full_datasets": 0,
+    "formal_d1_d2_d3_generations": 0,
+    "gpu_experiments": 0,
+    "neural_evaluations": 0,
+    "ood_accesses": 0,
+    "optimizer_steps": 0,
+    "training_runs": 0
+  },
+  "cross_process_reproducibility": "PASS",
+  "dataset_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "dataset_dir": "data/phase1a/v0.4.1-d0",
+  "freeze_rule": "Preserve the exact bytes of all canonical D0 files. Carry accepted D0 instances forward without replacing or regenerating them.",
+  "graphs_by_family": {
+    "cycle": 1,
+    "directed_dag": 2,
+    "disconnected": 2,
+    "grid": 1,
+    "isolated": 2,
+    "path": 1,
+    "tie": 2,
+    "tree": 1
+  },
+  "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+  "preflight": "PASS",
+  "process_observation": "The Windows runner observed the unmodified builder CLI through Python runpy and a return-event monitor on match_dataset_slots to capture the matching used by each process. Both processes used normal randomized hash initialization and distinct output paths.",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "quality_checks": "PASS",
+  "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+  "scope": "D0 only. Accepted as the immutable 12-graph v0.4.1 tiny milestone under PA-004.",
+  "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+  "source_commit": "ad97defb1a4068f12bc44031383505ec8fa7806f",
+  "symbolic_mismatches": 0
+}

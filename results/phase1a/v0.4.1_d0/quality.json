@@ -1,0 +1,27 @@
+{
+  "mypy": {
+    "command": "python -m mypy src tests experiments/phase1a/probe_matching_determinism.py",
+    "exit_code": 0,
+    "files": 39,
+    "output": "Success: no issues found in 39 source files",
+    "status": "PASS",
+    "wall_seconds": 1.933
+  },
+  "pytest": {
+    "command": "python -m pytest -q",
+    "exit_code": 0,
+    "failed": 0,
+    "passed": 94,
+    "scope": "Existing unit tests including CPU-only synthetic model and checkpoint fixtures.",
+    "status": "PASS",
+    "suite_seconds": 54.83,
+    "wall_seconds": 57.979
+  },
+  "ruff": {
+    "command": "python -m ruff check .",
+    "exit_code": 0,
+    "output": "All checks passed!",
+    "status": "PASS",
+    "wall_seconds": 0.14
+  }
+}

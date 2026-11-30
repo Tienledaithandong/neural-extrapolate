@@ -1,0 +1,128 @@
+{
+  "approved_commit": "ad97defb1a4068f12bc44031383505ec8fa7806f",
+  "executable": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "historical_evidence_preserved": {
+    "v0.2.0": [
+      "d0c7400",
+      "authorization/phase1a_dataset_generation.json",
+      "configs/phase1a/proposed_protocol.json",
+      "results/phase1a/preflight.json",
+      "docs/phase1a/DATASET_GENERATION_REPORT.md"
+    ],
+    "v0.3.0": [
+      "d6e090e",
+      "authorization/phase1a_dataset_generation_v0.3.0.json",
+      "configs/phase1a/proposed_protocol_v0.3.0.json",
+      "results/phase1a/v0.3.0_build_attempt.json",
+      "results/phase1a/v0.3.0_build_evidence.json",
+      "docs/phase1a/DATASET_GENERATION_V030_REPORT.md"
+    ],
+    "v0.4.0": [
+      "b98e9e3",
+      "data/phase1a/v0.4.0-d0",
+      "configs/phase1a/proposed_protocol_v0.4.0.json",
+      "authorization/phase1a_dataset_generation_v0.4.0_d0.json",
+      "docs/phase1a/PA003_CONSTRUCTIVE_ALLOCATION.md",
+      "results/phase1a/v0.4.0_d0_build_run.json",
+      "results/phase1a/v0.4.0_d0_decision.json",
+      "results/phase1a/v0.4.0_d0_oracle_checks.json",
+      "results/phase1a/v0.4.0_d0_preflight.json",
+      "results/phase1a/v0.4.0_d0_quality_checks.json",
+      "results/phase1a/v0.4.0_d0_regeneration.json"
+    ]
+  },
+  "historical_v0.4.0_content_sha256": "a75f253f4cf53c51b6c2aa6976d406c451bb1b42957cc8b13f07cb2c96f51687",
+  "initial_worktree_clean": true,
+  "isolation": {
+    "no_conflicting_d0_or_future_artifacts": true,
+    "ood_accesses": 0,
+    "reserved_domain_and_seed_rejected": true
+  },
+  "matching": {
+    "candidate_classes": 1042,
+    "matched": 270,
+    "required": 270,
+    "scope": "complete global deterministic preflight matching object",
+    "sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+    "unmatched": []
+  },
+  "pa004_archived_probes": {
+    "count": 5,
+    "deterministic_fields": {
+      "assignments_sha256": "962d0607bbb16772f7bcc2fa7a6ace0889e73cfc2a5675a339ba1d441feb946c",
+      "canonical_fields_sha256": "9414597b905c0a8b5b06f1de663644204895f41d19084635b9980f9e6f72b0b1",
+      "cardinality": 270,
+      "class_count": 1042,
+      "class_order_sha256": "bd2dcc4160a00e0bb1d73ed63fa715b13de9cc8ffff1a65e81bd4f4109c54e62",
+      "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+      "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+      "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+      "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+      "witnesses_sha256": "2f144bbaa1e4a644a0427b8277cbae6315190d3e89ea6c98df04ca5c7cb39fec"
+    },
+    "summary": "results\\phase1a\\v0.4.1_matching_reproducibility\\summary.json"
+  },
+  "packages": {
+    "mypy": "2.4.1",
+    "networkx": "3.6.1",
+    "numpy": "2.5.2",
+    "pytest": "9.1.1",
+    "ruff": "0.17.3",
+    "torch": "2.11.0+cu128"
+  },
+  "phase0": {
+    "artifacts_verified": {
+      "configs/phase0_protocol.json": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+      "results/phase0/pilot/inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "results/phase0/pilot/manifest.json": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+      "results/phase0/pilot/metrics.json": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+      "results/phase0/pilot/run_manifest.json": "ed2b14954ad9a5bddb2c32629ef39ca42c7ef1ae4844e61ea803cf35e274ac74",
+      "results/phase0/pilot/targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979"
+    },
+    "content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "graphs": 38,
+    "historical_commits_verified": [
+      "73c9bd42bd441b945229f4bb5739e322b679f989",
+      "ad424d95332227e9ff8cd685c079a1261a54d507",
+      "e8ff1c24ec11f09dcf4c752bcd26ac83dba4d8cd",
+      "14835d259605a1e0f1f9f21287e3d5318c675934"
+    ]
+  },
+  "protocol": "configs\\phase1a\\proposed_protocol_v0.4.1.json",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "registered_dataset_seeds": {
+    "derivation": "derive(master, domain, ordinal) = int.from_bytes(SHA256('neural-extrapolate-phase1a|' + str(master) + '|' + domain + '|' + str(ordinal)).digest()[:8], 'big') % (2**31 - 1)",
+    "domains": [
+      "tiny",
+      "train",
+      "internal_tune",
+      "validation_iid",
+      "development_diagnostic"
+    ],
+    "master": {
+      "train": 20261131,
+      "validation": 20261132
+    },
+    "model": [
+      42,
+      43,
+      44
+    ],
+    "ood_generated": false,
+    "rng_streams": {
+      "graph_sampling": "derive(master, domain + ':sample', ordinal)",
+      "internal_tune": "derive(20261131, 'internal_tune', 0)",
+      "target_selection": "deterministic slot requirement or matching witness; no RNG and no rejection-history draw"
+    },
+    "sampling_domain_suffix": ":sample"
+  },
+  "reservations": {
+    "before_stochastic_sampling": true,
+    "count": 270,
+    "scope": "global reservation object including sorted class IDs and before-sampling flag",
+    "sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3"
+  },
+  "serialization": "SHA-256 of UTF-8 JSON with sort_keys=True, separators=(',', ':'), ensure_ascii=True",
+  "status": "PASS"
+}
