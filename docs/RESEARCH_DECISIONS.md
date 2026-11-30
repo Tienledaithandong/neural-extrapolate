@@ -195,6 +195,36 @@ Impact: Phase 1A planning may be prepared as a proposal. No training, Phase 1
 execution, or OOD-test generation is authorized.
 
 Status: active.
+
+## D-013 - Phase 1A planning packet: BFS first, exact controls, no execution
+
+Date: 2026-11-30
+
+Decision: Prepare a Phase 1A scientific planning packet for one small BFS
+reasoner. BFS is the primary task; neural Bellman-Ford is deferred. The packet
+requires both a zero-parameter MAX-REACH control for reachability and a
+zero-parameter MIN-PLUS control for distance and first-reach time. It uses an
+explicit visited/frontier/source state, a 42,498-parameter BFS-MPNN-GRU-64,
+graph-grouped splits, and graph-level failure predictors. Its status is
+proposed-pending-human-approval.
+
+Reason: The earlier plan conflated reachability with distance, assumed an
+oracle hidden state that does not exist, and described node/timestep rows as
+independent samples. The packet corrects those points without changing any
+frozen Phase 0 artifact. It also narrows the first experiment so that a
+negative result is interpretable.
+
+Evidence: docs/phase1a/PHASE1A_RESEARCH_PLAN.md and companion documents;
+configs/phase1a/proposed_protocol.json, SHA-256
+2761d59dc070d755aed19113a3bcdeb709308eda14b5af041bfb8d8a597df80a.
+
+Boundaries: No Phase 1A dataset, model, checkpoint, training run, GPU
+experiment, or OOD evaluation is authorized. Authorized training runs: 0.
+The 98%/90% gates are proposed, not calibrated. A protocol hash is not
+authorization.
+
+Status: proposed-pending-human-approval.
+
 ## Deviation template
 
 - ID and date:

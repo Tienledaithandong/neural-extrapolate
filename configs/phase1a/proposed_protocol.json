@@ -1,0 +1,386 @@
+{
+  "protocol_id": "neural-extrapolate-phase1a",
+  "version": "0.1.0",
+  "status": "proposed-pending-human-approval",
+  "created_at": "2026-11-30",
+  "task": {
+    "primary": "bfs",
+    "secondary_deferred": "bellman_ford",
+    "graph_direction": "directed arcs; undirected graphs stored as paired arcs",
+    "source_count": 1,
+    "weighted": false
+  },
+  "phase0": {
+    "protocol_sha256": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+    "dataset_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "artifacts": {
+      "inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979",
+      "manifest.json": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+      "metrics.json": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+      "run_manifest.json": "ed2b14954ad9a5bddb2c32629ef39ca42c7ef1ae4844e61ea803cf35e274ac74"
+    },
+    "historical_commits": [
+      "73c9bd42bd441b945229f4bb5739e322b679f989",
+      "ad424d95332227e9ff8cd685c079a1261a54d507",
+      "e8ff1c24ec11f09dcf4c752bcd26ac83dba4d8cd",
+      "14835d259605a1e0f1f9f21287e3d5318c675934"
+    ]
+  },
+  "authorization": {
+    "planning_authorized": true,
+    "human_approval_recorded": false,
+    "training_authorized": false,
+    "gpu_experiments_authorized": false,
+    "ood_evaluation_authorized": false,
+    "authorized_training_runs": 0
+  },
+  "scope": {
+    "primary_question": "Can a small recurrent message-passing neural network learn valid BFS transitions and execute the learned algorithm autonomously on in-distribution graphs?",
+    "confirmatory": true,
+    "failure_prediction_confirmatory": false,
+    "extrapolation_claim": false,
+    "novelty_claim": false,
+    "predecessor_prediction": false,
+    "bellman_ford_neural_training": false
+  },
+  "seeds": {
+    "model": [
+      42,
+      43,
+      44
+    ],
+    "master": {
+      "train": 20261131,
+      "validation": 20261132
+    },
+    "derivation": "derive(master, domain, ordinal) = int.from_bytes(SHA256('neural-extrapolate-phase1a|' + str(master) + '|' + domain + '|' + str(ordinal)).digest()[:8], 'big') % (2**31 - 1)",
+    "domains": [
+      "tiny",
+      "train",
+      "validation",
+      "diagnostic"
+    ],
+    "ood_generated": false
+  },
+  "dataset": {
+    "total_graphs": 492,
+    "source_count": 1,
+    "max_nodes": 32,
+    "families": [
+      "path",
+      "cycle",
+      "tree",
+      "grid",
+      "erdos_renyi",
+      "barabasi_albert",
+      "watts_strogatz",
+      "disconnected",
+      "isolated",
+      "tie",
+      "directed_dag"
+    ],
+    "tiny": {
+      "count": 12,
+      "n_min": 4,
+      "n_max": 8,
+      "depth_min": 1,
+      "depth_max": 4,
+      "allowed_source_isolated": 1,
+      "depth_zero_exception": 1,
+      "source_outgoing_required": false,
+      "min_families": 6
+    },
+    "train": {
+      "count": 240,
+      "n_min": 8,
+      "n_max": 32,
+      "depth_min": 1,
+      "depth_max": 8,
+      "min_per_family": 12,
+      "unreachable_graph_fraction_min": 0.2,
+      "source_outgoing_required": true
+    },
+    "validation_iid": {
+      "count": 120,
+      "n_min": 8,
+      "n_max": 32,
+      "depth_min": 1,
+      "depth_max": 8,
+      "min_per_family": 6,
+      "unreachable_graph_fraction_min": 0.2,
+      "source_outgoing_required": true
+    },
+    "development_diagnostic": {
+      "count": 120,
+      "n_min": 8,
+      "n_max": 32,
+      "depth_min": 9,
+      "depth_max": 16,
+      "min_families": 6,
+      "confirmatory": false
+    },
+    "audit": {
+      "exact_duplicates_allowed": 0,
+      "isomorphic_pairs_allowed": 0,
+      "cross_split_isomorphism_allowed": 0,
+      "method": "canonical structure hash; WL prefilter; exact NetworkX isomorphism within n and directedness",
+      "splits": ["tiny", "train", "validation_iid", "development_diagnostic"],
+      "reject_and_resample": true,
+      "record_rejections": true
+    },
+    "imbalance": {
+      "pos_weight_formula": "clip(neg/pos, 1, 100)",
+      "separate_for": [
+        "visited",
+        "frontier"
+      ],
+      "resampling": false
+    },
+    "inputs": [
+      "edge_index",
+      "num_nodes",
+      "source",
+      "node_batch"
+    ],
+    "bookkeeping": [
+      "graph_id",
+      "split",
+      "family"
+    ],
+    "targets": [
+      "visited",
+      "frontier",
+      "first_reach",
+      "distance",
+      "reachable",
+      "convergence_step",
+      "depth"
+    ]
+  },
+  "model": {
+    "name": "BFS-MPNN-GRU-64",
+    "architecture": "encode-process-decode recurrent MPNN",
+    "input_dim": 3,
+    "hidden_dim": 64,
+    "encoder_layers": 2,
+    "message_layers": 2,
+    "message_input_dim": 128,
+    "message_hidden_dim": 64,
+    "aggregation": "max",
+    "empty_neighborhood_value": "zero",
+    "update": "gru",
+    "gru_input_dim": 67,
+    "decoder_heads": [
+      "visited",
+      "frontier_aux"
+    ],
+    "weight_sharing": true,
+    "positional_encoding": false,
+    "attention": false,
+    "dropout": 0,
+    "layer_norm": false,
+    "trainable_parameters": 42498,
+    "parameter_cap": 1000000,
+    "monotonic_visited_rollout": true,
+    "frontier_primary_source": "derived_from_visited",
+    "distance_head": false,
+    "predecessor_head": false,
+    "precision": "fp32"
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-8,
+    "batch_graphs": 32,
+    "gradient_clip_norm": 1,
+    "loss": "BCEWithLogits(visited) + BCEWithLogits(frontier_aux)",
+    "pos_weight_clip": [
+      1,
+      100
+    ],
+    "tiny_steps": 5000,
+    "main_steps": 20000,
+    "internal_tune_count": 48,
+    "optimization_graph_count": 192,
+    "internal_tune_rule": "deterministic graph-grouped 20 percent holdout from the 240-graph train pool, stratified by depth bucket where possible; frozen before training; never used for reported validation endpoints",
+    "total_optimizer_steps_max": 75000,
+    "eval_every": 500,
+    "early_stop_patience_evals": 10,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "runs_proposed": 6,
+    "authorized_runs": 0,
+    "bptt": "full rollout up to 32 rounds",
+    "scheduled_sampling": false
+  },
+  "evaluation": {
+    "t_max": "n_g",
+    "hard_threshold": 0.5,
+    "float_tolerance": 0.00001,
+    "primary_split": "validation_iid",
+    "selection_split": "train_internal_tune",
+    "validation_used_for_selection": false,
+    "tiny_split": "tiny",
+    "failure_split": "development_diagnostic",
+    "modes": [
+      "tf_sequence",
+      "autonomous"
+    ],
+    "primary_transition_mode": "tf_sequence",
+    "rollout_gate_mode": "autonomous",
+    "autonomous_balanced_accuracy_is_gate": false,
+    "permutation_hard_state": ["visited", "frontier"],
+    "permutation_logit": "visited",
+    "tf_reset": "deferred_not_implemented",
+    "metrics": [
+      "balanced_visited_accuracy",
+      "autonomous_balanced_visited_accuracy",
+      "frontier_precision",
+      "frontier_recall",
+      "frontier_f1",
+      "graph_exact_first_reach_accuracy",
+      "unreachable_false_positive_rate",
+      "teacher_forced_transition_error",
+      "autonomous_rollout_error",
+      "first_error_step",
+      "premature_reach_rate",
+      "delayed_reach_rate",
+      "missed_reach_rate",
+      "permutation_equivariance_error",
+      "empty_frontier_accuracy",
+      "terminal_empty_accuracy",
+      "predicted_convergence_agreement"
+    ],
+    "bootstrap_resamples": 1000,
+    "permutation_graphs_per_split": 20,
+    "permutation_all_if_fewer": true,
+    "empty_denominator": "n/a"
+  },
+  "gates": {
+    "G0_authorization": "human_approval_recorded and training_authorized",
+    "G1_phase0_integrity": "all six hashes and dataset content hash unchanged; historical commits present",
+    "G2_expressivity_control": "MAX-REACH and MIN-PLUS match oracle on all Phase 1A dataset graphs, all splits; 0 mismatches",
+    "G3_model_validity": "runtime parameter count == 42498 and < 1000000",
+    "G4_equivariance": "hard-state mismatches == 0; max float logit error <= 1e-5",
+    "G5_learnability": "12/12 tiny graphs exact for 3/3 seeds within 5000 steps",
+    "G6_iid_transition": "TF-sequence balanced visited-state accuracy >= 0.98 on untouched IID validation; both classes present",
+    "G7_iid_rollout": "autonomous graph exact first-reach accuracy >= 0.90 on untouched IID validation",
+    "G8_resources": "peak CUDA allocated < 6 GiB; <= 30 min/run; <= 3 h total",
+    "G9_reproducibility": "config, seeds, checkpoints, raw metrics, environment; same-seed exact on CPU or <= 1e-6 on GPU",
+    "G10_isolation": "no OOD seed, file, target, or evaluation"
+  },
+  "gates_status": "proposed_not_passed",
+  "failure_prediction": {
+    "primary_split": "development_diagnostic",
+    "secondary_split": "validation_iid",
+    "row_unit": "graph",
+    "targets": [
+      "failure",
+      "normalized_first_reach_error"
+    ],
+    "predictors": {
+      "P0": [
+        "n",
+        "m",
+        "density"
+      ],
+      "P1": [
+        "depth",
+        "log1p_depth"
+      ],
+      "P2": [
+        "log1p_n",
+        "log1p_m",
+        "density",
+        "mean_degree",
+        "max_degree",
+        "degree_variance",
+        "weak_components",
+        "clustering",
+        "directed",
+        "source_out_degree"
+      ],
+      "P3": [
+        "mean_balanced_tf_error",
+        "max_balanced_tf_error",
+        "first_round_tf_error",
+        "final_round_tf_error"
+      ],
+      "P4": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "availability": {
+      "P0": "observable",
+      "P1": "oracle_assisted",
+      "P2": "observable",
+      "P3": "oracle_assisted",
+      "P4": "mixed_not_deployable"
+    },
+    "estimators": {
+      "binary": "L2 logistic regression",
+      "continuous": "ridge regression",
+      "binary_C": 1,
+      "continuous_alpha": 1
+    },
+    "folds": 5,
+    "grouping": "exact isomorphism class or structure hash; family-stratified",
+  "model_seed_selection": "internal tune only; selected and recorded before opening the diagnostic split",
+    "p3_undefined_rule": "exclude graph from P3/P4; report counts; no imputation; paired P4-vs-P1 on fixed intersection",
+    "bootstrap_resamples": 1000,
+    "inconclusive_if": [
+      "fewer than 10 failures or fewer than 10 successes",
+      "failure prevalence < 0.10 or > 0.90",
+      "fewer than five graph groups per fold on average",
+      "selected model has no autonomous failures"
+    ],
+    "confirmatory": false
+  },
+  "resources": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8 GiB",
+    "gpu_peak_allocated_bytes_max": 6442450943,
+    "wall_clock_seconds_per_run_max": 1800,
+    "total_training_seconds_max": 10800,
+    "dataset_generation_seconds_max": 600,
+    "predictor_fitting_seconds_max": 600,
+    "checkpoint_storage_mb_max": 100,
+    "mixed_precision": false,
+    "distributed": false,
+    "hyperparameter_search": false
+  },
+  "isolation": {
+    "ood_master_seed": 20261133,
+    "ood_generated": false,
+    "ood_opened": false,
+    "reserved_ood_role": "confirmatory later; forbidden in Phase 1A",
+    "build_assertion": "the isolation declaration is the only permitted numeric occurrence; reject any data-domain, split, derivation, or path use of the reserved OOD master seed"
+  },
+  "prohibited": [
+    "training without human approval",
+    "GPU experiments without human approval",
+    "OOD generation or evaluation",
+    "architecture search or hyperparameter sweep",
+    "extra seeds",
+    "mixed precision or distributed training",
+    "pretrained models or external inference APIs",
+    "node-level or timestep-level predictor splits",
+    "post-hoc threshold changes"
+  ],
+  "next_commands": {
+    "dataset_build": "python experiments/phase1a/build_dataset.py --config configs/phase1a/proposed_protocol.json --output data/phase1a/v0",
+    "first_training": "python experiments/phase1a/run_training.py --config configs/phase1a/proposed_protocol.json --stage tiny-overfit --seed 42 --device cuda --output results/phase1a/tiny-seed42",
+    "implemented": false,
+    "authorized": false
+  }
+}

@@ -21,6 +21,13 @@ planning is authorized; Phase 1A execution and every training run require a
 new frozen protocol and explicit human authorization. The reserved OOD-test
 split remains ungenerated and closed.
 
+A Phase 1A scientific planning packet is present under `docs/phase1a/` with
+proposed protocol `configs/phase1a/proposed_protocol.json`. Its status is
+`proposed-pending-human-approval`. The packet contains no implementation,
+dataset, checkpoint, run, or result. No Phase 1A dataset generation, model
+implementation, training, GPU experiment, or OOD evaluation is authorized.
+A protocol hash or a planning commit is not authorization.
+
 ## Instruction precedence
 
 1. Human researcher authorization.
@@ -57,8 +64,9 @@ When instructions conflict, stop and ask the human researcher.
 
 - Phase 0 is CPU-only.
 - No neural-network training is authorized in Phase 0.
-- No Phase 1 work begins until Phase 0 receives a documented GO decision and
-  explicit human authorization.
+- Phase 1A planning is authorized. No Phase 1A dataset generation, model
+  implementation, training, GPU experiment, or OOD evaluation begins until
+  explicit human authorization names the approved protocol and budget.
 - Future neural models must have fewer than 1,000,000 trainable parameters and
   must fit within 8 GB VRAM on the RTX 4060 Laptop GPU. Profile before running.
 - Do not use pretrained language models, external inference APIs, or unreviewed

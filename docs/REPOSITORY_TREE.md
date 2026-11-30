@@ -22,7 +22,9 @@ outside the repository are not part of this tree.
     |       `-- research-governance/SKILL.md
     |-- configs/
     |   |-- README.md
-    |   `-- phase0_protocol.json
+    |   |-- phase0_protocol.json
+    |   `-- phase1a/
+    |       `-- proposed_protocol.json
     |-- docs/
     |   |-- AGENT_WORKFLOW.md
     |   |-- ENVIRONMENT_READINESS.md
@@ -34,6 +36,15 @@ outside the repository are not part of this tree.
     |   |-- RESEARCH_DECISIONS.md
     |   |-- RESEARCH_GOVERNANCE.md
     |   |-- SKILL_REGISTRY.md
+    |   |-- phase1a/
+    |   |   |-- BASELINE_SPECIFICATION.md
+    |   |   |-- COMPUTE_BUDGET.md
+    |   |   |-- DATA_PROTOCOL.md
+    |   |   |-- EVALUATION_PROTOCOL.md
+    |   |   |-- FAILURE_PREDICTION_PROTOCOL.md
+    |   |   |-- MATHEMATICAL_FOUNDATION.md
+    |   |   |-- PHASE1A_RESEARCH_PLAN.md
+    |   |   `-- PREREGISTRATION.md
     |   `-- superpowers/
     |       `-- plans/
     |           `-- 2026-11-30-phase0-pilot.md
@@ -79,4 +90,6 @@ outside the repository are not part of this tree.
         `-- test_reference.py
 
 The src/models, src/training, src/analysis, and src/theory packages are empty
-placeholders. No model, training loop, or theory artifact exists.
+placeholders. No model, training loop, or theory artifact exists. The Phase 1A
+files are planning documents only; no Phase 1A dataset, implementation,
+checkpoint, or result exists.

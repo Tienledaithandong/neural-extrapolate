@@ -16,11 +16,19 @@ pending. The CPU-only pilot passed all seven frozen gates:
 - 1.875969 s wall time and 3,813,275 bytes Python traced peak;
 - 0 PyTorch imports, 0 CUDA calls, 0 training runs, 0 OOD-test instances.
 
-This is engineering validation. No neural model exists, and the research
-hypothesis is untested. Do not cite Phase 0 as evidence about extrapolation.
+This is engineering validation. No neural model has been trained, and the
+research hypothesis is untested. Do not cite Phase 0 as evidence about
+extrapolation.
 
-Detailed result: docs/PHASE0_RESULTS.md.
+A Phase 1A scientific planning packet now exists under `docs/phase1a/`.
+Its status is **proposed, pending human approval**. It proposes one small BFS
+model, exact controls, a 492-graph dataset, and pre-registered gates. No
+Phase 1A dataset has been generated, no implementation exists, and no
+training, GPU experiment, or OOD evaluation is authorized.
+
+Detailed Phase 0 result: docs/PHASE0_RESULTS.md.
 Machine-readable gate report: results/phase0/pilot/metrics.json.
+Phase 1A entry point: docs/phase1a/PHASE1A_RESEARCH_PLAN.md.
 
 ## Research question
 
@@ -32,8 +40,9 @@ predicted by separating:
 3. graph topology?
 
 The plan, hypotheses, falsification rules, and proposed Phase 1 design are in
-RESEARCH_PLAN.md. The literature boundary is in docs/LITERATURE_REVIEW.md. No
-novelty claim is made.
+RESEARCH_PLAN.md. The Phase 1A packet narrows the first experiment to BFS
+learnability and execution. The literature boundary is in
+docs/LITERATURE_REVIEW.md. No novelty claim is made.
 
 ## Phase 0 result snapshot
 
@@ -52,7 +61,25 @@ selected predecessor -1, and an empty valid-predecessor set. Predecessor
 certificates are set-valued; an arbitrary selected predecessor is not
 permutation-equivariant.
 
-## Reproduce
+## Phase 1A proposal at a glance
+
+| Item | Proposed value |
+|---|---|
+| Task | synchronous unweighted BFS |
+| Model | BFS-MPNN-GRU-64 |
+| Trainable parameters | 42,498 analytical; runtime check required |
+| Dataset | 12 tiny + 240 train (192 optimization + 48 tune) + 120 IID validation + 120 diagnostic = 492 |
+| Exact controls | MAX-REACH and MIN-PLUS, 0 mismatches |
+| Seeds | 42, 43, 44 |
+| Runs | 6 proposed; 0 authorized |
+| Gates | G1-G10 proposed; none passed |
+| OOD | reserved seed 20261133 ungenerated and closed |
+
+The proposed protocol is `configs/phase1a/proposed_protocol.json`. Its hash
+and the authorization block are recorded in
+`docs/phase1a/PREREGISTRATION.md`. The hash is not authorization.
+
+## Reproduce Phase 0
 
 From the repository root, in an environment with NumPy 2.5.2, NetworkX 3.6.1,
 pytest 9.1.1, and Python 3.13:
@@ -68,9 +95,10 @@ results/phase0/pilot; do not overwrite it.
 
 ## Repository layout
 
-    configs/        frozen Phase 0 protocol
-    docs/           protocol, results, environment, governance, limitations
-    experiments/    deterministic dataset build and frozen smoke gates
+    configs/        frozen Phase 0 protocol and proposed Phase 1A protocol
+    docs/           protocols, results, environment, governance, limitations
+    docs/phase1a/   proposed Phase 1A scientific planning packet
+    experiments/    deterministic Phase 0 dataset build and frozen smoke gates
     results/        immutable Phase 0 artifacts
     src/            algorithms, data, evaluation, and empty future modules
     tests/          deterministic unit and integration tests
@@ -80,8 +108,10 @@ Full tree: docs/REPOSITORY_TREE.md.
 
 ## Scope and constraints
 
-- Phase 0 is CPU-only.
-- No neural training is authorized.
+- Phase 0 is CPU-only and complete.
+- Phase 1A is planning-only until explicit human authorization.
+- No Phase 1A dataset, model, training, GPU run, or OOD evaluation is
+  authorized.
 - Future models must stay below 1,000,000 trainable parameters and fit the
   8 GB RTX 4060 Laptop VRAM budget; both must be measured, not assumed.
 - Sparse graphs; NumPy, NetworkX, PyTorch, pytest.
@@ -94,15 +124,16 @@ Full tree: docs/REPOSITORY_TREE.md.
 
 1. AGENTS.md - canonical repository rules.
 2. docs/PHASE0_RESULTS.md - measured Phase 0 evidence.
-3. RESEARCH_PLAN.md - hypotheses and the next experiment.
-4. docs/LIMITATIONS.md - what the evidence cannot support.
-5. docs/PHASE0_PROTOCOL.md - frozen protocol.
-6. docs/LITERATURE_REVIEW.md - limited, dated overlap review.
-7. docs/ENVIRONMENT_READINESS.md - current environment status.
+3. docs/phase1a/PHASE1A_RESEARCH_PLAN.md - proposed Phase 1A plan and audit.
+4. docs/phase1a/PREREGISTRATION.md - proposed gates and authorization block.
+5. RESEARCH_PLAN.md - project hypotheses and later phases.
+6. docs/LIMITATIONS.md - what the evidence cannot support.
+7. docs/PHASE0_PROTOCOL.md - frozen Phase 0 protocol.
+8. docs/LITERATURE_REVIEW.md - limited, dated overlap review.
 
 ## Next action
 
-Human review of Phase 0, then a separately frozen Phase 1A feasibility protocol
-covering the reserved train/validation seeds, parameter-counted recurrent
-baseline, grouped analysis, and resource measurements. Phase 1A training
-requires explicit authorization. The OOD-test split remains closed.
+Human review of the Phase 1A planning packet. If the human approves
+implementation, the next step is code and dry-run tests, not training.
+Training requires a separate explicit authorization naming the approved
+protocol hash and run budget. The OOD-test split remains closed.
