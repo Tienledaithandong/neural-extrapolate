@@ -1,0 +1,110 @@
+{
+  "artifact_sha256": {
+    "inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+    "manifest.json": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+  },
+  "checks": {
+    "allocation": 381,
+    "artifact_integrity": 380,
+    "bfs_networkx": 360,
+    "depth_constraints": 360,
+    "family_structure": 360,
+    "first_reach": 360,
+    "frontier_visited_timing": 360,
+    "global_uniqueness": 2610,
+    "graph_source": 372,
+    "indexing": 746,
+    "input_target_separation": 362,
+    "max_reach_trajectory": 360,
+    "min_plus_distance": 360,
+    "ood_isolation": 2,
+    "reservations": 2349,
+    "source_eligibility": 929,
+    "target_leakage": 1,
+    "terminal_no_change": 360,
+    "unreachable": 362
+  },
+  "content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+  "direct_target_leakage": {
+    "initial_verifier_assumption": "The protocol field list was initially treated as the complete archive schema, causing a verifier-only mismatch for the all-unit structural edge_weight field in both accepted D0 and candidate D1. The archive and model schemas are checked separately here. No data changed.",
+    "model_batch_archive_inputs": [
+      "arc_ptr",
+      "edge_index",
+      "num_nodes",
+      "source"
+    ],
+    "oracle_conditioning": "visited/frontier are dedicated teacher-forced target streams, absent from autonomous graph features",
+    "serialized_audit_metadata": "target_depth equals target depth but is excluded from model input tensors",
+    "serialized_structural_metadata": "edge_weight is archived by the frozen builder, every arc has unit weight, and no edge weights enter model tensors"
+  },
+  "directed_weak_component_count_histogram": {
+    "1": 35
+  },
+  "future_reservations": {
+    "all_reservation_pairs_checked": 2170,
+    "deterministic_classes": 270,
+    "future_classes": 96,
+    "future_pairs_checked": 1069
+  },
+  "global_uniqueness": {
+    "distinct_structure_hashes": 372,
+    "graphs": 372,
+    "isomorphism_pairs_checked": 2607
+  },
+  "graph_count_verified": 360,
+  "internal_tune_seed": 632756759,
+  "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+  "mismatch_counts": {},
+  "mismatch_total": 0,
+  "problems": [],
+  "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+  "roles_by_split": {
+    "train": {
+      "internal_tune": 48,
+      "optimization": 192
+    },
+    "validation_iid": {
+      "optimization": 120
+    }
+  },
+  "runtime_seconds": 6.191966799990041,
+  "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+  "source_eligibility_graphs": {
+    "train": 240,
+    "validation_iid": 120
+  },
+  "split_families": {
+    "train": {
+      "barabasi_albert": 30,
+      "cycle": 4,
+      "directed_dag": 22,
+      "disconnected": 32,
+      "erdos_renyi": 32,
+      "grid": 13,
+      "isolated": 8,
+      "path": 4,
+      "tie": 26,
+      "tree": 39,
+      "watts_strogatz": 30
+    },
+    "validation_iid": {
+      "barabasi_albert": 15,
+      "cycle": 2,
+      "directed_dag": 13,
+      "disconnected": 16,
+      "erdos_renyi": 16,
+      "grid": 6,
+      "isolated": 2,
+      "path": 2,
+      "tie": 13,
+      "tree": 20,
+      "watts_strogatz": 15
+    }
+  },
+  "status": "PASS",
+  "unreachable_graph_counts": {
+    "train": 77,
+    "validation_iid": 35
+  }
+}

@@ -1,0 +1,6846 @@
+{
+  "d1_sampling": {
+    "candidate_trials_per_stochastic_graph": {
+      "count": 197,
+      "max": 2.0,
+      "mean": 1.0355329949238579,
+      "median": 1.0,
+      "min": 1.0,
+      "population_sd": 0.18512266526711138,
+      "q25": 1.0,
+      "q75": 1.0
+    },
+    "deterministic_match_assignments": 163,
+    "first_trial_successes": 190,
+    "non_reserved_structural_collision_subset": 0,
+    "reason_counts": {
+      "exact_structure_duplicate": 1,
+      "isomorphic_structure": 1,
+      "source_depth_unavailable": 5
+    },
+    "reserved_structural_collision_subset": 2,
+    "stochastic_accepted": 197,
+    "stochastic_candidate_trials": 204,
+    "stochastic_graphs_with_rejections": 7,
+    "stochastic_rejections": 7,
+    "structural_collision_rejections": 2
+  },
+  "groups": {
+    "internal_tune": {
+      "arcs_total": 1959,
+      "bfs_depth_histogram": {
+        "1": 2,
+        "2": 10,
+        "3": 8,
+        "4": 4,
+        "5": 7,
+        "6": 5,
+        "7": 9,
+        "8": 3
+      },
+      "by_family": {
+        "barabasi_albert": {
+          "depth_histogram": {
+            "2": 3,
+            "3": 1,
+            "4": 1
+          },
+          "graphs": 5,
+          "n_support_observed": [
+            9,
+            10,
+            23,
+            24,
+            27
+          ],
+          "node_count": {
+            "count": 5,
+            "max": 27.0,
+            "mean": 18.6,
+            "median": 23.0,
+            "min": 9.0,
+            "population_sd": 7.552483035399682,
+            "q25": 10.0,
+            "q75": 24.0
+          },
+          "reachability_fraction": {
+            "count": 5,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 5,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 5,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 5,
+            "stochastic_candidate_trials": 5,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 5,
+            "max": 11.0,
+            "mean": 5.2,
+            "median": 4.0,
+            "min": 3.0,
+            "population_sd": 2.9933259094191533,
+            "q25": 3.0,
+            "q75": 5.0
+          }
+        },
+        "cycle": {
+          "depth_histogram": {
+            "6": 2
+          },
+          "graphs": 2,
+          "n_support_observed": [
+            12,
+            13
+          ],
+          "node_count": {
+            "count": 2,
+            "max": 13.0,
+            "mean": 12.5,
+            "median": 12.5,
+            "min": 12.0,
+            "population_sd": 0.5,
+            "q25": 12.25,
+            "q75": 12.75
+          },
+          "reachability_fraction": {
+            "count": 2,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 2,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 2,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "directed_dag": {
+          "depth_histogram": {
+            "1": 1,
+            "3": 1,
+            "7": 2,
+            "8": 1
+          },
+          "graphs": 5,
+          "n_support_observed": [
+            8,
+            10,
+            11,
+            12
+          ],
+          "node_count": {
+            "count": 5,
+            "max": 12.0,
+            "mean": 10.4,
+            "median": 11.0,
+            "min": 8.0,
+            "population_sd": 1.3564659966250536,
+            "q25": 10.0,
+            "q75": 11.0
+          },
+          "reachability_fraction": {
+            "count": 5,
+            "max": 1.0,
+            "mean": 0.6963636363636363,
+            "median": 0.8,
+            "min": 0.18181818181818182,
+            "population_sd": 0.31573605463796356,
+            "q25": 0.5,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 5,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 5,
+            "max": 5.0,
+            "mean": 2.2,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 1.6,
+            "q25": 1.0,
+            "q75": 3.0
+          }
+        },
+        "disconnected": {
+          "depth_histogram": {
+            "2": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1
+          },
+          "graphs": 4,
+          "n_support_observed": [
+            11,
+            12,
+            19
+          ],
+          "node_count": {
+            "count": 4,
+            "max": 19.0,
+            "mean": 15.25,
+            "median": 15.5,
+            "min": 11.0,
+            "population_sd": 3.766629793329841,
+            "q25": 11.75,
+            "q75": 19.0
+          },
+          "reachability_fraction": {
+            "count": 4,
+            "max": 0.7272727272727273,
+            "mean": 0.5195374800637959,
+            "median": 0.5701754385964912,
+            "min": 0.21052631578947367,
+            "population_sd": 0.2014890520951617,
+            "q25": 0.40789473684210525,
+            "q75": 0.6818181818181818
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 4,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 4,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "erdos_renyi": {
+          "depth_histogram": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 1,
+            "5": 2
+          },
+          "graphs": 8,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            14,
+            20,
+            25,
+            32
+          ],
+          "node_count": {
+            "count": 8,
+            "max": 32.0,
+            "mean": 15.75,
+            "median": 12.0,
+            "min": 8.0,
+            "population_sd": 8.437268515343103,
+            "q25": 8.75,
+            "q75": 21.25
+          },
+          "reachability_fraction": {
+            "count": 8,
+            "max": 1.0,
+            "mean": 0.6286011904761905,
+            "median": 0.6458333333333333,
+            "min": 0.08,
+            "population_sd": 0.30721484108250563,
+            "q25": 0.45,
+            "q75": 0.8928571428571428
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 8,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 8,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 8,
+            "stochastic_candidate_trials": 8,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 8,
+            "max": 4.0,
+            "mean": 2.125,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 1.0532687216470449,
+            "q25": 1.0,
+            "q75": 3.0
+          }
+        },
+        "grid": {
+          "depth_histogram": {
+            "5": 1
+          },
+          "graphs": 1,
+          "n_support_observed": [
+            30
+          ],
+          "node_count": {
+            "count": 1,
+            "max": 30.0,
+            "mean": 30.0,
+            "median": 30.0,
+            "min": 30.0,
+            "population_sd": 0.0,
+            "q25": 30.0,
+            "q75": 30.0
+          },
+          "reachability_fraction": {
+            "count": 1,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 1,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 1,
+            "max": 4.0,
+            "mean": 4.0,
+            "median": 4.0,
+            "min": 4.0,
+            "population_sd": 0.0,
+            "q25": 4.0,
+            "q75": 4.0
+          }
+        },
+        "isolated": {
+          "depth_histogram": {
+            "6": 1,
+            "7": 1
+          },
+          "graphs": 2,
+          "n_support_observed": [
+            14,
+            15
+          ],
+          "node_count": {
+            "count": 2,
+            "max": 15.0,
+            "mean": 14.5,
+            "median": 14.5,
+            "min": 14.0,
+            "population_sd": 0.5,
+            "q25": 14.25,
+            "q75": 14.75
+          },
+          "reachability_fraction": {
+            "count": 2,
+            "max": 0.9333333333333333,
+            "mean": 0.930952380952381,
+            "median": 0.930952380952381,
+            "min": 0.9285714285714286,
+            "population_sd": 0.0023809523809523725,
+            "q25": 0.9297619047619048,
+            "q75": 0.9321428571428572
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 2,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 2,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "path": {
+          "depth_histogram": {
+            "8": 1
+          },
+          "graphs": 1,
+          "n_support_observed": [
+            17
+          ],
+          "node_count": {
+            "count": 1,
+            "max": 17.0,
+            "mean": 17.0,
+            "median": 17.0,
+            "min": 17.0,
+            "population_sd": 0.0,
+            "q25": 17.0,
+            "q75": 17.0
+          },
+          "reachability_fraction": {
+            "count": 1,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 1,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 1,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "tie": {
+          "depth_histogram": {
+            "2": 2,
+            "3": 2,
+            "7": 2
+          },
+          "graphs": 6,
+          "n_support_observed": [
+            8,
+            9,
+            13
+          ],
+          "node_count": {
+            "count": 6,
+            "max": 13.0,
+            "mean": 10.666666666666666,
+            "median": 11.0,
+            "min": 8.0,
+            "population_sd": 2.3570226039551585,
+            "q25": 8.25,
+            "q75": 13.0
+          },
+          "reachability_fraction": {
+            "count": 6,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 6,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 6,
+            "max": 6.0,
+            "mean": 3.3333333333333335,
+            "median": 2.5,
+            "min": 1.0,
+            "population_sd": 1.9720265943665387,
+            "q25": 2.0,
+            "q75": 5.25
+          }
+        },
+        "tree": {
+          "depth_histogram": {
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 1,
+            "7": 3,
+            "8": 1
+          },
+          "graphs": 10,
+          "n_support_observed": [
+            8,
+            10,
+            11,
+            13,
+            19,
+            21,
+            23,
+            24,
+            26,
+            28
+          ],
+          "node_count": {
+            "count": 10,
+            "max": 28.0,
+            "mean": 18.3,
+            "median": 20.0,
+            "min": 8.0,
+            "population_sd": 6.870953354520754,
+            "q25": 11.5,
+            "q75": 23.75
+          },
+          "reachability_fraction": {
+            "count": 10,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 10,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 10,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 10,
+            "stochastic_candidate_trials": 10,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 10,
+            "max": 4.0,
+            "mean": 2.2,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 0.7483314773547882,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "watts_strogatz": {
+          "depth_histogram": {
+            "2": 2,
+            "3": 1,
+            "5": 1
+          },
+          "graphs": 4,
+          "n_support_observed": [
+            11,
+            12,
+            16,
+            25
+          ],
+          "node_count": {
+            "count": 4,
+            "max": 25.0,
+            "mean": 16.0,
+            "median": 14.0,
+            "min": 11.0,
+            "population_sd": 5.522680508593631,
+            "q25": 11.75,
+            "q75": 18.25
+          },
+          "reachability_fraction": {
+            "count": 4,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 4,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 4,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 4,
+            "stochastic_candidate_trials": 4,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 4,
+            "max": 7.0,
+            "mean": 4.25,
+            "median": 4.0,
+            "min": 2.0,
+            "population_sd": 1.920286436967152,
+            "q25": 2.75,
+            "q75": 5.5
+          }
+        }
+      },
+      "by_round": {
+        "1": {
+          "frontier_size": {
+            "count": 48,
+            "max": 11.0,
+            "mean": 2.8125,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 1.8558045200577205,
+            "q25": 2.0,
+            "q75": 3.0
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.24596774193548387,
+          "visited_positive_node_rounds": 183
+        },
+        "10": {
+          "frontier_size": {
+            "count": 39,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 39,
+          "supervised_node_rounds": 669,
+          "visited_positive_fraction": 0.8849028400597907,
+          "visited_positive_node_rounds": 592
+        },
+        "11": {
+          "frontier_size": {
+            "count": 35,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 35,
+          "supervised_node_rounds": 629,
+          "visited_positive_fraction": 0.8918918918918919,
+          "visited_positive_node_rounds": 561
+        },
+        "12": {
+          "frontier_size": {
+            "count": 30,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 30,
+          "supervised_node_rounds": 574,
+          "visited_positive_fraction": 0.9024390243902439,
+          "visited_positive_node_rounds": 518
+        },
+        "13": {
+          "frontier_size": {
+            "count": 26,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 26,
+          "supervised_node_rounds": 526,
+          "visited_positive_fraction": 0.9011406844106464,
+          "visited_positive_node_rounds": 474
+        },
+        "14": {
+          "frontier_size": {
+            "count": 21,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 21,
+          "supervised_node_rounds": 461,
+          "visited_positive_fraction": 0.8872017353579176,
+          "visited_positive_node_rounds": 409
+        },
+        "15": {
+          "frontier_size": {
+            "count": 19,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 19,
+          "supervised_node_rounds": 433,
+          "visited_positive_fraction": 0.8868360277136259,
+          "visited_positive_node_rounds": 384
+        },
+        "16": {
+          "frontier_size": {
+            "count": 18,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 18,
+          "supervised_node_rounds": 418,
+          "visited_positive_fraction": 0.8851674641148325,
+          "visited_positive_node_rounds": 370
+        },
+        "17": {
+          "frontier_size": {
+            "count": 17,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 17,
+          "supervised_node_rounds": 402,
+          "visited_positive_fraction": 0.8805970149253731,
+          "visited_positive_node_rounds": 354
+        },
+        "18": {
+          "frontier_size": {
+            "count": 16,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 16,
+          "supervised_node_rounds": 385,
+          "visited_positive_fraction": 0.8753246753246753,
+          "visited_positive_node_rounds": 337
+        },
+        "19": {
+          "frontier_size": {
+            "count": 16,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 16,
+          "supervised_node_rounds": 385,
+          "visited_positive_fraction": 0.8753246753246753,
+          "visited_positive_node_rounds": 337
+        },
+        "2": {
+          "frontier_size": {
+            "count": 48,
+            "max": 18.0,
+            "mean": 3.625,
+            "median": 2.0,
+            "min": 0.0,
+            "population_sd": 3.7617870310088883,
+            "q25": 1.0,
+            "q75": 4.0
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.4798387096774194,
+          "visited_positive_node_rounds": 357
+        },
+        "20": {
+          "frontier_size": {
+            "count": 13,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 13,
+          "supervised_node_rounds": 328,
+          "visited_positive_fraction": 0.9298780487804879,
+          "visited_positive_node_rounds": 305
+        },
+        "21": {
+          "frontier_size": {
+            "count": 12,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 12,
+          "supervised_node_rounds": 308,
+          "visited_positive_fraction": 0.9253246753246753,
+          "visited_positive_node_rounds": 285
+        },
+        "22": {
+          "frontier_size": {
+            "count": 11,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 11,
+          "supervised_node_rounds": 287,
+          "visited_positive_fraction": 0.9198606271777003,
+          "visited_positive_node_rounds": 264
+        },
+        "23": {
+          "frontier_size": {
+            "count": 11,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 11,
+          "supervised_node_rounds": 287,
+          "visited_positive_fraction": 0.9198606271777003,
+          "visited_positive_node_rounds": 264
+        },
+        "24": {
+          "frontier_size": {
+            "count": 9,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 9,
+          "supervised_node_rounds": 241,
+          "visited_positive_fraction": 0.9045643153526971,
+          "visited_positive_node_rounds": 218
+        },
+        "25": {
+          "frontier_size": {
+            "count": 7,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 7,
+          "supervised_node_rounds": 193,
+          "visited_positive_fraction": 0.8808290155440415,
+          "visited_positive_node_rounds": 170
+        },
+        "26": {
+          "frontier_size": {
+            "count": 5,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 5,
+          "supervised_node_rounds": 143,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 143
+        },
+        "27": {
+          "frontier_size": {
+            "count": 4,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 4,
+          "supervised_node_rounds": 117,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 117
+        },
+        "28": {
+          "frontier_size": {
+            "count": 3,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 3,
+          "supervised_node_rounds": 90,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 90
+        },
+        "29": {
+          "frontier_size": {
+            "count": 2,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 2,
+          "supervised_node_rounds": 62,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 62
+        },
+        "3": {
+          "frontier_size": {
+            "count": 48,
+            "max": 10.0,
+            "mean": 2.4791666666666665,
+            "median": 1.5,
+            "min": 0.0,
+            "population_sd": 2.7461304846800143,
+            "q25": 0.75,
+            "q75": 3.25
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.6397849462365591,
+          "visited_positive_node_rounds": 476
+        },
+        "30": {
+          "frontier_size": {
+            "count": 2,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 2,
+          "supervised_node_rounds": 62,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 62
+        },
+        "31": {
+          "frontier_size": {
+            "count": 1,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 1,
+          "supervised_node_rounds": 32,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 32
+        },
+        "32": {
+          "frontier_size": {
+            "count": 1,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 1,
+          "supervised_node_rounds": 32,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 32
+        },
+        "4": {
+          "frontier_size": {
+            "count": 48,
+            "max": 6.0,
+            "mean": 1.4583333333333333,
+            "median": 1.0,
+            "min": 0.0,
+            "population_sd": 1.8366447367111827,
+            "q25": 0.0,
+            "q75": 2.0
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.7338709677419355,
+          "visited_positive_node_rounds": 546
+        },
+        "5": {
+          "frontier_size": {
+            "count": 48,
+            "max": 8.0,
+            "mean": 1.0208333333333333,
+            "median": 0.5,
+            "min": 0.0,
+            "population_sd": 1.4788732103267752,
+            "q25": 0.0,
+            "q75": 2.0
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.7997311827956989,
+          "visited_positive_node_rounds": 595
+        },
+        "6": {
+          "frontier_size": {
+            "count": 48,
+            "max": 4.0,
+            "mean": 0.5833333333333334,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.9316949906249122,
+            "q25": 0.0,
+            "q75": 1.0
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.8373655913978495,
+          "visited_positive_node_rounds": 623
+        },
+        "7": {
+          "frontier_size": {
+            "count": 48,
+            "max": 5.0,
+            "mean": 0.5,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.0606601717798212,
+            "q25": 0.0,
+            "q75": 0.25
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.8696236559139785,
+          "visited_positive_node_rounds": 647
+        },
+        "8": {
+          "frontier_size": {
+            "count": 48,
+            "max": 3.0,
+            "mean": 0.125,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.5253966755382705,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 48,
+          "supervised_node_rounds": 744,
+          "visited_positive_fraction": 0.8776881720430108,
+          "visited_positive_node_rounds": 653
+        },
+        "9": {
+          "frontier_size": {
+            "count": 42,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 42,
+          "supervised_node_rounds": 696,
+          "visited_positive_fraction": 0.8850574712643678,
+          "visited_positive_node_rounds": 616
+        }
+      },
+      "component_count_histogram": {
+        "1": 36,
+        "11": 1,
+        "2": 7,
+        "3": 2,
+        "4": 1,
+        "8": 1
+      },
+      "directed_graphs": 5,
+      "distributions": {
+        "arcs": {
+          "count": 48,
+          "max": 204.0,
+          "mean": 40.8125,
+          "median": 26.0,
+          "min": 4.0,
+          "population_sd": 39.22884581210617,
+          "q25": 17.5,
+          "q75": 44.5
+        },
+        "bfs_depth": {
+          "count": 48,
+          "max": 8.0,
+          "mean": 4.458333333333333,
+          "median": 4.5,
+          "min": 1.0,
+          "population_sd": 2.101173613853828,
+          "q25": 2.75,
+          "q75": 6.25
+        },
+        "components": {
+          "count": 48,
+          "max": 11.0,
+          "mean": 1.6458333333333333,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 1.7852355509070004,
+          "q25": 1.0,
+          "q75": 1.25
+        },
+        "density": {
+          "count": 48,
+          "max": 0.5454545454545454,
+          "mean": 0.18013006327304038,
+          "median": 0.16152832674571804,
+          "min": 0.044444444444444446,
+          "population_sd": 0.11272057857884497,
+          "q25": 0.09985380116959064,
+          "q75": 0.2012820512820513
+        },
+        "edges": {
+          "count": 48,
+          "max": 102.0,
+          "mean": 20.895833333333332,
+          "median": 13.0,
+          "min": 2.0,
+          "population_sd": 19.275675067440712,
+          "q25": 9.75,
+          "q75": 22.25
+        },
+        "eligible_source_count": {
+          "count": 48,
+          "max": 32.0,
+          "mean": 11.75,
+          "median": 11.0,
+          "min": 1.0,
+          "population_sd": 6.977642868476432,
+          "q25": 7.0,
+          "q75": 13.25
+        },
+        "frontier_peak": {
+          "count": 48,
+          "max": 18.0,
+          "mean": 4.8125,
+          "median": 4.0,
+          "min": 1.0,
+          "population_sd": 3.694907813464363,
+          "q25": 2.0,
+          "q75": 6.0
+        },
+        "largest_component_share": {
+          "count": 48,
+          "max": 1.0,
+          "mean": 0.9116758990278727,
+          "median": 1.0,
+          "min": 0.24,
+          "population_sd": 0.18702857680366022,
+          "q25": 0.9833333333333334,
+          "q75": 1.0
+        },
+        "max_out_degree": {
+          "count": 48,
+          "max": 12.0,
+          "mean": 4.666666666666667,
+          "median": 4.0,
+          "min": 2.0,
+          "population_sd": 2.748737083745107,
+          "q25": 2.0,
+          "q75": 6.0
+        },
+        "mean_out_degree": {
+          "count": 48,
+          "max": 6.375,
+          "mean": 2.370701418156409,
+          "median": 1.9089026915113871,
+          "min": 0.4,
+          "population_sd": 1.4551294159036114,
+          "q25": 1.7023809523809523,
+          "q75": 2.3166666666666664
+        },
+        "nodes": {
+          "count": 48,
+          "max": 32.0,
+          "mean": 15.5,
+          "median": 13.0,
+          "min": 8.0,
+          "population_sd": 6.739188873051909,
+          "q25": 10.0,
+          "q75": 20.25
+        },
+        "reachable_fraction": {
+          "count": 48,
+          "max": 1.0,
+          "mean": 0.8635558830789094,
+          "median": 1.0,
+          "min": 0.08,
+          "population_sd": 0.25081802308966,
+          "q25": 0.8428571428571429,
+          "q75": 1.0
+        },
+        "reachable_nodes": {
+          "count": 48,
+          "max": 32.0,
+          "mean": 13.604166666666666,
+          "median": 12.0,
+          "min": 2.0,
+          "population_sd": 7.79085891535002,
+          "q25": 8.0,
+          "q75": 19.25
+        },
+        "source_out_degree": {
+          "count": 48,
+          "max": 11.0,
+          "mean": 2.8125,
+          "median": 2.0,
+          "min": 1.0,
+          "population_sd": 1.8558045200577205,
+          "q25": 2.0,
+          "q75": 3.0
+        },
+        "supervised_node_rounds": {
+          "count": 48,
+          "max": 1024.0,
+          "mean": 285.6666666666667,
+          "median": 169.0,
+          "min": 64.0,
+          "population_sd": 248.08611856011254,
+          "q25": 100.0,
+          "q75": 410.25
+        },
+        "unreachable_nodes": {
+          "count": 48,
+          "max": 23.0,
+          "mean": 1.8958333333333333,
+          "median": 0.0,
+          "min": 0.0,
+          "population_sd": 4.321648910491869,
+          "q25": 0.0,
+          "q75": 2.0
+        }
+      },
+      "edges_total": 1003,
+      "family_counts": {
+        "barabasi_albert": 5,
+        "cycle": 2,
+        "directed_dag": 5,
+        "disconnected": 4,
+        "erdos_renyi": 8,
+        "grid": 1,
+        "isolated": 2,
+        "path": 1,
+        "tie": 6,
+        "tree": 10,
+        "watts_strogatz": 4
+      },
+      "frontier_sizes_all_supervised_graph_rounds": {
+        "count": 744,
+        "max": 18.0,
+        "mean": 0.8131720430107527,
+        "median": 0.0,
+        "min": 0.0,
+        "population_sd": 1.8611155870782765,
+        "q25": 0.0,
+        "q75": 1.0
+      },
+      "frontier_sizes_productive_graph_rounds": {
+        "count": 214,
+        "max": 18.0,
+        "mean": 2.8271028037383177,
+        "median": 2.0,
+        "min": 1.0,
+        "population_sd": 2.5196450608016288,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "graphs": 48,
+      "graphs_with_unreachable_nodes": 15,
+      "node_count_histogram": {
+        "10": 4,
+        "11": 5,
+        "12": 4,
+        "13": 5,
+        "14": 2,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "23": 2,
+        "24": 2,
+        "25": 2,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "30": 1,
+        "32": 1,
+        "8": 6,
+        "9": 3
+      },
+      "node_weighted_reachable_fraction": 0.8776881720430108,
+      "nodes_total": 744,
+      "pooled_node_in_degree": {
+        "count": 744,
+        "max": 12.0,
+        "mean": 2.6330645161290325,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 2.001621188670435,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "pooled_node_out_degree": {
+        "count": 744,
+        "max": 12.0,
+        "mean": 2.6330645161290325,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 2.028965853999984,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "reachable_nodes_total": 653,
+      "sampling": {
+        "candidate_trials_per_stochastic_graph": {
+          "count": 27,
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 0.0,
+          "q25": 1.0,
+          "q75": 1.0
+        },
+        "deterministic_match_assignments": 21,
+        "first_trial_successes": 27,
+        "non_reserved_structural_collision_subset": 0,
+        "reason_counts": {},
+        "reserved_structural_collision_subset": 0,
+        "stochastic_accepted": 27,
+        "stochastic_candidate_trials": 27,
+        "stochastic_graphs_with_rejections": 0,
+        "stochastic_rejections": 0,
+        "structural_collision_rejections": 0
+      },
+      "source_out_degree_histogram": {
+        "1": 8,
+        "11": 1,
+        "2": 21,
+        "3": 8,
+        "4": 4,
+        "5": 3,
+        "6": 2,
+        "7": 1
+      },
+      "strong_components_directed_only": {
+        "count": 5,
+        "max": 12.0,
+        "mean": 10.4,
+        "median": 11.0,
+        "min": 8.0,
+        "population_sd": 1.3564659966250536,
+        "q25": 10.0,
+        "q75": 11.0
+      },
+      "supervised_graph_rounds": 744,
+      "supervised_node_rounds": 13712,
+      "unreachable_nodes_total": 91,
+      "visited_negative_node_rounds": 2636,
+      "visited_positive_fraction": 0.8077596266044341,
+      "visited_positive_node_rounds": 11076
+    },
+    "optimization": {
+      "arcs_total": 8369,
+      "bfs_depth_histogram": {
+        "1": 8,
+        "2": 19,
+        "3": 40,
+        "4": 40,
+        "5": 29,
+        "6": 29,
+        "7": 13,
+        "8": 14
+      },
+      "by_family": {
+        "barabasi_albert": {
+          "depth_histogram": {
+            "2": 3,
+            "3": 8,
+            "4": 6,
+            "5": 4,
+            "6": 3,
+            "7": 1
+          },
+          "graphs": 25,
+          "n_support_observed": [
+            8,
+            9,
+            14,
+            17,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "node_count": {
+            "count": 25,
+            "max": 32.0,
+            "mean": 21.76,
+            "median": 23.0,
+            "min": 8.0,
+            "population_sd": 7.431177564827799,
+            "q25": 17.0,
+            "q75": 29.0
+          },
+          "reachability_fraction": {
+            "count": 25,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 25,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 25,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 25,
+            "stochastic_candidate_trials": 25,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 25,
+            "max": 15.0,
+            "mean": 3.52,
+            "median": 3.0,
+            "min": 1.0,
+            "population_sd": 3.407286310247497,
+            "q25": 2.0,
+            "q75": 3.0
+          }
+        },
+        "cycle": {
+          "depth_histogram": {
+            "5": 2
+          },
+          "graphs": 2,
+          "n_support_observed": [
+            10,
+            11
+          ],
+          "node_count": {
+            "count": 2,
+            "max": 11.0,
+            "mean": 10.5,
+            "median": 10.5,
+            "min": 10.0,
+            "population_sd": 0.5,
+            "q25": 10.25,
+            "q75": 10.75
+          },
+          "reachability_fraction": {
+            "count": 2,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 2,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 2,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "directed_dag": {
+          "depth_histogram": {
+            "1": 4,
+            "2": 2,
+            "3": 6,
+            "4": 2,
+            "6": 3
+          },
+          "graphs": 17,
+          "n_support_observed": [
+            8,
+            10,
+            11,
+            12
+          ],
+          "node_count": {
+            "count": 17,
+            "max": 12.0,
+            "mean": 10.352941176470589,
+            "median": 11.0,
+            "min": 8.0,
+            "population_sd": 1.2806788857104259,
+            "q25": 10.0,
+            "q75": 11.0
+          },
+          "reachability_fraction": {
+            "count": 17,
+            "max": 1.0,
+            "mean": 0.7538770053475936,
+            "median": 1.0,
+            "min": 0.25,
+            "population_sd": 0.29503030494732746,
+            "q25": 0.45454545454545453,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 17,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 17,
+            "max": 11.0,
+            "mean": 4.823529411764706,
+            "median": 5.0,
+            "min": 1.0,
+            "population_sd": 3.8384324943706942,
+            "q25": 1.0,
+            "q75": 9.0
+          }
+        },
+        "disconnected": {
+          "depth_histogram": {
+            "1": 1,
+            "2": 4,
+            "3": 5,
+            "4": 6,
+            "5": 3,
+            "6": 2,
+            "7": 2,
+            "8": 5
+          },
+          "graphs": 28,
+          "n_support_observed": [
+            8,
+            10,
+            11,
+            12,
+            13,
+            18,
+            19,
+            20
+          ],
+          "node_count": {
+            "count": 28,
+            "max": 20.0,
+            "mean": 15.642857142857142,
+            "median": 18.0,
+            "min": 8.0,
+            "population_sd": 3.893348592831898,
+            "q25": 12.0,
+            "q75": 19.0
+          },
+          "reachability_fraction": {
+            "count": 28,
+            "max": 0.8947368421052632,
+            "mean": 0.5240703375571797,
+            "median": 0.5,
+            "min": 0.1,
+            "population_sd": 0.22861576061594627,
+            "q25": 0.31376518218623484,
+            "q75": 0.7569444444444444
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 28,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 28,
+            "max": 2.0,
+            "mean": 1.7142857142857142,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 0.45175395145262565,
+            "q25": 1.0,
+            "q75": 2.0
+          }
+        },
+        "erdos_renyi": {
+          "depth_histogram": {
+            "1": 3,
+            "2": 1,
+            "3": 6,
+            "4": 5,
+            "5": 4,
+            "6": 4,
+            "8": 1
+          },
+          "graphs": 24,
+          "n_support_observed": [
+            8,
+            9,
+            11,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            26,
+            28,
+            29,
+            30,
+            31
+          ],
+          "node_count": {
+            "count": 24,
+            "max": 31.0,
+            "mean": 19.791666666666668,
+            "median": 19.5,
+            "min": 8.0,
+            "population_sd": 7.571763151487389,
+            "q25": 13.75,
+            "q75": 26.5
+          },
+          "reachability_fraction": {
+            "count": 24,
+            "max": 1.0,
+            "mean": 0.7370763136062859,
+            "median": 0.8982758620689655,
+            "min": 0.17647058823529413,
+            "population_sd": 0.31124144894199407,
+            "q25": 0.4444444444444444,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 24,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 24,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 24,
+            "stochastic_candidate_trials": 24,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 24,
+            "max": 7.0,
+            "mean": 2.2083333333333335,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 1.707316770712323,
+            "q25": 1.0,
+            "q75": 2.25
+          }
+        },
+        "grid": {
+          "depth_histogram": {
+            "3": 1,
+            "4": 5,
+            "5": 3,
+            "6": 2,
+            "7": 1
+          },
+          "graphs": 12,
+          "n_support_observed": [
+            8,
+            10,
+            12,
+            14,
+            15,
+            16,
+            21,
+            24,
+            25,
+            27,
+            28
+          ],
+          "node_count": {
+            "count": 12,
+            "max": 28.0,
+            "mean": 18.666666666666668,
+            "median": 18.5,
+            "min": 8.0,
+            "population_sd": 6.674994798166928,
+            "q25": 13.5,
+            "q75": 24.25
+          },
+          "reachability_fraction": {
+            "count": 12,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 12,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 12,
+            "max": 4.0,
+            "mean": 3.1666666666666665,
+            "median": 3.0,
+            "min": 2.0,
+            "population_sd": 0.7993052538854533,
+            "q25": 2.75,
+            "q75": 4.0
+          }
+        },
+        "isolated": {
+          "depth_histogram": {
+            "6": 2,
+            "7": 1,
+            "8": 3
+          },
+          "graphs": 6,
+          "n_support_observed": [
+            8,
+            12,
+            13,
+            16,
+            17,
+            18
+          ],
+          "node_count": {
+            "count": 6,
+            "max": 18.0,
+            "mean": 14.0,
+            "median": 14.5,
+            "min": 8.0,
+            "population_sd": 3.415650255319866,
+            "q25": 12.25,
+            "q75": 16.75
+          },
+          "reachability_fraction": {
+            "count": 6,
+            "max": 0.9444444444444444,
+            "mean": 0.9229774174627116,
+            "median": 0.9302884615384616,
+            "min": 0.875,
+            "population_sd": 0.0236100693526469,
+            "q25": 0.9182692307692307,
+            "q75": 0.9402573529411764
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 6,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 6,
+            "max": 2.0,
+            "mean": 1.8333333333333333,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 0.37267799624996495,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "path": {
+          "depth_histogram": {
+            "4": 1,
+            "7": 1,
+            "8": 1
+          },
+          "graphs": 3,
+          "n_support_observed": [
+            8,
+            15,
+            16
+          ],
+          "node_count": {
+            "count": 3,
+            "max": 16.0,
+            "mean": 13.0,
+            "median": 15.0,
+            "min": 8.0,
+            "population_sd": 3.559026084010437,
+            "q25": 11.5,
+            "q75": 15.5
+          },
+          "reachability_fraction": {
+            "count": 3,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 3,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 3,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "tie": {
+          "depth_histogram": {
+            "2": 2,
+            "3": 6,
+            "4": 5,
+            "5": 3,
+            "6": 3,
+            "8": 1
+          },
+          "graphs": 20,
+          "n_support_observed": [
+            8,
+            9,
+            12,
+            13,
+            14
+          ],
+          "node_count": {
+            "count": 20,
+            "max": 14.0,
+            "mean": 11.1,
+            "median": 12.0,
+            "min": 8.0,
+            "population_sd": 2.142428528562855,
+            "q25": 9.0,
+            "q75": 13.0
+          },
+          "reachability_fraction": {
+            "count": 20,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 20,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 20,
+            "max": 7.0,
+            "mean": 2.1,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 1.2609520212918495,
+            "q25": 1.75,
+            "q75": 2.0
+          }
+        },
+        "tree": {
+          "depth_histogram": {
+            "2": 1,
+            "3": 1,
+            "4": 5,
+            "5": 7,
+            "6": 6,
+            "7": 6,
+            "8": 3
+          },
+          "graphs": 29,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            23,
+            24,
+            26,
+            27,
+            29,
+            31,
+            32
+          ],
+          "node_count": {
+            "count": 29,
+            "max": 32.0,
+            "mean": 18.448275862068964,
+            "median": 16.0,
+            "min": 8.0,
+            "population_sd": 7.481407791625168,
+            "q25": 13.0,
+            "q75": 26.0
+          },
+          "reachability_fraction": {
+            "count": 29,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 29,
+              "max": 2.0,
+              "mean": 1.0344827586206897,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.18246560765962697,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 28,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {
+              "source_depth_unavailable": 1
+            },
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 29,
+            "stochastic_candidate_trials": 30,
+            "stochastic_graphs_with_rejections": 1,
+            "stochastic_rejections": 1,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 29,
+            "max": 5.0,
+            "mean": 2.413793103448276,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 1.00059435369289,
+            "q25": 2.0,
+            "q75": 3.0
+          }
+        },
+        "watts_strogatz": {
+          "depth_histogram": {
+            "2": 6,
+            "3": 7,
+            "4": 5,
+            "5": 3,
+            "6": 4,
+            "7": 1
+          },
+          "graphs": 26,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            25,
+            28,
+            29,
+            30
+          ],
+          "node_count": {
+            "count": 26,
+            "max": 30.0,
+            "mean": 18.23076923076923,
+            "median": 17.5,
+            "min": 8.0,
+            "population_sd": 6.946541432239679,
+            "q25": 12.25,
+            "q75": 22.5
+          },
+          "reachability_fraction": {
+            "count": 26,
+            "max": 1.0,
+            "mean": 0.92135352814866,
+            "median": 1.0,
+            "min": 0.3448275862068966,
+            "population_sd": 0.1924644999973507,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 26,
+              "max": 2.0,
+              "mean": 1.1538461538461537,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.36080121229411,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 22,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {
+              "source_depth_unavailable": 4
+            },
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 26,
+            "stochastic_candidate_trials": 30,
+            "stochastic_graphs_with_rejections": 4,
+            "stochastic_rejections": 4,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 26,
+            "max": 7.0,
+            "mean": 4.1923076923076925,
+            "median": 4.0,
+            "min": 2.0,
+            "population_sd": 1.8401344175239518,
+            "q25": 2.0,
+            "q75": 6.0
+          }
+        }
+      },
+      "by_round": {
+        "1": {
+          "frontier_size": {
+            "count": 192,
+            "max": 15.0,
+            "mean": 2.8697916666666665,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 2.249704600593277,
+            "q25": 2.0,
+            "q75": 3.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.22988861386138615,
+          "visited_positive_node_rounds": 743
+        },
+        "10": {
+          "frontier_size": {
+            "count": 165,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 165,
+          "supervised_node_rounds": 3006,
+          "visited_positive_fraction": 0.8782435129740519,
+          "visited_positive_node_rounds": 2640
+        },
+        "11": {
+          "frontier_size": {
+            "count": 153,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 153,
+          "supervised_node_rounds": 2886,
+          "visited_positive_fraction": 0.8804573804573804,
+          "visited_positive_node_rounds": 2541
+        },
+        "12": {
+          "frontier_size": {
+            "count": 139,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 139,
+          "supervised_node_rounds": 2732,
+          "visited_positive_fraction": 0.887628111273792,
+          "visited_positive_node_rounds": 2425
+        },
+        "13": {
+          "frontier_size": {
+            "count": 123,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 123,
+          "supervised_node_rounds": 2540,
+          "visited_positive_fraction": 0.8858267716535433,
+          "visited_positive_node_rounds": 2250
+        },
+        "14": {
+          "frontier_size": {
+            "count": 111,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 111,
+          "supervised_node_rounds": 2384,
+          "visited_positive_fraction": 0.8875838926174496,
+          "visited_positive_node_rounds": 2116
+        },
+        "15": {
+          "frontier_size": {
+            "count": 98,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 98,
+          "supervised_node_rounds": 2202,
+          "visited_positive_fraction": 0.8801089918256131,
+          "visited_positive_node_rounds": 1938
+        },
+        "16": {
+          "frontier_size": {
+            "count": 94,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 94,
+          "supervised_node_rounds": 2142,
+          "visited_positive_fraction": 0.876750700280112,
+          "visited_positive_node_rounds": 1878
+        },
+        "17": {
+          "frontier_size": {
+            "count": 85,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 85,
+          "supervised_node_rounds": 1998,
+          "visited_positive_fraction": 0.8743743743743744,
+          "visited_positive_node_rounds": 1747
+        },
+        "18": {
+          "frontier_size": {
+            "count": 79,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 79,
+          "supervised_node_rounds": 1896,
+          "visited_positive_fraction": 0.879746835443038,
+          "visited_positive_node_rounds": 1668
+        },
+        "19": {
+          "frontier_size": {
+            "count": 70,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 70,
+          "supervised_node_rounds": 1734,
+          "visited_positive_fraction": 0.8915801614763552,
+          "visited_positive_node_rounds": 1546
+        },
+        "2": {
+          "frontier_size": {
+            "count": 192,
+            "max": 17.0,
+            "mean": 3.921875,
+            "median": 2.5,
+            "min": 0.0,
+            "population_sd": 3.5836929022599486,
+            "q25": 1.0,
+            "q75": 5.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.4628712871287129,
+          "visited_positive_node_rounds": 1496
+        },
+        "20": {
+          "frontier_size": {
+            "count": 59,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 59,
+          "supervised_node_rounds": 1525,
+          "visited_positive_fraction": 0.9140983606557377,
+          "visited_positive_node_rounds": 1394
+        },
+        "21": {
+          "frontier_size": {
+            "count": 50,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 50,
+          "supervised_node_rounds": 1345,
+          "visited_positive_fraction": 0.9546468401486989,
+          "visited_positive_node_rounds": 1284
+        },
+        "22": {
+          "frontier_size": {
+            "count": 46,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 46,
+          "supervised_node_rounds": 1261,
+          "visited_positive_fraction": 0.9754163362410785,
+          "visited_positive_node_rounds": 1230
+        },
+        "23": {
+          "frontier_size": {
+            "count": 45,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 45,
+          "supervised_node_rounds": 1239,
+          "visited_positive_fraction": 0.9749798224374495,
+          "visited_positive_node_rounds": 1208
+        },
+        "24": {
+          "frontier_size": {
+            "count": 42,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 42,
+          "supervised_node_rounds": 1170,
+          "visited_positive_fraction": 0.9735042735042735,
+          "visited_positive_node_rounds": 1139
+        },
+        "25": {
+          "frontier_size": {
+            "count": 35,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 35,
+          "supervised_node_rounds": 1002,
+          "visited_positive_fraction": 0.969061876247505,
+          "visited_positive_node_rounds": 971
+        },
+        "26": {
+          "frontier_size": {
+            "count": 32,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 32,
+          "supervised_node_rounds": 927,
+          "visited_positive_fraction": 0.9665587918015103,
+          "visited_positive_node_rounds": 896
+        },
+        "27": {
+          "frontier_size": {
+            "count": 28,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 28,
+          "supervised_node_rounds": 823,
+          "visited_positive_fraction": 0.9635479951397327,
+          "visited_positive_node_rounds": 793
+        },
+        "28": {
+          "frontier_size": {
+            "count": 25,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 25,
+          "supervised_node_rounds": 742,
+          "visited_positive_fraction": 0.9595687331536388,
+          "visited_positive_node_rounds": 712
+        },
+        "29": {
+          "frontier_size": {
+            "count": 20,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 20,
+          "supervised_node_rounds": 602,
+          "visited_positive_fraction": 0.9584717607973422,
+          "visited_positive_node_rounds": 577
+        },
+        "3": {
+          "frontier_size": {
+            "count": 192,
+            "max": 20.0,
+            "mean": 3.1302083333333335,
+            "median": 2.0,
+            "min": 0.0,
+            "population_sd": 3.3038367781410183,
+            "q25": 1.0,
+            "q75": 4.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.6488242574257426,
+          "visited_positive_node_rounds": 2097
+        },
+        "30": {
+          "frontier_size": {
+            "count": 12,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 12,
+          "supervised_node_rounds": 370,
+          "visited_positive_fraction": 0.9918918918918919,
+          "visited_positive_node_rounds": 367
+        },
+        "31": {
+          "frontier_size": {
+            "count": 7,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 7,
+          "supervised_node_rounds": 220,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 220
+        },
+        "32": {
+          "frontier_size": {
+            "count": 3,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 3,
+          "supervised_node_rounds": 96,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 96
+        },
+        "4": {
+          "frontier_size": {
+            "count": 192,
+            "max": 11.0,
+            "mean": 1.8177083333333333,
+            "median": 1.0,
+            "min": 0.0,
+            "population_sd": 2.1897248110810383,
+            "q25": 0.0,
+            "q75": 2.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.7568069306930693,
+          "visited_positive_node_rounds": 2446
+        },
+        "5": {
+          "frontier_size": {
+            "count": 192,
+            "max": 13.0,
+            "mean": 1.078125,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.7704579871815653,
+            "q25": 0.0,
+            "q75": 2.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.8208539603960396,
+          "visited_positive_node_rounds": 2653
+        },
+        "6": {
+          "frontier_size": {
+            "count": 192,
+            "max": 7.0,
+            "mean": 0.5677083333333334,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.0971549183823384,
+            "q25": 0.0,
+            "q75": 1.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.8545792079207921,
+          "visited_positive_node_rounds": 2762
+        },
+        "7": {
+          "frontier_size": {
+            "count": 192,
+            "max": 4.0,
+            "mean": 0.265625,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.7411039239146333,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.8703589108910891,
+          "visited_positive_node_rounds": 2813
+        },
+        "8": {
+          "frontier_size": {
+            "count": 192,
+            "max": 3.0,
+            "mean": 0.10416666666666667,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.40771637064126937,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 192,
+          "supervised_node_rounds": 3232,
+          "visited_positive_fraction": 0.8765470297029703,
+          "visited_positive_node_rounds": 2833
+        },
+        "9": {
+          "frontier_size": {
+            "count": 175,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 175,
+          "supervised_node_rounds": 3096,
+          "visited_positive_fraction": 0.8785529715762274,
+          "visited_positive_node_rounds": 2720
+        }
+      },
+      "component_count_histogram": {
+        "1": 138,
+        "15": 1,
+        "2": 40,
+        "3": 2,
+        "4": 4,
+        "5": 3,
+        "6": 2,
+        "7": 2
+      },
+      "directed_graphs": 17,
+      "distributions": {
+        "arcs": {
+          "count": 192,
+          "max": 184.0,
+          "mean": 43.588541666666664,
+          "median": 32.0,
+          "min": 4.0,
+          "population_sd": 36.59110311318765,
+          "q25": 20.0,
+          "q75": 56.0
+        },
+        "bfs_depth": {
+          "count": 192,
+          "max": 8.0,
+          "mean": 4.416666666666667,
+          "median": 4.0,
+          "min": 1.0,
+          "population_sd": 1.8266925180652478,
+          "q25": 3.0,
+          "q75": 6.0
+        },
+        "components": {
+          "count": 192,
+          "max": 15.0,
+          "mean": 1.5416666666666667,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 1.4319033564532984,
+          "q25": 1.0,
+          "q75": 2.0
+        },
+        "density": {
+          "count": 192,
+          "max": 0.8571428571428571,
+          "mean": 0.16944681035419742,
+          "median": 0.14102564102564102,
+          "min": 0.02857142857142857,
+          "population_sd": 0.11343641862501873,
+          "q25": 0.1,
+          "q75": 0.2
+        },
+        "edges": {
+          "count": 192,
+          "max": 92.0,
+          "mean": 22.208333333333332,
+          "median": 16.0,
+          "min": 2.0,
+          "population_sd": 17.956206370562306,
+          "q25": 10.0,
+          "q75": 28.0
+        },
+        "eligible_source_count": {
+          "count": 192,
+          "max": 32.0,
+          "mean": 13.109375,
+          "median": 12.0,
+          "min": 1.0,
+          "population_sd": 7.5824300486524985,
+          "q25": 8.0,
+          "q75": 17.0
+        },
+        "frontier_peak": {
+          "count": 192,
+          "max": 20.0,
+          "mean": 5.463541666666667,
+          "median": 5.0,
+          "min": 1.0,
+          "population_sd": 3.930214683270778,
+          "q25": 2.0,
+          "q75": 8.0
+        },
+        "largest_component_share": {
+          "count": 192,
+          "max": 1.0,
+          "mean": 0.9141035895255746,
+          "median": 1.0,
+          "min": 0.19047619047619047,
+          "population_sd": 0.1720095709999229,
+          "q25": 0.9338942307692308,
+          "q75": 1.0
+        },
+        "max_out_degree": {
+          "count": 192,
+          "max": 19.0,
+          "mean": 5.182291666666667,
+          "median": 4.0,
+          "min": 1.0,
+          "population_sd": 3.348366977338439,
+          "q25": 3.0,
+          "q75": 7.0
+        },
+        "mean_out_degree": {
+          "count": 192,
+          "max": 6.0,
+          "mean": 2.3875843400179524,
+          "median": 1.9310344827586208,
+          "min": 0.5,
+          "population_sd": 1.311190908413459,
+          "q25": 1.7777777777777777,
+          "q75": 2.84375
+        },
+        "nodes": {
+          "count": 192,
+          "max": 32.0,
+          "mean": 16.833333333333332,
+          "median": 15.0,
+          "min": 8.0,
+          "population_sd": 6.992803840774855,
+          "q25": 11.0,
+          "q75": 21.0
+        },
+        "reachable_fraction": {
+          "count": 192,
+          "max": 1.0,
+          "mean": 0.8628789911755335,
+          "median": 1.0,
+          "min": 0.1,
+          "population_sd": 0.24845414886126405,
+          "q25": 0.875,
+          "q75": 1.0
+        },
+        "reachable_nodes": {
+          "count": 192,
+          "max": 32.0,
+          "mean": 14.755208333333334,
+          "median": 13.0,
+          "min": 2.0,
+          "population_sd": 8.068552247662765,
+          "q25": 8.75,
+          "q75": 20.0
+        },
+        "source_out_degree": {
+          "count": 192,
+          "max": 15.0,
+          "mean": 2.8697916666666665,
+          "median": 2.0,
+          "min": 1.0,
+          "population_sd": 2.249704600593277,
+          "q25": 2.0,
+          "q75": 3.0
+        },
+        "supervised_node_rounds": {
+          "count": 192,
+          "max": 1024.0,
+          "mean": 332.2604166666667,
+          "median": 225.0,
+          "min": 64.0,
+          "population_sd": 269.4443837476664,
+          "q25": 121.0,
+          "q75": 441.0
+        },
+        "unreachable_nodes": {
+          "count": 192,
+          "max": 19.0,
+          "mean": 2.078125,
+          "median": 0.0,
+          "min": 0.0,
+          "population_sd": 4.098925243407309,
+          "q25": 0.0,
+          "q75": 2.0
+        }
+      },
+      "edges_total": 4264,
+      "family_counts": {
+        "barabasi_albert": 25,
+        "cycle": 2,
+        "directed_dag": 17,
+        "disconnected": 28,
+        "erdos_renyi": 24,
+        "grid": 12,
+        "isolated": 6,
+        "path": 3,
+        "tie": 20,
+        "tree": 29,
+        "watts_strogatz": 26
+      },
+      "frontier_sizes_all_supervised_graph_rounds": {
+        "count": 3232,
+        "max": 20.0,
+        "mean": 0.8171410891089109,
+        "median": 0.0,
+        "min": 0.0,
+        "population_sd": 1.9757917938809064,
+        "q25": 0.0,
+        "q75": 1.0
+      },
+      "frontier_sizes_productive_graph_rounds": {
+        "count": 848,
+        "max": 20.0,
+        "mean": 3.11438679245283,
+        "median": 2.0,
+        "min": 1.0,
+        "population_sd": 2.7791984390466156,
+        "q25": 1.0,
+        "q75": 4.0
+      },
+      "graphs": 192,
+      "graphs_with_unreachable_nodes": 62,
+      "node_count_histogram": {
+        "10": 12,
+        "11": 14,
+        "12": 16,
+        "13": 12,
+        "14": 13,
+        "15": 4,
+        "16": 9,
+        "17": 6,
+        "18": 9,
+        "19": 11,
+        "20": 9,
+        "21": 4,
+        "22": 1,
+        "23": 3,
+        "24": 7,
+        "25": 3,
+        "26": 4,
+        "27": 3,
+        "28": 5,
+        "29": 8,
+        "30": 5,
+        "31": 4,
+        "32": 3,
+        "8": 17,
+        "9": 10
+      },
+      "node_weighted_reachable_fraction": 0.8765470297029703,
+      "nodes_total": 3232,
+      "pooled_node_in_degree": {
+        "count": 3232,
+        "max": 19.0,
+        "mean": 2.5894183168316833,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 1.9473387293923023,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "pooled_node_out_degree": {
+        "count": 3232,
+        "max": 19.0,
+        "mean": 2.5894183168316833,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 2.000321609849979,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "reachable_nodes_total": 2833,
+      "sampling": {
+        "candidate_trials_per_stochastic_graph": {
+          "count": 104,
+          "max": 2.0,
+          "mean": 1.0480769230769231,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 0.2139288025123749,
+          "q25": 1.0,
+          "q75": 1.0
+        },
+        "deterministic_match_assignments": 88,
+        "first_trial_successes": 99,
+        "non_reserved_structural_collision_subset": 0,
+        "reason_counts": {
+          "source_depth_unavailable": 5
+        },
+        "reserved_structural_collision_subset": 0,
+        "stochastic_accepted": 104,
+        "stochastic_candidate_trials": 109,
+        "stochastic_graphs_with_rejections": 5,
+        "stochastic_rejections": 5,
+        "structural_collision_rejections": 0
+      },
+      "source_out_degree_histogram": {
+        "1": 44,
+        "10": 1,
+        "11": 1,
+        "13": 1,
+        "15": 1,
+        "2": 76,
+        "3": 30,
+        "4": 13,
+        "5": 5,
+        "6": 8,
+        "7": 8,
+        "8": 1,
+        "9": 3
+      },
+      "strong_components_directed_only": {
+        "count": 17,
+        "max": 12.0,
+        "mean": 10.352941176470589,
+        "median": 11.0,
+        "min": 8.0,
+        "population_sd": 1.2806788857104259,
+        "q25": 10.0,
+        "q75": 11.0
+      },
+      "supervised_graph_rounds": 3232,
+      "supervised_node_rounds": 63794,
+      "unreachable_nodes_total": 399,
+      "visited_negative_node_rounds": 11595,
+      "visited_positive_fraction": 0.8182430949619086,
+      "visited_positive_node_rounds": 52199
+    },
+    "train": {
+      "arcs_total": 10328,
+      "bfs_depth_histogram": {
+        "1": 10,
+        "2": 29,
+        "3": 48,
+        "4": 44,
+        "5": 36,
+        "6": 34,
+        "7": 22,
+        "8": 17
+      },
+      "by_family": {
+        "barabasi_albert": {
+          "depth_histogram": {
+            "2": 6,
+            "3": 9,
+            "4": 7,
+            "5": 4,
+            "6": 3,
+            "7": 1
+          },
+          "graphs": 30,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            14,
+            17,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "node_count": {
+            "count": 30,
+            "max": 32.0,
+            "mean": 21.233333333333334,
+            "median": 23.0,
+            "min": 8.0,
+            "population_sd": 7.54401897016585,
+            "q25": 14.75,
+            "q75": 27.75
+          },
+          "reachability_fraction": {
+            "count": 30,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 30,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 30,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 30,
+            "stochastic_candidate_trials": 30,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 30,
+            "max": 15.0,
+            "mean": 3.8,
+            "median": 3.0,
+            "min": 1.0,
+            "population_sd": 3.4,
+            "q25": 2.0,
+            "q75": 3.75
+          }
+        },
+        "cycle": {
+          "depth_histogram": {
+            "5": 2,
+            "6": 2
+          },
+          "graphs": 4,
+          "n_support_observed": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "node_count": {
+            "count": 4,
+            "max": 13.0,
+            "mean": 11.5,
+            "median": 11.5,
+            "min": 10.0,
+            "population_sd": 1.118033988749895,
+            "q25": 10.75,
+            "q75": 12.25
+          },
+          "reachability_fraction": {
+            "count": 4,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 4,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 4,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "directed_dag": {
+          "depth_histogram": {
+            "1": 5,
+            "2": 2,
+            "3": 7,
+            "4": 2,
+            "6": 3,
+            "7": 2,
+            "8": 1
+          },
+          "graphs": 22,
+          "n_support_observed": [
+            8,
+            10,
+            11,
+            12
+          ],
+          "node_count": {
+            "count": 22,
+            "max": 12.0,
+            "mean": 10.363636363636363,
+            "median": 11.0,
+            "min": 8.0,
+            "population_sd": 1.2984415324623366,
+            "q25": 10.0,
+            "q75": 11.0
+          },
+          "reachability_fraction": {
+            "count": 22,
+            "max": 1.0,
+            "mean": 0.7408057851239669,
+            "median": 0.9375,
+            "min": 0.18181818181818182,
+            "population_sd": 0.3008288054182766,
+            "q25": 0.4659090909090909,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 22,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 22,
+            "max": 11.0,
+            "mean": 4.2272727272727275,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 3.6298236644099866,
+            "q25": 1.0,
+            "q75": 7.75
+          }
+        },
+        "disconnected": {
+          "depth_histogram": {
+            "1": 1,
+            "2": 5,
+            "3": 5,
+            "4": 6,
+            "5": 4,
+            "6": 3,
+            "7": 3,
+            "8": 5
+          },
+          "graphs": 32,
+          "n_support_observed": [
+            8,
+            10,
+            11,
+            12,
+            13,
+            18,
+            19,
+            20
+          ],
+          "node_count": {
+            "count": 32,
+            "max": 20.0,
+            "mean": 15.59375,
+            "median": 18.0,
+            "min": 8.0,
+            "population_sd": 3.8799112022699696,
+            "q25": 12.0,
+            "q75": 19.0
+          },
+          "reachability_fraction": {
+            "count": 32,
+            "max": 0.8947368421052632,
+            "mean": 0.5235037303705067,
+            "median": 0.5,
+            "min": 0.1,
+            "population_sd": 0.22540851208852003,
+            "q25": 0.31376518218623484,
+            "q75": 0.7329545454545454
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 32,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 32,
+            "max": 2.0,
+            "mean": 1.75,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 0.4330127018922193,
+            "q25": 1.75,
+            "q75": 2.0
+          }
+        },
+        "erdos_renyi": {
+          "depth_histogram": {
+            "1": 4,
+            "2": 3,
+            "3": 8,
+            "4": 6,
+            "5": 6,
+            "6": 4,
+            "8": 1
+          },
+          "graphs": 32,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "node_count": {
+            "count": 32,
+            "max": 32.0,
+            "mean": 18.78125,
+            "median": 18.5,
+            "min": 8.0,
+            "population_sd": 7.991145001656521,
+            "q25": 10.75,
+            "q75": 26.0
+          },
+          "reachability_fraction": {
+            "count": 32,
+            "max": 1.0,
+            "mean": 0.709957532823762,
+            "median": 0.8759398496240601,
+            "min": 0.08,
+            "population_sd": 0.31377532425823895,
+            "q25": 0.4444444444444444,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 32,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 32,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 32,
+            "stochastic_candidate_trials": 32,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 32,
+            "max": 7.0,
+            "mean": 2.1875,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 1.5699820858850588,
+            "q25": 1.0,
+            "q75": 3.0
+          }
+        },
+        "grid": {
+          "depth_histogram": {
+            "3": 1,
+            "4": 5,
+            "5": 4,
+            "6": 2,
+            "7": 1
+          },
+          "graphs": 13,
+          "n_support_observed": [
+            8,
+            10,
+            12,
+            14,
+            15,
+            16,
+            21,
+            24,
+            25,
+            27,
+            28,
+            30
+          ],
+          "node_count": {
+            "count": 13,
+            "max": 30.0,
+            "mean": 19.53846153846154,
+            "median": 21.0,
+            "min": 8.0,
+            "population_sd": 7.088619097543553,
+            "q25": 14.0,
+            "q75": 25.0
+          },
+          "reachability_fraction": {
+            "count": 13,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 13,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 13,
+            "max": 4.0,
+            "mean": 3.230769230769231,
+            "median": 3.0,
+            "min": 2.0,
+            "population_sd": 0.7994080650317895,
+            "q25": 3.0,
+            "q75": 4.0
+          }
+        },
+        "isolated": {
+          "depth_histogram": {
+            "6": 3,
+            "7": 2,
+            "8": 3
+          },
+          "graphs": 8,
+          "n_support_observed": [
+            8,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "node_count": {
+            "count": 8,
+            "max": 18.0,
+            "mean": 14.125,
+            "median": 14.5,
+            "min": 8.0,
+            "population_sd": 2.9764702249476644,
+            "q25": 12.75,
+            "q75": 16.25
+          },
+          "reachability_fraction": {
+            "count": 8,
+            "max": 0.9444444444444444,
+            "mean": 0.9249711583351289,
+            "median": 0.930952380952381,
+            "min": 0.875,
+            "population_sd": 0.020770622828570416,
+            "q25": 0.921474358974359,
+            "q75": 0.9384191176470589
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 8,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 8,
+            "max": 2.0,
+            "mean": 1.875,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 0.33071891388307384,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "path": {
+          "depth_histogram": {
+            "4": 1,
+            "7": 1,
+            "8": 2
+          },
+          "graphs": 4,
+          "n_support_observed": [
+            8,
+            15,
+            16,
+            17
+          ],
+          "node_count": {
+            "count": 4,
+            "max": 17.0,
+            "mean": 14.0,
+            "median": 15.5,
+            "min": 8.0,
+            "population_sd": 3.5355339059327378,
+            "q25": 13.25,
+            "q75": 16.25
+          },
+          "reachability_fraction": {
+            "count": 4,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 4,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 4,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "tie": {
+          "depth_histogram": {
+            "2": 4,
+            "3": 8,
+            "4": 5,
+            "5": 3,
+            "6": 3,
+            "7": 2,
+            "8": 1
+          },
+          "graphs": 26,
+          "n_support_observed": [
+            8,
+            9,
+            12,
+            13,
+            14
+          ],
+          "node_count": {
+            "count": 26,
+            "max": 14.0,
+            "mean": 11.0,
+            "median": 12.0,
+            "min": 8.0,
+            "population_sd": 2.2013981571160284,
+            "q25": 9.0,
+            "q75": 13.0
+          },
+          "reachability_fraction": {
+            "count": 26,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 26,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 26,
+            "max": 7.0,
+            "mean": 2.3846153846153846,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 1.5461347109416754,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "tree": {
+          "depth_histogram": {
+            "2": 1,
+            "3": 2,
+            "4": 7,
+            "5": 9,
+            "6": 7,
+            "7": 9,
+            "8": 4
+          },
+          "graphs": 39,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32
+          ],
+          "node_count": {
+            "count": 39,
+            "max": 32.0,
+            "mean": 18.41025641025641,
+            "median": 16.0,
+            "min": 8.0,
+            "population_sd": 7.330015387110686,
+            "q25": 13.0,
+            "q75": 25.0
+          },
+          "reachability_fraction": {
+            "count": 39,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 39,
+              "max": 2.0,
+              "mean": 1.0256410256410255,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.1580618975120251,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 38,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {
+              "source_depth_unavailable": 1
+            },
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 39,
+            "stochastic_candidate_trials": 40,
+            "stochastic_graphs_with_rejections": 1,
+            "stochastic_rejections": 1,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 39,
+            "max": 5.0,
+            "mean": 2.358974358974359,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 0.9469838621856097,
+            "q25": 2.0,
+            "q75": 3.0
+          }
+        },
+        "watts_strogatz": {
+          "depth_histogram": {
+            "2": 8,
+            "3": 8,
+            "4": 5,
+            "5": 4,
+            "6": 4,
+            "7": 1
+          },
+          "graphs": 30,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            25,
+            28,
+            29,
+            30
+          ],
+          "node_count": {
+            "count": 30,
+            "max": 30.0,
+            "mean": 17.933333333333334,
+            "median": 16.5,
+            "min": 8.0,
+            "population_sd": 6.816320284598004,
+            "q25": 12.0,
+            "q75": 22.5
+          },
+          "reachability_fraction": {
+            "count": 30,
+            "max": 1.0,
+            "mean": 0.9318397243955053,
+            "median": 1.0,
+            "min": 0.3448275862068966,
+            "population_sd": 0.18115825848566952,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 30,
+              "max": 2.0,
+              "mean": 1.1333333333333333,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.33993463423951903,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 26,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {
+              "source_depth_unavailable": 4
+            },
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 30,
+            "stochastic_candidate_trials": 34,
+            "stochastic_graphs_with_rejections": 4,
+            "stochastic_rejections": 4,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 30,
+            "max": 7.0,
+            "mean": 4.2,
+            "median": 4.0,
+            "min": 2.0,
+            "population_sd": 1.8511257835886428,
+            "q25": 2.0,
+            "q75": 6.0
+          }
+        }
+      },
+      "by_round": {
+        "1": {
+          "frontier_size": {
+            "count": 240,
+            "max": 15.0,
+            "mean": 2.8583333333333334,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 2.1767553580705594,
+            "q25": 2.0,
+            "q75": 3.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.232897384305835,
+          "visited_positive_node_rounds": 926
+        },
+        "10": {
+          "frontier_size": {
+            "count": 204,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 204,
+          "supervised_node_rounds": 3675,
+          "visited_positive_fraction": 0.8794557823129252,
+          "visited_positive_node_rounds": 3232
+        },
+        "11": {
+          "frontier_size": {
+            "count": 188,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 188,
+          "supervised_node_rounds": 3515,
+          "visited_positive_fraction": 0.8825035561877668,
+          "visited_positive_node_rounds": 3102
+        },
+        "12": {
+          "frontier_size": {
+            "count": 169,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 169,
+          "supervised_node_rounds": 3306,
+          "visited_positive_fraction": 0.8901996370235935,
+          "visited_positive_node_rounds": 2943
+        },
+        "13": {
+          "frontier_size": {
+            "count": 149,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 149,
+          "supervised_node_rounds": 3066,
+          "visited_positive_fraction": 0.8884540117416829,
+          "visited_positive_node_rounds": 2724
+        },
+        "14": {
+          "frontier_size": {
+            "count": 132,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 132,
+          "supervised_node_rounds": 2845,
+          "visited_positive_fraction": 0.8875219683655536,
+          "visited_positive_node_rounds": 2525
+        },
+        "15": {
+          "frontier_size": {
+            "count": 117,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 117,
+          "supervised_node_rounds": 2635,
+          "visited_positive_fraction": 0.8812144212523719,
+          "visited_positive_node_rounds": 2322
+        },
+        "16": {
+          "frontier_size": {
+            "count": 112,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 112,
+          "supervised_node_rounds": 2560,
+          "visited_positive_fraction": 0.878125,
+          "visited_positive_node_rounds": 2248
+        },
+        "17": {
+          "frontier_size": {
+            "count": 102,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 102,
+          "supervised_node_rounds": 2400,
+          "visited_positive_fraction": 0.8754166666666666,
+          "visited_positive_node_rounds": 2101
+        },
+        "18": {
+          "frontier_size": {
+            "count": 95,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 95,
+          "supervised_node_rounds": 2281,
+          "visited_positive_fraction": 0.8790004384042087,
+          "visited_positive_node_rounds": 2005
+        },
+        "19": {
+          "frontier_size": {
+            "count": 86,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 86,
+          "supervised_node_rounds": 2119,
+          "visited_positive_fraction": 0.8886267107126002,
+          "visited_positive_node_rounds": 1883
+        },
+        "2": {
+          "frontier_size": {
+            "count": 240,
+            "max": 18.0,
+            "mean": 3.8625,
+            "median": 2.0,
+            "min": 0.0,
+            "population_sd": 3.621959932136191,
+            "q25": 1.0,
+            "q75": 5.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.466046277665996,
+          "visited_positive_node_rounds": 1853
+        },
+        "20": {
+          "frontier_size": {
+            "count": 72,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 72,
+          "supervised_node_rounds": 1853,
+          "visited_positive_fraction": 0.9168915272531031,
+          "visited_positive_node_rounds": 1699
+        },
+        "21": {
+          "frontier_size": {
+            "count": 62,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 62,
+          "supervised_node_rounds": 1653,
+          "visited_positive_fraction": 0.9491833030852994,
+          "visited_positive_node_rounds": 1569
+        },
+        "22": {
+          "frontier_size": {
+            "count": 57,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 57,
+          "supervised_node_rounds": 1548,
+          "visited_positive_fraction": 0.9651162790697675,
+          "visited_positive_node_rounds": 1494
+        },
+        "23": {
+          "frontier_size": {
+            "count": 56,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 56,
+          "supervised_node_rounds": 1526,
+          "visited_positive_fraction": 0.9646133682830931,
+          "visited_positive_node_rounds": 1472
+        },
+        "24": {
+          "frontier_size": {
+            "count": 51,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 51,
+          "supervised_node_rounds": 1411,
+          "visited_positive_fraction": 0.9617292700212615,
+          "visited_positive_node_rounds": 1357
+        },
+        "25": {
+          "frontier_size": {
+            "count": 42,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 42,
+          "supervised_node_rounds": 1195,
+          "visited_positive_fraction": 0.9548117154811715,
+          "visited_positive_node_rounds": 1141
+        },
+        "26": {
+          "frontier_size": {
+            "count": 37,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 37,
+          "supervised_node_rounds": 1070,
+          "visited_positive_fraction": 0.9710280373831776,
+          "visited_positive_node_rounds": 1039
+        },
+        "27": {
+          "frontier_size": {
+            "count": 32,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 32,
+          "supervised_node_rounds": 940,
+          "visited_positive_fraction": 0.9680851063829787,
+          "visited_positive_node_rounds": 910
+        },
+        "28": {
+          "frontier_size": {
+            "count": 28,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 28,
+          "supervised_node_rounds": 832,
+          "visited_positive_fraction": 0.9639423076923077,
+          "visited_positive_node_rounds": 802
+        },
+        "29": {
+          "frontier_size": {
+            "count": 22,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 22,
+          "supervised_node_rounds": 664,
+          "visited_positive_fraction": 0.9623493975903614,
+          "visited_positive_node_rounds": 639
+        },
+        "3": {
+          "frontier_size": {
+            "count": 240,
+            "max": 20.0,
+            "mean": 3.0,
+            "median": 2.0,
+            "min": 0.0,
+            "population_sd": 3.2106593300026915,
+            "q25": 1.0,
+            "q75": 4.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.6471327967806841,
+          "visited_positive_node_rounds": 2573
+        },
+        "30": {
+          "frontier_size": {
+            "count": 14,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 14,
+          "supervised_node_rounds": 432,
+          "visited_positive_fraction": 0.9930555555555556,
+          "visited_positive_node_rounds": 429
+        },
+        "31": {
+          "frontier_size": {
+            "count": 8,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 8,
+          "supervised_node_rounds": 252,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 252
+        },
+        "32": {
+          "frontier_size": {
+            "count": 4,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 4,
+          "supervised_node_rounds": 128,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 128
+        },
+        "4": {
+          "frontier_size": {
+            "count": 240,
+            "max": 11.0,
+            "mean": 1.7458333333333333,
+            "median": 1.0,
+            "min": 0.0,
+            "population_sd": 2.128669217818703,
+            "q25": 0.0,
+            "q75": 2.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.7525150905432596,
+          "visited_positive_node_rounds": 2992
+        },
+        "5": {
+          "frontier_size": {
+            "count": 240,
+            "max": 13.0,
+            "mean": 1.0666666666666667,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.7162620882474668,
+            "q25": 0.0,
+            "q75": 2.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.8169014084507042,
+          "visited_positive_node_rounds": 3248
+        },
+        "6": {
+          "frontier_size": {
+            "count": 240,
+            "max": 7.0,
+            "mean": 0.5708333333333333,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.0661375640861528,
+            "q25": 0.0,
+            "q75": 1.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.8513581488933601,
+          "visited_positive_node_rounds": 3385
+        },
+        "7": {
+          "frontier_size": {
+            "count": 240,
+            "max": 5.0,
+            "mean": 0.3125,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.8204736944798007,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.8702213279678068,
+          "visited_positive_node_rounds": 3460
+        },
+        "8": {
+          "frontier_size": {
+            "count": 240,
+            "max": 3.0,
+            "mean": 0.10833333333333334,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.43389386823149373,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 240,
+          "supervised_node_rounds": 3976,
+          "visited_positive_fraction": 0.8767605633802817,
+          "visited_positive_node_rounds": 3486
+        },
+        "9": {
+          "frontier_size": {
+            "count": 217,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 217,
+          "supervised_node_rounds": 3792,
+          "visited_positive_fraction": 0.879746835443038,
+          "visited_positive_node_rounds": 3336
+        }
+      },
+      "component_count_histogram": {
+        "1": 174,
+        "11": 1,
+        "15": 1,
+        "2": 47,
+        "3": 4,
+        "4": 5,
+        "5": 3,
+        "6": 2,
+        "7": 2,
+        "8": 1
+      },
+      "directed_graphs": 22,
+      "distributions": {
+        "arcs": {
+          "count": 240,
+          "max": 204.0,
+          "mean": 43.03333333333333,
+          "median": 31.0,
+          "min": 4.0,
+          "population_sd": 37.1502430080283,
+          "q25": 20.0,
+          "q75": 54.0
+        },
+        "bfs_depth": {
+          "count": 240,
+          "max": 8.0,
+          "mean": 4.425,
+          "median": 4.0,
+          "min": 1.0,
+          "population_sd": 1.884862948156532,
+          "q25": 3.0,
+          "q75": 6.0
+        },
+        "components": {
+          "count": 240,
+          "max": 15.0,
+          "mean": 1.5625,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 1.509777163469276,
+          "q25": 1.0,
+          "q75": 2.0
+        },
+        "density": {
+          "count": 240,
+          "max": 0.8571428571428571,
+          "mean": 0.171583460937966,
+          "median": 0.14285714285714285,
+          "min": 0.02857142857142857,
+          "population_sd": 0.11337417574683746,
+          "q25": 0.1,
+          "q75": 0.2
+        },
+        "edges": {
+          "count": 240,
+          "max": 102.0,
+          "mean": 21.945833333333333,
+          "median": 15.5,
+          "min": 2.0,
+          "population_sd": 18.23530182472692,
+          "q25": 10.0,
+          "q75": 27.0
+        },
+        "eligible_source_count": {
+          "count": 240,
+          "max": 32.0,
+          "mean": 12.8375,
+          "median": 12.0,
+          "min": 1.0,
+          "population_sd": 7.485169364594676,
+          "q25": 8.0,
+          "q75": 17.0
+        },
+        "frontier_peak": {
+          "count": 240,
+          "max": 20.0,
+          "mean": 5.333333333333333,
+          "median": 5.0,
+          "min": 1.0,
+          "population_sd": 3.8930136855083823,
+          "q25": 2.0,
+          "q75": 7.25
+        },
+        "largest_component_share": {
+          "count": 240,
+          "max": 1.0,
+          "mean": 0.9136180514260344,
+          "median": 1.0,
+          "min": 0.19047619047619047,
+          "population_sd": 0.17511914432661826,
+          "q25": 0.9364583333333334,
+          "q75": 1.0
+        },
+        "max_out_degree": {
+          "count": 240,
+          "max": 19.0,
+          "mean": 5.079166666666667,
+          "median": 4.0,
+          "min": 1.0,
+          "population_sd": 3.2439018643534143,
+          "q25": 2.75,
+          "q75": 7.0
+        },
+        "mean_out_degree": {
+          "count": 240,
+          "max": 6.375,
+          "mean": 2.3842077556456434,
+          "median": 1.9272486772486772,
+          "min": 0.4,
+          "population_sd": 1.3412319737236282,
+          "q25": 1.7610294117647058,
+          "q75": 2.84375
+        },
+        "nodes": {
+          "count": 240,
+          "max": 32.0,
+          "mean": 16.566666666666666,
+          "median": 14.0,
+          "min": 8.0,
+          "population_sd": 6.963276687179838,
+          "q25": 11.0,
+          "q75": 21.0
+        },
+        "reachable_fraction": {
+          "count": 240,
+          "max": 1.0,
+          "mean": 0.8630143695562087,
+          "median": 1.0,
+          "min": 0.08,
+          "population_sd": 0.24892886678656814,
+          "q25": 0.8705357142857143,
+          "q75": 1.0
+        },
+        "reachable_nodes": {
+          "count": 240,
+          "max": 32.0,
+          "mean": 14.525,
+          "median": 13.0,
+          "min": 2.0,
+          "population_sd": 8.02699871267794,
+          "q25": 8.0,
+          "q75": 20.0
+        },
+        "source_out_degree": {
+          "count": 240,
+          "max": 15.0,
+          "mean": 2.8583333333333334,
+          "median": 2.0,
+          "min": 1.0,
+          "population_sd": 2.1767553580705594,
+          "q25": 2.0,
+          "q75": 3.0
+        },
+        "supervised_node_rounds": {
+          "count": 240,
+          "max": 1024.0,
+          "mean": 322.94166666666666,
+          "median": 196.0,
+          "min": 64.0,
+          "population_sd": 265.96413592291395,
+          "q25": 121.0,
+          "q75": 441.0
+        },
+        "unreachable_nodes": {
+          "count": 240,
+          "max": 23.0,
+          "mean": 2.0416666666666665,
+          "median": 0.0,
+          "min": 0.0,
+          "population_sd": 4.145069025025063,
+          "q25": 0.0,
+          "q75": 2.0
+        }
+      },
+      "edges_total": 5267,
+      "family_counts": {
+        "barabasi_albert": 30,
+        "cycle": 4,
+        "directed_dag": 22,
+        "disconnected": 32,
+        "erdos_renyi": 32,
+        "grid": 13,
+        "isolated": 8,
+        "path": 4,
+        "tie": 26,
+        "tree": 39,
+        "watts_strogatz": 30
+      },
+      "frontier_sizes_all_supervised_graph_rounds": {
+        "count": 3976,
+        "max": 20.0,
+        "mean": 0.8163983903420523,
+        "median": 0.0,
+        "min": 0.0,
+        "population_sd": 1.9548455779521972,
+        "q25": 0.0,
+        "q75": 1.0
+      },
+      "frontier_sizes_productive_graph_rounds": {
+        "count": 1062,
+        "max": 20.0,
+        "mean": 3.056497175141243,
+        "median": 2.0,
+        "min": 1.0,
+        "population_sd": 2.731315599735639,
+        "q25": 1.0,
+        "q75": 4.0
+      },
+      "graphs": 240,
+      "graphs_with_unreachable_nodes": 77,
+      "node_count_histogram": {
+        "10": 16,
+        "11": 19,
+        "12": 20,
+        "13": 17,
+        "14": 15,
+        "15": 5,
+        "16": 10,
+        "17": 7,
+        "18": 9,
+        "19": 14,
+        "20": 10,
+        "21": 5,
+        "22": 1,
+        "23": 5,
+        "24": 9,
+        "25": 5,
+        "26": 5,
+        "27": 4,
+        "28": 6,
+        "29": 8,
+        "30": 6,
+        "31": 4,
+        "32": 4,
+        "8": 23,
+        "9": 13
+      },
+      "node_weighted_reachable_fraction": 0.8767605633802817,
+      "nodes_total": 3976,
+      "pooled_node_in_degree": {
+        "count": 3976,
+        "max": 19.0,
+        "mean": 2.597585513078471,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 1.9576846992098884,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "pooled_node_out_degree": {
+        "count": 3976,
+        "max": 19.0,
+        "mean": 2.597585513078471,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 2.0057849447783744,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "reachable_nodes_total": 3486,
+      "sampling": {
+        "candidate_trials_per_stochastic_graph": {
+          "count": 131,
+          "max": 2.0,
+          "mean": 1.0381679389312977,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 0.19160153279406314,
+          "q25": 1.0,
+          "q75": 1.0
+        },
+        "deterministic_match_assignments": 109,
+        "first_trial_successes": 126,
+        "non_reserved_structural_collision_subset": 0,
+        "reason_counts": {
+          "source_depth_unavailable": 5
+        },
+        "reserved_structural_collision_subset": 0,
+        "stochastic_accepted": 131,
+        "stochastic_candidate_trials": 136,
+        "stochastic_graphs_with_rejections": 5,
+        "stochastic_rejections": 5,
+        "structural_collision_rejections": 0
+      },
+      "source_out_degree_histogram": {
+        "1": 52,
+        "10": 1,
+        "11": 2,
+        "13": 1,
+        "15": 1,
+        "2": 97,
+        "3": 38,
+        "4": 17,
+        "5": 8,
+        "6": 10,
+        "7": 9,
+        "8": 1,
+        "9": 3
+      },
+      "strong_components_directed_only": {
+        "count": 22,
+        "max": 12.0,
+        "mean": 10.363636363636363,
+        "median": 11.0,
+        "min": 8.0,
+        "population_sd": 1.2984415324623366,
+        "q25": 10.0,
+        "q75": 11.0
+      },
+      "supervised_graph_rounds": 3976,
+      "supervised_node_rounds": 77506,
+      "unreachable_nodes_total": 490,
+      "visited_negative_node_rounds": 14231,
+      "visited_positive_fraction": 0.8163884086393312,
+      "visited_positive_node_rounds": 63275
+    },
+    "validation_iid": {
+      "arcs_total": 5077,
+      "bfs_depth_histogram": {
+        "1": 5,
+        "2": 13,
+        "3": 26,
+        "4": 22,
+        "5": 22,
+        "6": 15,
+        "7": 9,
+        "8": 8
+      },
+      "by_family": {
+        "barabasi_albert": {
+          "depth_histogram": {
+            "2": 3,
+            "3": 6,
+            "4": 2,
+            "5": 3,
+            "8": 1
+          },
+          "graphs": 15,
+          "n_support_observed": [
+            9,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            21,
+            26,
+            28,
+            29,
+            30,
+            32
+          ],
+          "node_count": {
+            "count": 15,
+            "max": 32.0,
+            "mean": 21.133333333333333,
+            "median": 19.0,
+            "min": 9.0,
+            "population_sd": 6.94614201473659,
+            "q25": 15.5,
+            "q75": 28.0
+          },
+          "reachability_fraction": {
+            "count": 15,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 15,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 15,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 15,
+            "stochastic_candidate_trials": 15,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 15,
+            "max": 13.0,
+            "mean": 4.066666666666666,
+            "median": 3.0,
+            "min": 1.0,
+            "population_sd": 3.5863940416834037,
+            "q25": 1.0,
+            "q75": 6.5
+          }
+        },
+        "cycle": {
+          "depth_histogram": {
+            "4": 2
+          },
+          "graphs": 2,
+          "n_support_observed": [
+            8,
+            9
+          ],
+          "node_count": {
+            "count": 2,
+            "max": 9.0,
+            "mean": 8.5,
+            "median": 8.5,
+            "min": 8.0,
+            "population_sd": 0.5,
+            "q25": 8.25,
+            "q75": 8.75
+          },
+          "reachability_fraction": {
+            "count": 2,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 2,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 2,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "directed_dag": {
+          "depth_histogram": {
+            "1": 3,
+            "2": 4,
+            "3": 1,
+            "4": 1,
+            "5": 3,
+            "7": 1
+          },
+          "graphs": 13,
+          "n_support_observed": [
+            8,
+            9,
+            10
+          ],
+          "node_count": {
+            "count": 13,
+            "max": 10.0,
+            "mean": 8.923076923076923,
+            "median": 9.0,
+            "min": 8.0,
+            "population_sd": 0.6153846153846154,
+            "q25": 9.0,
+            "q75": 9.0
+          },
+          "reachability_fraction": {
+            "count": 13,
+            "max": 1.0,
+            "mean": 0.8205128205128206,
+            "median": 1.0,
+            "min": 0.2222222222222222,
+            "population_sd": 0.28424425894557076,
+            "q25": 0.6666666666666666,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 13,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 13,
+            "max": 8.0,
+            "mean": 4.230769230769231,
+            "median": 5.0,
+            "min": 1.0,
+            "population_sd": 2.7218163096852512,
+            "q25": 1.0,
+            "q75": 7.0
+          }
+        },
+        "disconnected": {
+          "depth_histogram": {
+            "1": 1,
+            "2": 1,
+            "3": 4,
+            "4": 2,
+            "5": 4,
+            "6": 2,
+            "7": 2
+          },
+          "graphs": 16,
+          "n_support_observed": [
+            8,
+            9,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "node_count": {
+            "count": 16,
+            "max": 18.0,
+            "mean": 12.625,
+            "median": 14.0,
+            "min": 8.0,
+            "population_sd": 3.3888604279314896,
+            "q25": 9.0,
+            "q75": 15.25
+          },
+          "reachability_fraction": {
+            "count": 16,
+            "max": 0.75,
+            "mean": 0.49735571311858073,
+            "median": 0.4852941176470588,
+            "min": 0.2222222222222222,
+            "population_sd": 0.13089860374934495,
+            "q25": 0.42142857142857143,
+            "q75": 0.571875
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 16,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 16,
+            "max": 2.0,
+            "mean": 1.5,
+            "median": 1.5,
+            "min": 1.0,
+            "population_sd": 0.5,
+            "q25": 1.0,
+            "q75": 2.0
+          }
+        },
+        "erdos_renyi": {
+          "depth_histogram": {
+            "1": 1,
+            "2": 2,
+            "3": 5,
+            "4": 2,
+            "5": 2,
+            "6": 4
+          },
+          "graphs": 16,
+          "n_support_observed": [
+            8,
+            10,
+            13,
+            14,
+            16,
+            17,
+            19,
+            25,
+            29,
+            30,
+            31
+          ],
+          "node_count": {
+            "count": 16,
+            "max": 31.0,
+            "mean": 17.875,
+            "median": 16.5,
+            "min": 8.0,
+            "population_sd": 7.598313957714566,
+            "q25": 12.25,
+            "q75": 25.0
+          },
+          "reachability_fraction": {
+            "count": 16,
+            "max": 1.0,
+            "mean": 0.6244161208217779,
+            "median": 0.5800000000000001,
+            "min": 0.14285714285714285,
+            "population_sd": 0.290441121295518,
+            "q25": 0.3705357142857143,
+            "q75": 0.9384191176470589
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 16,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 16,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 16,
+            "stochastic_candidate_trials": 16,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 16,
+            "max": 7.0,
+            "mean": 2.1875,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 1.7399263633843818,
+            "q25": 1.0,
+            "q75": 3.0
+          }
+        },
+        "grid": {
+          "depth_histogram": {
+            "3": 1,
+            "4": 3,
+            "5": 1,
+            "6": 1
+          },
+          "graphs": 6,
+          "n_support_observed": [
+            9,
+            12,
+            16,
+            18,
+            20
+          ],
+          "node_count": {
+            "count": 6,
+            "max": 20.0,
+            "mean": 15.5,
+            "median": 17.0,
+            "min": 9.0,
+            "population_sd": 3.8188130791298667,
+            "q25": 13.0,
+            "q75": 18.0
+          },
+          "reachability_fraction": {
+            "count": 6,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 6,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 6,
+            "max": 4.0,
+            "mean": 3.3333333333333335,
+            "median": 3.0,
+            "min": 3.0,
+            "population_sd": 0.4714045207910317,
+            "q25": 3.0,
+            "q75": 3.75
+          }
+        },
+        "isolated": {
+          "depth_histogram": {
+            "5": 1,
+            "6": 1
+          },
+          "graphs": 2,
+          "n_support_observed": [
+            9,
+            10
+          ],
+          "node_count": {
+            "count": 2,
+            "max": 10.0,
+            "mean": 9.5,
+            "median": 9.5,
+            "min": 9.0,
+            "population_sd": 0.5,
+            "q25": 9.25,
+            "q75": 9.75
+          },
+          "reachability_fraction": {
+            "count": 2,
+            "max": 0.9,
+            "mean": 0.8944444444444444,
+            "median": 0.8944444444444444,
+            "min": 0.8888888888888888,
+            "population_sd": 0.005555555555555591,
+            "q25": 0.8916666666666666,
+            "q75": 0.8972222222222223
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 2,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 2,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "path": {
+          "depth_histogram": {
+            "4": 1,
+            "7": 1
+          },
+          "graphs": 2,
+          "n_support_observed": [
+            9,
+            14
+          ],
+          "node_count": {
+            "count": 2,
+            "max": 14.0,
+            "mean": 11.5,
+            "median": 11.5,
+            "min": 9.0,
+            "population_sd": 2.5,
+            "q25": 10.25,
+            "q75": 12.75
+          },
+          "reachability_fraction": {
+            "count": 2,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 2,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 2,
+            "max": 2.0,
+            "mean": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "population_sd": 0.0,
+            "q25": 2.0,
+            "q75": 2.0
+          }
+        },
+        "tie": {
+          "depth_histogram": {
+            "2": 1,
+            "3": 5,
+            "4": 4,
+            "5": 1,
+            "6": 1,
+            "8": 1
+          },
+          "graphs": 13,
+          "n_support_observed": [
+            10,
+            11
+          ],
+          "node_count": {
+            "count": 13,
+            "max": 11.0,
+            "mean": 10.461538461538462,
+            "median": 10.0,
+            "min": 10.0,
+            "population_sd": 0.49851851526214314,
+            "q25": 10.0,
+            "q75": 11.0
+          },
+          "reachability_fraction": {
+            "count": 13,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": null,
+            "deterministic_match_assignments": 13,
+            "first_trial_successes": 0,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 0,
+            "stochastic_candidate_trials": 0,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 13,
+            "max": 4.0,
+            "mean": 2.230769230769231,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 0.7994080650317895,
+            "q25": 2.0,
+            "q75": 3.0
+          }
+        },
+        "tree": {
+          "depth_histogram": {
+            "3": 2,
+            "4": 1,
+            "5": 4,
+            "6": 4,
+            "7": 4,
+            "8": 5
+          },
+          "graphs": 20,
+          "n_support_observed": [
+            9,
+            10,
+            11,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32
+          ],
+          "node_count": {
+            "count": 20,
+            "max": 32.0,
+            "mean": 20.2,
+            "median": 20.5,
+            "min": 9.0,
+            "population_sd": 7.291090453423273,
+            "q25": 15.5,
+            "q75": 25.25
+          },
+          "reachability_fraction": {
+            "count": 20,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 20,
+              "max": 1.0,
+              "mean": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.0,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 20,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {},
+            "reserved_structural_collision_subset": 0,
+            "stochastic_accepted": 20,
+            "stochastic_candidate_trials": 20,
+            "stochastic_graphs_with_rejections": 0,
+            "stochastic_rejections": 0,
+            "structural_collision_rejections": 0
+          },
+          "source_out_degree": {
+            "count": 20,
+            "max": 4.0,
+            "mean": 2.6,
+            "median": 3.0,
+            "min": 1.0,
+            "population_sd": 0.9695359714832659,
+            "q25": 2.0,
+            "q75": 3.0
+          }
+        },
+        "watts_strogatz": {
+          "depth_histogram": {
+            "2": 2,
+            "3": 2,
+            "4": 4,
+            "5": 3,
+            "6": 2,
+            "7": 1,
+            "8": 1
+          },
+          "graphs": 15,
+          "n_support_observed": [
+            10,
+            11,
+            14,
+            17,
+            18,
+            21,
+            24,
+            28,
+            30,
+            31,
+            32
+          ],
+          "node_count": {
+            "count": 15,
+            "max": 32.0,
+            "mean": 24.0,
+            "median": 28.0,
+            "min": 10.0,
+            "population_sd": 7.848566748139434,
+            "q25": 17.5,
+            "q75": 30.5
+          },
+          "reachability_fraction": {
+            "count": 15,
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "population_sd": 0.0,
+            "q25": 1.0,
+            "q75": 1.0
+          },
+          "sampling": {
+            "candidate_trials_per_stochastic_graph": {
+              "count": 15,
+              "max": 2.0,
+              "mean": 1.1333333333333333,
+              "median": 1.0,
+              "min": 1.0,
+              "population_sd": 0.33993463423951903,
+              "q25": 1.0,
+              "q75": 1.0
+            },
+            "deterministic_match_assignments": 0,
+            "first_trial_successes": 13,
+            "non_reserved_structural_collision_subset": 0,
+            "reason_counts": {
+              "exact_structure_duplicate": 1,
+              "isomorphic_structure": 1
+            },
+            "reserved_structural_collision_subset": 2,
+            "stochastic_accepted": 15,
+            "stochastic_candidate_trials": 17,
+            "stochastic_graphs_with_rejections": 2,
+            "stochastic_rejections": 2,
+            "structural_collision_rejections": 2
+          },
+          "source_out_degree": {
+            "count": 15,
+            "max": 8.0,
+            "mean": 4.066666666666666,
+            "median": 4.0,
+            "min": 2.0,
+            "population_sd": 1.806162291219209,
+            "q25": 2.5,
+            "q75": 5.0
+          }
+        }
+      },
+      "by_round": {
+        "1": {
+          "frontier_size": {
+            "count": 120,
+            "max": 13.0,
+            "mean": 2.908333333333333,
+            "median": 2.0,
+            "min": 1.0,
+            "population_sd": 2.1134325686480326,
+            "q25": 1.0,
+            "q75": 4.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.2377090724784592,
+          "visited_positive_node_rounds": 469
+        },
+        "10": {
+          "frontier_size": {
+            "count": 93,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 93,
+          "supervised_node_rounds": 1738,
+          "visited_positive_fraction": 0.9073647871116226,
+          "visited_positive_node_rounds": 1577
+        },
+        "11": {
+          "frontier_size": {
+            "count": 77,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 77,
+          "supervised_node_rounds": 1578,
+          "visited_positive_fraction": 0.9100126742712294,
+          "visited_positive_node_rounds": 1436
+        },
+        "12": {
+          "frontier_size": {
+            "count": 69,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 69,
+          "supervised_node_rounds": 1490,
+          "visited_positive_fraction": 0.9046979865771813,
+          "visited_positive_node_rounds": 1348
+        },
+        "13": {
+          "frontier_size": {
+            "count": 68,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 68,
+          "supervised_node_rounds": 1478,
+          "visited_positive_fraction": 0.9039242219215156,
+          "visited_positive_node_rounds": 1336
+        },
+        "14": {
+          "frontier_size": {
+            "count": 66,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 66,
+          "supervised_node_rounds": 1452,
+          "visited_positive_fraction": 0.90633608815427,
+          "visited_positive_node_rounds": 1316
+        },
+        "15": {
+          "frontier_size": {
+            "count": 58,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 58,
+          "supervised_node_rounds": 1340,
+          "visited_positive_fraction": 0.932089552238806,
+          "visited_positive_node_rounds": 1249
+        },
+        "16": {
+          "frontier_size": {
+            "count": 55,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 55,
+          "supervised_node_rounds": 1295,
+          "visited_positive_fraction": 0.9428571428571428,
+          "visited_positive_node_rounds": 1221
+        },
+        "17": {
+          "frontier_size": {
+            "count": 50,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 50,
+          "supervised_node_rounds": 1215,
+          "visited_positive_fraction": 0.9522633744855967,
+          "visited_positive_node_rounds": 1157
+        },
+        "18": {
+          "frontier_size": {
+            "count": 45,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 45,
+          "supervised_node_rounds": 1130,
+          "visited_positive_fraction": 0.9690265486725663,
+          "visited_positive_node_rounds": 1095
+        },
+        "19": {
+          "frontier_size": {
+            "count": 39,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 39,
+          "supervised_node_rounds": 1022,
+          "visited_positive_fraction": 0.9765166340508806,
+          "visited_positive_node_rounds": 998
+        },
+        "2": {
+          "frontier_size": {
+            "count": 120,
+            "max": 21.0,
+            "mean": 3.908333333333333,
+            "median": 2.0,
+            "min": 0.0,
+            "population_sd": 4.147279898385876,
+            "q25": 1.0,
+            "q75": 5.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.4754181449569184,
+          "visited_positive_node_rounds": 938
+        },
+        "20": {
+          "frontier_size": {
+            "count": 36,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 36,
+          "supervised_node_rounds": 965,
+          "visited_positive_fraction": 0.9751295336787564,
+          "visited_positive_node_rounds": 941
+        },
+        "21": {
+          "frontier_size": {
+            "count": 32,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 32,
+          "supervised_node_rounds": 885,
+          "visited_positive_fraction": 0.9728813559322034,
+          "visited_positive_node_rounds": 861
+        },
+        "22": {
+          "frontier_size": {
+            "count": 29,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 29,
+          "supervised_node_rounds": 822,
+          "visited_positive_fraction": 0.9708029197080292,
+          "visited_positive_node_rounds": 798
+        },
+        "23": {
+          "frontier_size": {
+            "count": 28,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 28,
+          "supervised_node_rounds": 800,
+          "visited_positive_fraction": 0.97,
+          "visited_positive_node_rounds": 776
+        },
+        "24": {
+          "frontier_size": {
+            "count": 27,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 27,
+          "supervised_node_rounds": 777,
+          "visited_positive_fraction": 0.9691119691119691,
+          "visited_positive_node_rounds": 753
+        },
+        "25": {
+          "frontier_size": {
+            "count": 25,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 25,
+          "supervised_node_rounds": 729,
+          "visited_positive_fraction": 0.9670781893004116,
+          "visited_positive_node_rounds": 705
+        },
+        "26": {
+          "frontier_size": {
+            "count": 22,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 22,
+          "supervised_node_rounds": 654,
+          "visited_positive_fraction": 0.9954128440366973,
+          "visited_positive_node_rounds": 651
+        },
+        "27": {
+          "frontier_size": {
+            "count": 20,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 20,
+          "supervised_node_rounds": 602,
+          "visited_positive_fraction": 0.9950166112956811,
+          "visited_positive_node_rounds": 599
+        },
+        "28": {
+          "frontier_size": {
+            "count": 20,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 20,
+          "supervised_node_rounds": 602,
+          "visited_positive_fraction": 0.9950166112956811,
+          "visited_positive_node_rounds": 599
+        },
+        "29": {
+          "frontier_size": {
+            "count": 15,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 15,
+          "supervised_node_rounds": 462,
+          "visited_positive_fraction": 0.9935064935064936,
+          "visited_positive_node_rounds": 459
+        },
+        "3": {
+          "frontier_size": {
+            "count": 120,
+            "max": 13.0,
+            "mean": 2.9,
+            "median": 2.0,
+            "min": 0.0,
+            "population_sd": 2.8530685235374214,
+            "q25": 1.0,
+            "q75": 4.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.6517992904206792,
+          "visited_positive_node_rounds": 1286
+        },
+        "30": {
+          "frontier_size": {
+            "count": 13,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 13,
+          "supervised_node_rounds": 404,
+          "visited_positive_fraction": 0.9925742574257426,
+          "visited_positive_node_rounds": 401
+        },
+        "31": {
+          "frontier_size": {
+            "count": 8,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 8,
+          "supervised_node_rounds": 254,
+          "visited_positive_fraction": 0.9881889763779528,
+          "visited_positive_node_rounds": 251
+        },
+        "32": {
+          "frontier_size": {
+            "count": 6,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 6,
+          "supervised_node_rounds": 192,
+          "visited_positive_fraction": 1.0,
+          "visited_positive_node_rounds": 192
+        },
+        "4": {
+          "frontier_size": {
+            "count": 120,
+            "max": 9.0,
+            "mean": 1.7583333333333333,
+            "median": 1.0,
+            "min": 0.0,
+            "population_sd": 2.0371378342065016,
+            "q25": 0.0,
+            "q75": 3.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.7587430309173847,
+          "visited_positive_node_rounds": 1497
+        },
+        "5": {
+          "frontier_size": {
+            "count": 120,
+            "max": 7.0,
+            "mean": 1.0583333333333333,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.6698095367103665,
+            "q25": 0.0,
+            "q75": 1.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.8231120121642169,
+          "visited_positive_node_rounds": 1624
+        },
+        "6": {
+          "frontier_size": {
+            "count": 120,
+            "max": 6.0,
+            "mean": 0.675,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.4327275851791692,
+            "q25": 0.0,
+            "q75": 1.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.8641662442980234,
+          "visited_positive_node_rounds": 1705
+        },
+        "7": {
+          "frontier_size": {
+            "count": 120,
+            "max": 9.0,
+            "mean": 0.35,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 1.1521718621802912,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.88545362392296,
+          "visited_positive_node_rounds": 1747
+        },
+        "8": {
+          "frontier_size": {
+            "count": 120,
+            "max": 2.0,
+            "mean": 0.10833333333333334,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.42418221975414705,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 120,
+          "supervised_node_rounds": 1973,
+          "visited_positive_fraction": 0.8920425747592499,
+          "visited_positive_node_rounds": 1760
+        },
+        "9": {
+          "frontier_size": {
+            "count": 112,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "population_sd": 0.0,
+            "q25": 0.0,
+            "q75": 0.0
+          },
+          "graphs": 112,
+          "supervised_node_rounds": 1909,
+          "visited_positive_fraction": 0.896280775275013,
+          "visited_positive_node_rounds": 1711
+        }
+      },
+      "component_count_histogram": {
+        "1": 89,
+        "11": 1,
+        "13": 1,
+        "2": 20,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 3,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "directed_graphs": 13,
+      "distributions": {
+        "arcs": {
+          "count": 120,
+          "max": 192.0,
+          "mean": 42.30833333333333,
+          "median": 28.0,
+          "min": 2.0,
+          "population_sd": 42.17993121405276,
+          "q25": 16.0,
+          "q75": 54.0
+        },
+        "bfs_depth": {
+          "count": 120,
+          "max": 8.0,
+          "mean": 4.366666666666666,
+          "median": 4.0,
+          "min": 1.0,
+          "population_sd": 1.8208667044996885,
+          "q25": 3.0,
+          "q75": 6.0
+        },
+        "components": {
+          "count": 120,
+          "max": 13.0,
+          "mean": 1.725,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 1.9449185929836068,
+          "q25": 1.0,
+          "q75": 2.0
+        },
+        "density": {
+          "count": 120,
+          "max": 0.4444444444444444,
+          "mean": 0.15942880614912508,
+          "median": 0.135632183908046,
+          "min": 0.01098901098901099,
+          "population_sd": 0.07824279513360492,
+          "q25": 0.1,
+          "q75": 0.2
+        },
+        "edges": {
+          "count": 120,
+          "max": 96.0,
+          "mean": 21.583333333333332,
+          "median": 14.0,
+          "min": 1.0,
+          "population_sd": 20.774416691904708,
+          "q25": 8.0,
+          "q75": 27.0
+        },
+        "eligible_source_count": {
+          "count": 120,
+          "max": 32.0,
+          "mean": 12.608333333333333,
+          "median": 10.5,
+          "min": 1.0,
+          "population_sd": 8.079083934594456,
+          "q25": 8.0,
+          "q75": 16.25
+        },
+        "frontier_peak": {
+          "count": 120,
+          "max": 21.0,
+          "mean": 5.333333333333333,
+          "median": 5.0,
+          "min": 1.0,
+          "population_sd": 4.006938426723769,
+          "q25": 2.0,
+          "q75": 7.0
+        },
+        "largest_component_share": {
+          "count": 120,
+          "max": 1.0,
+          "mean": 0.894834906212278,
+          "median": 1.0,
+          "min": 0.14285714285714285,
+          "population_sd": 0.2036236690704251,
+          "q25": 0.9402573529411764,
+          "q75": 1.0
+        },
+        "max_out_degree": {
+          "count": 120,
+          "max": 17.0,
+          "mean": 4.975,
+          "median": 4.0,
+          "min": 1.0,
+          "population_sd": 3.220927661404397,
+          "q25": 3.0,
+          "q75": 6.25
+        },
+        "mean_out_degree": {
+          "count": 120,
+          "max": 6.0,
+          "mean": 2.2507917806425124,
+          "median": 1.9183333333333334,
+          "min": 0.14285714285714285,
+          "population_sd": 1.3261325186311894,
+          "q25": 1.6,
+          "q75": 2.0161290322580645
+        },
+        "nodes": {
+          "count": 120,
+          "max": 32.0,
+          "mean": 16.441666666666666,
+          "median": 14.0,
+          "min": 8.0,
+          "population_sd": 7.713403737794504,
+          "q25": 10.0,
+          "q75": 21.0
+        },
+        "reachable_fraction": {
+          "count": 120,
+          "max": 1.0,
+          "mean": 0.8616992074883442,
+          "median": 1.0,
+          "min": 0.14285714285714285,
+          "population_sd": 0.24357594089139692,
+          "q25": 0.8541666666666666,
+          "q75": 1.0
+        },
+        "reachable_nodes": {
+          "count": 120,
+          "max": 32.0,
+          "mean": 14.666666666666666,
+          "median": 11.0,
+          "min": 2.0,
+          "population_sd": 8.802777339504214,
+          "q25": 8.0,
+          "q75": 20.25
+        },
+        "source_out_degree": {
+          "count": 120,
+          "max": 13.0,
+          "mean": 2.908333333333333,
+          "median": 2.0,
+          "min": 1.0,
+          "population_sd": 2.1134325686480326,
+          "q25": 1.0,
+          "q75": 4.0
+        },
+        "supervised_node_rounds": {
+          "count": 120,
+          "max": 1024.0,
+          "mean": 329.825,
+          "median": 196.0,
+          "min": 64.0,
+          "population_sd": 300.64978691993116,
+          "q25": 100.0,
+          "q75": 441.0
+        },
+        "unreachable_nodes": {
+          "count": 120,
+          "max": 13.0,
+          "mean": 1.775,
+          "median": 0.0,
+          "min": 0.0,
+          "population_sd": 3.282434310081467,
+          "q25": 0.0,
+          "q75": 2.25
+        }
+      },
+      "edges_total": 2590,
+      "family_counts": {
+        "barabasi_albert": 15,
+        "cycle": 2,
+        "directed_dag": 13,
+        "disconnected": 16,
+        "erdos_renyi": 16,
+        "grid": 6,
+        "isolated": 2,
+        "path": 2,
+        "tie": 13,
+        "tree": 20,
+        "watts_strogatz": 15
+      },
+      "frontier_sizes_all_supervised_graph_rounds": {
+        "count": 1973,
+        "max": 21.0,
+        "mean": 0.8312214901165738,
+        "median": 0.0,
+        "min": 0.0,
+        "population_sd": 2.001874027758768,
+        "q25": 0.0,
+        "q75": 1.0
+      },
+      "frontier_sizes_productive_graph_rounds": {
+        "count": 524,
+        "max": 21.0,
+        "mean": 3.1297709923664123,
+        "median": 2.0,
+        "min": 1.0,
+        "population_sd": 2.8098706785185423,
+        "q25": 1.0,
+        "q75": 4.0
+      },
+      "graphs": 120,
+      "graphs_with_unreachable_nodes": 35,
+      "node_count_histogram": {
+        "10": 16,
+        "11": 8,
+        "12": 1,
+        "13": 2,
+        "14": 8,
+        "15": 3,
+        "16": 5,
+        "17": 5,
+        "18": 6,
+        "19": 3,
+        "20": 4,
+        "21": 3,
+        "22": 1,
+        "23": 1,
+        "24": 2,
+        "25": 3,
+        "26": 2,
+        "28": 5,
+        "29": 2,
+        "30": 5,
+        "31": 2,
+        "32": 6,
+        "8": 8,
+        "9": 19
+      },
+      "node_weighted_reachable_fraction": 0.8920425747592499,
+      "nodes_total": 1973,
+      "pooled_node_in_degree": {
+        "count": 1973,
+        "max": 17.0,
+        "mean": 2.5732387227572224,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 1.988903199614345,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "pooled_node_out_degree": {
+        "count": 1973,
+        "max": 17.0,
+        "mean": 2.5732387227572224,
+        "median": 2.0,
+        "min": 0.0,
+        "population_sd": 2.0295169822466033,
+        "q25": 1.0,
+        "q75": 3.0
+      },
+      "reachable_nodes_total": 1760,
+      "sampling": {
+        "candidate_trials_per_stochastic_graph": {
+          "count": 66,
+          "max": 2.0,
+          "mean": 1.0303030303030303,
+          "median": 1.0,
+          "min": 1.0,
+          "population_sd": 0.17141982574219333,
+          "q25": 1.0,
+          "q75": 1.0
+        },
+        "deterministic_match_assignments": 54,
+        "first_trial_successes": 64,
+        "non_reserved_structural_collision_subset": 0,
+        "reason_counts": {
+          "exact_structure_duplicate": 1,
+          "isomorphic_structure": 1
+        },
+        "reserved_structural_collision_subset": 2,
+        "stochastic_accepted": 66,
+        "stochastic_candidate_trials": 68,
+        "stochastic_graphs_with_rejections": 2,
+        "stochastic_rejections": 2,
+        "structural_collision_rejections": 2
+      },
+      "source_out_degree_histogram": {
+        "1": 32,
+        "13": 1,
+        "2": 34,
+        "3": 23,
+        "4": 12,
+        "5": 5,
+        "6": 3,
+        "7": 5,
+        "8": 4,
+        "9": 1
+      },
+      "strong_components_directed_only": {
+        "count": 13,
+        "max": 10.0,
+        "mean": 8.923076923076923,
+        "median": 9.0,
+        "min": 8.0,
+        "population_sd": 0.6153846153846154,
+        "q25": 9.0,
+        "q75": 9.0
+      },
+      "supervised_graph_rounds": 1973,
+      "supervised_node_rounds": 39579,
+      "unreachable_nodes_total": 213,
+      "visited_negative_node_rounds": 6123,
+      "visited_positive_fraction": 0.8452967482756008,
+      "visited_positive_node_rounds": 33456
+    }
+  },
+  "method": {
+    "attempts": "A sampled slot contributes one accepted trial plus manifest rejected attempts. Deterministic classes are assignments and not treated as sampled candidates. Reserved collisions are already included in structural rejection reasons.",
+    "components": "Connected for undirected graphs, weakly connected for directed graphs",
+    "degree": "In/out directed degree, undirected neighbor count for undirected graphs",
+    "depth_and_frontier": "Recomputed source BFS via NetworkX. Productive rounds are 1 through BFS depth.",
+    "edges": "Unique undirected edges or directed arcs; serialized arc totals also shown",
+    "inputs_file_sha256": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+    "manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "source": "D1 inputs.npz and manifest.json only; no target archives opened",
+    "statistics": "Unweighted per-graph unless labeled pooled or explicitly node-weighted",
+    "supervision": "Every real node at rounds 1 through its graph node count; ignores round zero and padding. Post-convergence frontiers are empty and visited remains fixed.",
+    "topology": "NX Graph for reciprocal undirected arcs, otherwise DiGraph"
+  },
+  "rejections_by_graph": [
+    {
+      "attempts": 1,
+      "family": "tree",
+      "graph_id": "phase1a-train-0015-tree",
+      "reason_counts": {
+        "source_depth_unavailable": 1
+      },
+      "reserved_collisions": 0,
+      "split": "train"
+    },
+    {
+      "attempts": 1,
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-train-0125-watts_strogatz",
+      "reason_counts": {
+        "source_depth_unavailable": 1
+      },
+      "reserved_collisions": 0,
+      "split": "train"
+    },
+    {
+      "attempts": 1,
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-train-0129-watts_strogatz",
+      "reason_counts": {
+        "source_depth_unavailable": 1
+      },
+      "reserved_collisions": 0,
+      "split": "train"
+    },
+    {
+      "attempts": 1,
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-train-0133-watts_strogatz",
+      "reason_counts": {
+        "source_depth_unavailable": 1
+      },
+      "reserved_collisions": 0,
+      "split": "train"
+    },
+    {
+      "attempts": 1,
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-train-0141-watts_strogatz",
+      "reason_counts": {
+        "source_depth_unavailable": 1
+      },
+      "reserved_collisions": 0,
+      "split": "train"
+    },
+    {
+      "attempts": 1,
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0064-watts_strogatz",
+      "reason_counts": {
+        "exact_structure_duplicate": 1
+      },
+      "reserved_collisions": 1,
+      "split": "validation_iid"
+    },
+    {
+      "attempts": 1,
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0075-watts_strogatz",
+      "reason_counts": {
+        "isomorphic_structure": 1
+      },
+      "reserved_collisions": 1,
+      "split": "validation_iid"
+    }
+  ],
+  "train_vs_iid": {
+    "by_family": {
+      "barabasi_albert": {
+        "iid_depth_histogram": {
+          "2": 3,
+          "3": 6,
+          "4": 2,
+          "5": 3,
+          "8": 1
+        },
+        "iid_graphs": 15,
+        "iid_minus_train_family_share_percentage_points": 0.0,
+        "iid_observed_node_counts": [
+          9,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          21,
+          26,
+          28,
+          29,
+          30,
+          32
+        ],
+        "train_depth_histogram": {
+          "2": 6,
+          "3": 9,
+          "4": 7,
+          "5": 4,
+          "6": 3,
+          "7": 1
+        },
+        "train_graphs": 30,
+        "train_observed_node_counts": [
+          8,
+          9,
+          10,
+          14,
+          17,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      "cycle": {
+        "iid_depth_histogram": {
+          "4": 2
+        },
+        "iid_graphs": 2,
+        "iid_minus_train_family_share_percentage_points": 0.0,
+        "iid_observed_node_counts": [
+          8,
+          9
+        ],
+        "train_depth_histogram": {
+          "5": 2,
+          "6": 2
+        },
+        "train_graphs": 4,
+        "train_observed_node_counts": [
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "directed_dag": {
+        "iid_depth_histogram": {
+          "1": 3,
+          "2": 4,
+          "3": 1,
+          "4": 1,
+          "5": 3,
+          "7": 1
+        },
+        "iid_graphs": 13,
+        "iid_minus_train_family_share_percentage_points": 1.6666666666666676,
+        "iid_observed_node_counts": [
+          8,
+          9,
+          10
+        ],
+        "train_depth_histogram": {
+          "1": 5,
+          "2": 2,
+          "3": 7,
+          "4": 2,
+          "6": 3,
+          "7": 2,
+          "8": 1
+        },
+        "train_graphs": 22,
+        "train_observed_node_counts": [
+          8,
+          10,
+          11,
+          12
+        ]
+      },
+      "disconnected": {
+        "iid_depth_histogram": {
+          "1": 1,
+          "2": 1,
+          "3": 4,
+          "4": 2,
+          "5": 4,
+          "6": 2,
+          "7": 2
+        },
+        "iid_graphs": 16,
+        "iid_minus_train_family_share_percentage_points": 0.0,
+        "iid_observed_node_counts": [
+          8,
+          9,
+          10,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "train_depth_histogram": {
+          "1": 1,
+          "2": 5,
+          "3": 5,
+          "4": 6,
+          "5": 4,
+          "6": 3,
+          "7": 3,
+          "8": 5
+        },
+        "train_graphs": 32,
+        "train_observed_node_counts": [
+          8,
+          10,
+          11,
+          12,
+          13,
+          18,
+          19,
+          20
+        ]
+      },
+      "erdos_renyi": {
+        "iid_depth_histogram": {
+          "1": 1,
+          "2": 2,
+          "3": 5,
+          "4": 2,
+          "5": 2,
+          "6": 4
+        },
+        "iid_graphs": 16,
+        "iid_minus_train_family_share_percentage_points": 0.0,
+        "iid_observed_node_counts": [
+          8,
+          10,
+          13,
+          14,
+          16,
+          17,
+          19,
+          25,
+          29,
+          30,
+          31
+        ],
+        "train_depth_histogram": {
+          "1": 4,
+          "2": 3,
+          "3": 8,
+          "4": 6,
+          "5": 6,
+          "6": 4,
+          "8": 1
+        },
+        "train_graphs": 32,
+        "train_observed_node_counts": [
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      "grid": {
+        "iid_depth_histogram": {
+          "3": 1,
+          "4": 3,
+          "5": 1,
+          "6": 1
+        },
+        "iid_graphs": 6,
+        "iid_minus_train_family_share_percentage_points": -0.4166666666666666,
+        "iid_observed_node_counts": [
+          9,
+          12,
+          16,
+          18,
+          20
+        ],
+        "train_depth_histogram": {
+          "3": 1,
+          "4": 5,
+          "5": 4,
+          "6": 2,
+          "7": 1
+        },
+        "train_graphs": 13,
+        "train_observed_node_counts": [
+          8,
+          10,
+          12,
+          14,
+          15,
+          16,
+          21,
+          24,
+          25,
+          27,
+          28,
+          30
+        ]
+      },
+      "isolated": {
+        "iid_depth_histogram": {
+          "5": 1,
+          "6": 1
+        },
+        "iid_graphs": 2,
+        "iid_minus_train_family_share_percentage_points": -1.6666666666666667,
+        "iid_observed_node_counts": [
+          9,
+          10
+        ],
+        "train_depth_histogram": {
+          "6": 3,
+          "7": 2,
+          "8": 3
+        },
+        "train_graphs": 8,
+        "train_observed_node_counts": [
+          8,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "path": {
+        "iid_depth_histogram": {
+          "4": 1,
+          "7": 1
+        },
+        "iid_graphs": 2,
+        "iid_minus_train_family_share_percentage_points": 0.0,
+        "iid_observed_node_counts": [
+          9,
+          14
+        ],
+        "train_depth_histogram": {
+          "4": 1,
+          "7": 1,
+          "8": 2
+        },
+        "train_graphs": 4,
+        "train_observed_node_counts": [
+          8,
+          15,
+          16,
+          17
+        ]
+      },
+      "tie": {
+        "iid_depth_histogram": {
+          "2": 1,
+          "3": 5,
+          "4": 4,
+          "5": 1,
+          "6": 1,
+          "8": 1
+        },
+        "iid_graphs": 13,
+        "iid_minus_train_family_share_percentage_points": 0.0,
+        "iid_observed_node_counts": [
+          10,
+          11
+        ],
+        "train_depth_histogram": {
+          "2": 4,
+          "3": 8,
+          "4": 5,
+          "5": 3,
+          "6": 3,
+          "7": 2,
+          "8": 1
+        },
+        "train_graphs": 26,
+        "train_observed_node_counts": [
+          8,
+          9,
+          12,
+          13,
+          14
+        ]
+      },
+      "tree": {
+        "iid_depth_histogram": {
+          "3": 2,
+          "4": 1,
+          "5": 4,
+          "6": 4,
+          "7": 4,
+          "8": 5
+        },
+        "iid_graphs": 20,
+        "iid_minus_train_family_share_percentage_points": 0.4166666666666652,
+        "iid_observed_node_counts": [
+          9,
+          10,
+          11,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          32
+        ],
+        "train_depth_histogram": {
+          "2": 1,
+          "3": 2,
+          "4": 7,
+          "5": 9,
+          "6": 7,
+          "7": 9,
+          "8": 4
+        },
+        "train_graphs": 39,
+        "train_observed_node_counts": [
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          21,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          31,
+          32
+        ]
+      },
+      "watts_strogatz": {
+        "iid_depth_histogram": {
+          "2": 2,
+          "3": 2,
+          "4": 4,
+          "5": 3,
+          "6": 2,
+          "7": 1,
+          "8": 1
+        },
+        "iid_graphs": 15,
+        "iid_minus_train_family_share_percentage_points": 0.0,
+        "iid_observed_node_counts": [
+          10,
+          11,
+          14,
+          17,
+          18,
+          21,
+          24,
+          28,
+          30,
+          31,
+          32
+        ],
+        "train_depth_histogram": {
+          "2": 8,
+          "3": 8,
+          "4": 5,
+          "5": 4,
+          "6": 4,
+          "7": 1
+        },
+        "train_graphs": 30,
+        "train_observed_node_counts": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          25,
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    "iid_minus_train_graph_means": {
+      "bfs_depth": -0.05833333333333357,
+      "components": 0.1625000000000001,
+      "density": -0.012154654788840924,
+      "edges": -0.3625000000000007,
+      "eligible_source_count": -0.22916666666666785,
+      "frontier_peak": 0.0,
+      "mean_out_degree": -0.13341597500313096,
+      "nodes": -0.125,
+      "reachable_fraction": -0.0013151620678645282,
+      "source_out_degree": 0.04999999999999982
+    },
+    "iid_minus_train_visited_positive_fraction": 0.028908339636269598,
+    "interpretation": "The split bounds and eligibility rules are shared. Fixed integer quotas and finite family-specific size and topology support give different realized family mixtures. A single global ordered matching gives competing deterministic slots distinct structural classes, with eligible source witnesses chosen nearest each preferred depth. The stochastic slots draw from separate registered streams but reject structures already seen or reserved; validation is generated after train under that common exclusion. Both splits require an outgoing source and constrained depth, while disconnected and isolated slots require unreachable nodes. The observed differences are descriptive, and this audit does not identify separate causal effects or establish statistical IID equivalence."
+  }
+}

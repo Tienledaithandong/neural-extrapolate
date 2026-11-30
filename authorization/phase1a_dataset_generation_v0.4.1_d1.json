@@ -1,0 +1,44 @@
+{
+  "approval_recorded_at": "2026-11-30T15:24:08Z",
+  "approval_reference": "NeuralExtrapolate \u2014 G5 Acceptance and Formal D1 Execution",
+  "approved_by": "Human researcher (G5 acceptance and formal D1 execution in this session)",
+  "attempt_id": "phase1a-v0.4.1-d1-build-001",
+  "attempt_registered": true,
+  "authorization_id": "phase1a-dataset-generation-20261130-pa004-v041-d1",
+  "authorized_dataset_builds": 1,
+  "authorized_independent_regenerations": 1,
+  "dataset_generation": true,
+  "dataset_total_graphs": 360,
+  "decision": "GO for one formal D1 build and one isolated deterministic regeneration, CPU-only symbolic verification",
+  "execution_approval_recorded": true,
+  "gpu_authorized": false,
+  "human_approved": true,
+  "milestone": "D1",
+  "ood_evaluation": false,
+  "ood_generation": false,
+  "prior_dataset_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "prior_inputs": [
+    "data/phase1a/v0.4.1-d0/inputs.npz"
+  ],
+  "prior_manifest_file_sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+  "protocol_config": "configs/phase1a/proposed_protocol_v0.4.1.json",
+  "protocol_id": "neural-extrapolate-phase1a",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "protocol_version": "0.4.1",
+  "resource_limits": {
+    "cpu_only": true,
+    "max_candidate_attempts_per_stochastic_slot": 100,
+    "max_memory_gib": 8,
+    "max_wall_minutes": 10,
+    "network_access": false,
+    "ood_access": false
+  },
+  "scope": "Exactly 360 new graphs, train and validation_iid only, with immutable accepted D0 prior structures.",
+  "source_commit": "d3d599e8ef29cd2153af781c460ed7b1774a9fe7",
+  "stages": [
+    "dataset_generation",
+    "dataset_verification"
+  ],
+  "symbolic_verification": true,
+  "training": false
+}

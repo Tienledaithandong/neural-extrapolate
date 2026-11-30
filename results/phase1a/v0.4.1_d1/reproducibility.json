@@ -1,0 +1,96 @@
+{
+  "byte_identical_npz": {
+    "inputs.npz": true,
+    "targets.npz": true
+  },
+  "canonical_artifact_sha256": {
+    "inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+    "manifest.json": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+  },
+  "canonical_artifacts_unchanged": true,
+  "class_order_sha256": "bd2dcc4160a00e0bb1d73ed63fa715b13de9cc8ffff1a65e81bd4f4109c54e62",
+  "dataset_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+  "deterministic_manifest_fields": {
+    "actual_depth_counts": true,
+    "audits": true,
+    "claim_boundary": true,
+    "content_sha256": true,
+    "counts": true,
+    "dataset_id": true,
+    "files": true,
+    "input_content_sha256": true,
+    "input_keys": true,
+    "instances": true,
+    "isolation": true,
+    "matching": true,
+    "milestone": true,
+    "milestone_requires": true,
+    "milestone_splits": true,
+    "protocol_id": true,
+    "protocol_sha256": true,
+    "protocol_version": true,
+    "rejections": true,
+    "slot_spec_sha256": true,
+    "staged_acceptance": true,
+    "target_content_sha256": true,
+    "target_depth_counts": true,
+    "target_keys": true
+  },
+  "distinct_process_hash_fingerprints": [
+    4100467517310480475,
+    4041948479783241047
+  ],
+  "equivalent_array_dtype_shape_and_bytes": {
+    "inputs.npz": {
+      "arc_ptr": true,
+      "edge_index": true,
+      "edge_weight": true,
+      "family": true,
+      "graph_id": true,
+      "node_mask": true,
+      "node_ptr": true,
+      "num_nodes": true,
+      "role": true,
+      "source": true,
+      "split": true,
+      "target_depth": true,
+      "time_mask": true
+    },
+    "targets.npz": {
+      "convergence_step": true,
+      "depth": true,
+      "distance": true,
+      "first_reach": true,
+      "frontier": true,
+      "reachable": true,
+      "visited": true
+    }
+  },
+  "excluded_manifest_metadata": [
+    "generated_at"
+  ],
+  "graph_source_and_role_order_agreement": true,
+  "matching_reservation_and_full_witness_agreement": true,
+  "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+  "one_independent_regeneration": true,
+  "per_split_content_sha256": {
+    "train": {
+      "content_sha256": "b41651195e014a689d0dfb58e0b6ba895a673a01dd515a3defd8529356512653",
+      "graphs": 240
+    },
+    "validation_iid": {
+      "content_sha256": "388607abed78436d2a80d350fe189c1e424ba20eb062ac3bb204397edb13da23",
+      "graphs": 120
+    }
+  },
+  "per_split_hash_definition": "Dataset content hashing over sliced serialized arrays in graph order, with locally rebased node and arc pointers and original D1 padding and dtypes.",
+  "regenerated_artifact_sha256": {
+    "inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+    "manifest.json": "23cc1cb1788ddf72605f1df4477269fdeee92a055b49ee05582d0e4b76871fb4",
+    "targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+  },
+  "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+  "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+  "status": "PASS"
+}

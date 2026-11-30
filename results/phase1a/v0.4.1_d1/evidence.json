@@ -1,0 +1,21 @@
+{
+  "acceptance": "GO",
+  "approved_source_commit": "d3d599e8ef29cd2153af781c460ed7b1774a9fe7",
+  "file_sha256": {
+    ".gitattributes": "3eb6bf75f2f9c4d296aa2fbe957efbcfb545b0fd81f0f39b0f6b2acbde8016d0",
+    "authorization/phase1a_dataset_generation_v0.4.1_d1.json": "0946f67b567b428ade771c490cee0d129fc00751c200ac9f428a47fcef84c327",
+    "data/phase1a/v0.4.1-d1/inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+    "data/phase1a/v0.4.1-d1/manifest.json": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "data/phase1a/v0.4.1-d1/targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb",
+    "results/phase1a/v0.4.1_d1/D1.md": "0e2c9b9083b0435b3a0178d5b6ceb626b8f6d44cf138f0eee39dfd26dddbc453",
+    "results/phase1a/v0.4.1_d1/canonical-build.json": "76e28d551384449fa2d4652a1a9405ba1a7a93d7f0b71faea3a7d91151e2e314",
+    "results/phase1a/v0.4.1_d1/decision.json": "3cdf4919bafd25563befa021bc46b9d177bcfe83455dde51f6929f4307b0c3bc",
+    "results/phase1a/v0.4.1_d1/distribution.json": "87bd377d2b1300d6dfc70c9f13826f308496c6b3d6e87885a42c18f76a701c7e",
+    "results/phase1a/v0.4.1_d1/preflight.json": "55f864fd68dcb704452ca07929627f89de1cda5f66e0897fbbc43484d55c3e1b",
+    "results/phase1a/v0.4.1_d1/quality.json": "5eb0b699181b4874cf087a76a5ac3a098ff2de71ef05bdd863c31da1f2098da8",
+    "results/phase1a/v0.4.1_d1/regeneration-build.json": "e33729656ef6ba3db6299c4b6523e8bd3939c5e260b9fd64d29da48a74c19cf7",
+    "results/phase1a/v0.4.1_d1/reproducibility.json": "b6cb19bf217eb6c5de81b82705602ab4e982006fe4595753d8425ef7033244c2",
+    "results/phase1a/v0.4.1_d1/symbolic.json": "eb734153c127b473f88c2bc03d4f30e7032add3e2a246808af4624992736cd33",
+    "results/phase1a/v0.4.1_d1/symbolic_run.json": "f3e9a2476d54958eac3012f04babe396ef5cf365d8afcc82e124250ab36112af"
+  }
+}

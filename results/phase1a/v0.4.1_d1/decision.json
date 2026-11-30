@@ -1,0 +1,55 @@
+{
+  "acceptance": "GO",
+  "artifact_file_sha256": {
+    "inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+    "manifest.json": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+  },
+  "authorization_sha256": "0946f67b567b428ade771c490cee0d129fc00751c200ac9f428a47fcef84c327",
+  "canonical_builds": 1,
+  "counters": {
+    "accepted_complete_492_graph_datasets": 0,
+    "accepted_d0_milestones": 1,
+    "accepted_d1_milestones": 1,
+    "accepted_formal_instances": 372,
+    "cumulative_optimizer_steps": 1500,
+    "cumulative_training_runs": 3,
+    "formal_d2_d3_generations": 0,
+    "gpu_experiments": 0,
+    "neural_diagnostic_evaluations": 0,
+    "neural_iid_evaluations": 0,
+    "ood_accesses": 0
+  },
+  "d0_g5_and_historical_integrity": "PASS",
+  "dataset_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+  "deterministic_regeneration": "PASS",
+  "e004": {
+    "authorization_created": false,
+    "blocker": "Training loader eagerly materializes all D1 targets including the IID validation split before role selection.",
+    "executed": false,
+    "proposed_command": "python -c \"import subprocess, sys; sys.exit(subprocess.run([sys.executable, *sys.argv[1:]], timeout=1800).returncode)\" experiments/phase1a/run_training.py --config configs/phase1a/proposed_protocol_v0.4.1.json --stage main --seed 42 --device cpu --dataset data/phase1a/v0.4.1-d1 --output results/phase1a/main-seed42 --authorization authorization/phase1a_training_v0.4.1_e004.json",
+    "status": "BLOCKED"
+  },
+  "graph_counts_by_split": {
+    "train": 240,
+    "validation_iid": 120
+  },
+  "immutable_dataset": "data/phase1a/v0.4.1-d1",
+  "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+  "per_split_content_sha256": {
+    "train": {
+      "content_sha256": "b41651195e014a689d0dfb58e0b6ba895a673a01dd515a3defd8529356512653",
+      "graphs": 240
+    },
+    "validation_iid": {
+      "content_sha256": "388607abed78436d2a80d350fe189c1e424ba20eb062ac3bb204397edb13da23",
+      "graphs": 120
+    }
+  },
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "quality": "PASS",
+  "regenerations": 1,
+  "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+  "source_commit": "d3d599e8ef29cd2153af781c460ed7b1774a9fe7",
+  "symbolic_mismatches": 0
+}

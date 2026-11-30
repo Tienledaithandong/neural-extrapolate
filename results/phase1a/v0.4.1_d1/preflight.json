@@ -1,0 +1,115 @@
+{
+  "approved_source_commit": "d3d599e8ef29cd2153af781c460ed7b1774a9fe7",
+  "budgets": {
+    "candidate_attempt_limit_per_stochastic_slot": 100,
+    "canonical_builds": 1,
+    "memory_limit_bytes": 8589934592,
+    "regenerations": 1,
+    "wall_seconds_per_build": 600
+  },
+  "clean_initial_worktree": true,
+  "cpu_only": true,
+  "expected_graphs": 360,
+  "experimental_hash_seed_environment": null,
+  "family_allocations": {
+    "train": {
+      "barabasi_albert": 30,
+      "cycle": 4,
+      "directed_dag": 22,
+      "disconnected": 32,
+      "erdos_renyi": 32,
+      "grid": 13,
+      "isolated": 8,
+      "path": 4,
+      "tie": 26,
+      "tree": 39,
+      "watts_strogatz": 30
+    },
+    "validation_iid": {
+      "barabasi_albert": 15,
+      "cycle": 2,
+      "directed_dag": 13,
+      "disconnected": 16,
+      "erdos_renyi": 16,
+      "grid": 6,
+      "isolated": 2,
+      "path": 2,
+      "tie": 13,
+      "tree": 20,
+      "watts_strogatz": 15
+    }
+  },
+  "global_slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+  "internal_tune": 48,
+  "matching_hash_scope": "Complete preflight matching evidence and complete sorted reservation object, canonical JSON",
+  "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+  "matching_slots": [
+    270,
+    270
+  ],
+  "networkx": "3.6.1",
+  "numpy": "2.5.2",
+  "optimization": 192,
+  "preserved_evidence": {
+    "checkpoint_sha256_by_seed": {
+      "42": "ba0c1bf3f47472a5c08aecd19ed40f4bb19a444fcfee287fd79b36f0295c567a",
+      "43": "2b469c2f9b07da695d84e810142312e9609f25131d9096ec3cfe5d2bcde8757f",
+      "44": "40e9c3afcf0fda75b8e91900d2dc1f575003aacf394d865a619b0d284adbd82d"
+    },
+    "d0_artifact_sha256": {
+      "inputs.npz": "53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64",
+      "manifest.json": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+      "targets.npz": "3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f"
+    },
+    "d0_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+    "d0_manifest_sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+    "g5_evidence_sha256": "3ee68736a967ca9aaf4186d6eafb9bc079def7b863a9d42c6d37e2792d0df4b2",
+    "ood_accesses": 0,
+    "phase0_and_historical_no_go": "PASS",
+    "phase0_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "status": "PASS",
+    "verified_file_count": 53
+  },
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "registered_generation_seeds": {
+    "derivation": "derive(master, domain, ordinal) = int.from_bytes(SHA256('neural-extrapolate-phase1a|' + str(master) + '|' + domain + '|' + str(ordinal)).digest()[:8], 'big') % (2**31 - 1)",
+    "domains": [
+      "tiny",
+      "train",
+      "internal_tune",
+      "validation_iid",
+      "development_diagnostic"
+    ],
+    "master": {
+      "train": 20261131,
+      "validation": 20261132
+    },
+    "model": [
+      42,
+      43,
+      44
+    ],
+    "ood_generated": false,
+    "rng_streams": {
+      "graph_sampling": "derive(master, domain + ':sample', ordinal)",
+      "internal_tune": "derive(20261131, 'internal_tune', 0)",
+      "target_selection": "deterministic slot requirement or matching witness; no RNG and no rejection-history draw"
+    },
+    "sampling_domain_suffix": ":sample"
+  },
+  "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+  "reservations": {
+    "deterministic_d0_witnesses_exact": 11,
+    "future_d2_deterministic_reservations": 96,
+    "matched_deterministic_counts_by_split": {
+      "development_diagnostic": 96,
+      "tiny": 11,
+      "train": 109,
+      "validation_iid": 54
+    },
+    "no_formal_d2_or_d3_materialization": true,
+    "stochastic_d0_graphs_clear_of_all_reservations": 1
+  },
+  "status": "PASS"
+}

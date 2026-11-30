@@ -1,0 +1,24 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "C:/Users/Lenovo/AppData/Local/Temp/neural-extrapolate-d1-symbolic-f32c1688/verify_d1.py",
+    "--d0",
+    "data/phase1a/v0.4.1-d0",
+    "--d1",
+    "data/phase1a/v0.4.1-d1",
+    "--protocol",
+    "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "--output",
+    "results/phase1a/v0.4.1_d1/symbolic.json"
+  ],
+  "process_id": 25024,
+  "started_at_utc": "2026-11-30T15:26:12.4623486+00:00",
+  "finished_at_utc": "2026-11-30T15:26:19.6745899+00:00",
+  "exit_code": 0,
+  "wall_seconds": 7.2082849,
+  "peak_working_set_bytes": 69558272,
+  "memory_method": "75 ms polling of Windows PeakWorkingSet64 for the verifier process",
+  "stdout": "PASS 360 0 results\\phase1a\\v0.4.1_d1\\symbolic.json\r\n",
+  "stderr": ""
+}
