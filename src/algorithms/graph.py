@@ -117,19 +117,25 @@ class SparseGraph:
         edge_index = edge_index[:, order]
         weights = weights[order]
         if edge_index.shape[1]:
+            if np.any(edge_index[0] == edge_index[1]):
+                raise ValueError("self-loops are not supported")
             pairs = edge_index[0] * self.num_nodes + edge_index[1]
             if np.any(pairs[1:] == pairs[:-1]):
                 raise ValueError("duplicate directed arcs are not supported")
-            if np.any(edge_index[0] == edge_index[1]):
-                raise ValueError("self-loops are not supported")
 
         if not self.directed:
             if edge_index.shape[1] % 2:
                 raise ValueError("undirected graphs require paired reverse arcs")
-            encoded = set((edge_index[0] * self.num_nodes + edge_index[1]).tolist())
-            for u, v in edge_index.T:
-                if int(v * self.num_nodes + u) not in encoded:
+            arc_weights = {
+                (int(u), int(v)): int(w)
+                for (u, v), w in zip(edge_index.T, weights)
+            }
+            for (u, v), w in zip(edge_index.T, weights):
+                reverse = (int(v), int(u))
+                if reverse not in arc_weights:
                     raise ValueError("undirected graphs require a reverse arc for every arc")
+                if int(w) != arc_weights[reverse]:
+                    raise ValueError("undirected reverse arcs must have the same weight")
 
         object.__setattr__(self, "edge_index", _as_readonly(edge_index))
         object.__setattr__(self, "edge_weight", _as_readonly(weights))
@@ -149,9 +155,9 @@ class SparseGraph:
         elif weights is None:
             weight_values = [1] * len(edge_list)
         elif np.isscalar(weights):
-            weight_values = [int(weights)] * len(edge_list)
+            weight_values = [weights] * len(edge_list)
         else:
-            weight_values = [int(w) for w in weights]
+            weight_values = list(weights)
             if len(weight_values) != len(edge_list):
                 raise ValueError("one weight is required per input edge")
 
@@ -162,8 +168,8 @@ class SparseGraph:
             if not directed:
                 arcs.append((v, u, weight))
         arcs.sort(key=lambda item: (item[0], item[1]))
-        edge_index = np.asarray([[u, v] for u, v, _ in arcs], dtype=np.int64).reshape(2, -1)
-        edge_weight = np.asarray([w for _, _, w in arcs], dtype=np.int64)
+        edge_index = np.asarray([[u, v] for u, v, _ in arcs], dtype=np.int64).reshape(-1, 2).T
+        edge_weight = np.asarray([w for _, _, w in arcs])
         return cls(
             num_nodes=int(num_nodes),
             edge_index=edge_index,

@@ -89,7 +89,7 @@ def run_bellman_ford(
     reachable = np.isfinite(final_distances)
     depth = productive_rounds
     final = AlgorithmState(
-        step=productive_rounds,
+        step=rounds,
         distances=final_distances,
         frontier=np.asarray([], dtype=np.int64),
         updated_nodes=np.asarray([], dtype=np.int64),
