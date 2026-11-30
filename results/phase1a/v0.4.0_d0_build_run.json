@@ -1,0 +1,8 @@
+{
+  "command": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe experiments/phase1a/build_dataset.py --config configs/phase1a/proposed_protocol_v0.4.0.json --output data/phase1a/v0.4.0-d0 --milestone D0 --authorization authorization/phase1a_dataset_generation_v0.4.0_d0.json",
+  "exit_code": 0,
+  "peak_rss_bytes": 69865472,
+  "stderr": "",
+  "stdout": "{\n  \"content_sha256\": \"a75f253f4cf53c51b6c2aa6976d406c451bb1b42957cc8b13f07cb2c96f51687\",\n  \"graphs\": 12,\n  \"milestone\": \"D0\",\n  \"ood_generated\": false,\n  \"status\": \"built\"\n}",
+  "wall_seconds": 5.529250399995362
+}

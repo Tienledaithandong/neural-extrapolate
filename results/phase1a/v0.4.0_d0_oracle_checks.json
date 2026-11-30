@@ -1,0 +1,59 @@
+{
+  "arcs": 106,
+  "checks": {
+    "allocation": 0,
+    "artifact_integrity": 0,
+    "authorization": 0,
+    "bfs_networkx": 0,
+    "depth_constraints": 0,
+    "first_reach": 0,
+    "frontier_visited_timing": 0,
+    "global_uniqueness": 0,
+    "graph_source": 0,
+    "input_target_separation": 0,
+    "max_reach_trajectory": 0,
+    "min_plus_distance": 0,
+    "ood_isolation": 0,
+    "reservations": 0,
+    "terminal_no_change": 0,
+    "unreachable": 0
+  },
+  "content_sha256": "a75f253f4cf53c51b6c2aa6976d406c451bb1b42957cc8b13f07cb2c96f51687",
+  "dataset_dir": "data\\phase1a\\v0.4.0-d0",
+  "depth_counts": {
+    "0": 1,
+    "1": 2,
+    "2": 5,
+    "3": 3,
+    "4": 1
+  },
+  "deterministic_graphs": 11,
+  "families": {
+    "cycle": 1,
+    "directed_dag": 2,
+    "disconnected": 2,
+    "grid": 1,
+    "isolated": 2,
+    "path": 1,
+    "tie": 2,
+    "tree": 1
+  },
+  "graphs": 12,
+  "inputs_sha256": "c46c718a10e7fd2d80e1413702c3f2634602d9068c63f5119765282e0f47ab7d",
+  "isomorphism_pairs_checked": 17,
+  "manifest_sha256": "5993e9446444a1b199e952e788f2263131ada5839d1488de7433f37b5fe00ca0",
+  "mismatch_total": 0,
+  "nodes": 67,
+  "problems": [],
+  "protocol_sha256": "76300319c348001e4e6daf0fdbbc5a87e7111a20fb041e786dc744c1bcbcc3a8",
+  "reservations": {
+    "before_stochastic_sampling": true,
+    "class_count": 270,
+    "matched_slots": 270,
+    "required_slots": 270
+  },
+  "status": "D0_CHECKS_PASSED",
+  "targets_sha256": "3e7b972074deae6215113d2e41582ad863b37301bc316b9f9a87b5a5a79695a7",
+  "unreachable_count": 5,
+  "zero_depth_count": 1
+}

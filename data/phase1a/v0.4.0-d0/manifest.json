@@ -1,0 +1,3003 @@
+{
+  "actual_depth_counts": {
+    "0": 1,
+    "1": 2,
+    "2": 5,
+    "3": 3,
+    "4": 1
+  },
+  "audits": {
+    "exact_duplicate_groups": [],
+    "exact_duplicate_instance_count": 0,
+    "isomorphic_groups": [],
+    "isomorphism_audit_complete": true,
+    "isomorphism_method": "exact NetworkX isomorphism within equal node count and directedness"
+  },
+  "claim_boundary": "Phase 1A synthetic feasibility dataset; no OOD split and no neural results.",
+  "content_sha256": "a75f253f4cf53c51b6c2aa6976d406c451bb1b42957cc8b13f07cb2c96f51687",
+  "counts": {
+    "arcs": 106,
+    "families": {
+      "cycle": 1,
+      "directed_dag": 2,
+      "disconnected": 2,
+      "grid": 1,
+      "isolated": 2,
+      "path": 1,
+      "tie": 2,
+      "tree": 1
+    },
+    "graphs": 12,
+    "nodes": 67,
+    "roles": {
+      "optimization": 12
+    },
+    "splits": {
+      "tiny": 12
+    },
+    "unreachable_graphs": {
+      "development_diagnostic": 0,
+      "tiny": 5,
+      "train": 0,
+      "validation_iid": 0
+    }
+  },
+  "dataset_id": "phase1a-v0",
+  "files": {
+    "inputs.npz": "c46c718a10e7fd2d80e1413702c3f2634602d9068c63f5119765282e0f47ab7d",
+    "targets.npz": "3e7b972074deae6215113d2e41582ad863b37301bc316b9f9a87b5a5a79695a7"
+  },
+  "generated_at": "2026-11-30T00:00:00Z",
+  "input_content_sha256": "24fe8056261eaacd0c326267e89e933e9d89712c7b7c7f1cfce8c3982b973ed4",
+  "input_keys": [
+    "arc_ptr",
+    "edge_index",
+    "edge_weight",
+    "family",
+    "graph_id",
+    "node_mask",
+    "node_ptr",
+    "num_nodes",
+    "role",
+    "source",
+    "split",
+    "target_depth",
+    "time_mask"
+  ],
+  "instances": [
+    {
+      "actual_depth": 3,
+      "directed": false,
+      "family": "path",
+      "graph_id": "phase1a-tiny-0000-path",
+      "instance_sha256": "97dde1af956bef0865364918a2a3dcd329aecce763c49a36e30b6038ef8c4c13",
+      "num_arcs": 12,
+      "num_nodes": 7,
+      "role": "optimization",
+      "seed": 264839177,
+      "source": 3,
+      "split": "tiny",
+      "structure_sha256": "14a2cbf979e8331434ce3156b32686910ef12ad855af5a5ef7653db07593a03e",
+      "target_depth": 3
+    },
+    {
+      "actual_depth": 3,
+      "directed": false,
+      "family": "cycle",
+      "graph_id": "phase1a-tiny-0001-cycle",
+      "instance_sha256": "661150d93066f1b6c9e960d35c478b55811a284360c87cc1e652b474fb3d9632",
+      "num_arcs": 12,
+      "num_nodes": 6,
+      "role": "optimization",
+      "seed": 1849251878,
+      "source": 0,
+      "split": "tiny",
+      "structure_sha256": "a1bd2e0e924b2ecceff0019019b639eb62d784c2b4644848c74ce69a4216a62e",
+      "target_depth": 3
+    },
+    {
+      "actual_depth": 2,
+      "directed": false,
+      "family": "tree",
+      "graph_id": "phase1a-tiny-0002-tree",
+      "instance_sha256": "086647027a96e6c1f48a070e06ef872e8a45ff22924adea43b187f1ed679761f",
+      "num_arcs": 14,
+      "num_nodes": 8,
+      "role": "optimization",
+      "seed": 1870247512,
+      "source": 6,
+      "split": "tiny",
+      "structure_sha256": "b1bbd9673074fe948b6597dad9206ad4eb753f9ae955b97313b2975d7b0ddaa9",
+      "target_depth": 2
+    },
+    {
+      "actual_depth": 3,
+      "directed": false,
+      "family": "grid",
+      "graph_id": "phase1a-tiny-0003-grid",
+      "instance_sha256": "71d1fe3d0968c9ecebfe4a983a890964d279da3c47fbfef0a9ccb85c33b2d044",
+      "num_arcs": 14,
+      "num_nodes": 6,
+      "role": "optimization",
+      "seed": 936521610,
+      "source": 0,
+      "split": "tiny",
+      "structure_sha256": "c6b7e4f88a904100b0791bd585e8432c40c05f3ecd2d7927cade5bda0d098e18",
+      "target_depth": 3
+    },
+    {
+      "actual_depth": 2,
+      "directed": false,
+      "family": "disconnected",
+      "graph_id": "phase1a-tiny-0004-disconnected",
+      "instance_sha256": "e53e9588e5c8d0364ae7181dd37ea3eb1797086f25aea82e0e16766f63da4940",
+      "num_arcs": 8,
+      "num_nodes": 6,
+      "role": "optimization",
+      "seed": 1329568252,
+      "source": 0,
+      "split": "tiny",
+      "structure_sha256": "8cd207eabe87321759b5a05a0a0b5bbd0d2b5ec632db5d45e03d382351cc0486",
+      "target_depth": 2
+    },
+    {
+      "actual_depth": 1,
+      "directed": false,
+      "family": "disconnected",
+      "graph_id": "phase1a-tiny-0005-disconnected",
+      "instance_sha256": "16f556f53cf8cbf7cc2e5c26351c50a2cebefee0d0826c30d9699085bada3209",
+      "num_arcs": 4,
+      "num_nodes": 4,
+      "role": "optimization",
+      "seed": 1660986813,
+      "source": 0,
+      "split": "tiny",
+      "structure_sha256": "40aa626d7e5d53c6230ce7be1cd0be2a77f3c8e4d32ede8dcdf338f0a728564d",
+      "target_depth": 1
+    },
+    {
+      "actual_depth": 0,
+      "directed": false,
+      "family": "isolated",
+      "graph_id": "phase1a-tiny-0006-isolated",
+      "instance_sha256": "cebe751827b1dbec823c130c4697165b8c400abad50929ee13dd115f043c1c4f",
+      "num_arcs": 8,
+      "num_nodes": 6,
+      "role": "optimization",
+      "seed": 25657036,
+      "source": 5,
+      "split": "tiny",
+      "structure_sha256": "e6481f08add31a85b66d5081b0d9d6f3a4fdc01de7b7a7560573cd83af1f1841",
+      "target_depth": 0
+    },
+    {
+      "actual_depth": 2,
+      "directed": false,
+      "family": "isolated",
+      "graph_id": "phase1a-tiny-0007-isolated",
+      "instance_sha256": "b1439d8f301ea5ac692ba8fab0d9a25bdc2f971269cd7450104fb1951915a76a",
+      "num_arcs": 4,
+      "num_nodes": 4,
+      "role": "optimization",
+      "seed": 1257158240,
+      "source": 0,
+      "split": "tiny",
+      "structure_sha256": "6397435021d717b9ffaf06c6e0054e5e335c2cd59426754e5069725c850e86b5",
+      "target_depth": 2
+    },
+    {
+      "actual_depth": 4,
+      "directed": false,
+      "family": "tie",
+      "graph_id": "phase1a-tiny-0008-tie",
+      "instance_sha256": "3f8c83f823d6c88ffce7aef4ec1912d1d493a95c8f7322bae82739623f44c258",
+      "num_arcs": 12,
+      "num_nodes": 6,
+      "role": "optimization",
+      "seed": 682334888,
+      "source": 0,
+      "split": "tiny",
+      "structure_sha256": "b8cce6dec8063f03075151df401f77e16300e9a9d0f2d25e911404b0cc800742",
+      "target_depth": 4
+    },
+    {
+      "actual_depth": 2,
+      "directed": false,
+      "family": "tie",
+      "graph_id": "phase1a-tiny-0009-tie",
+      "instance_sha256": "daa081d4657401f89e54ac4712af7e6f06ea1861548476a273f5ba58d1f44a56",
+      "num_arcs": 12,
+      "num_nodes": 6,
+      "role": "optimization",
+      "seed": 1544232863,
+      "source": 1,
+      "split": "tiny",
+      "structure_sha256": "a6349f9a328f92270fd23280040cbf0d4afaf0eb79d928b95fc17ad197c077cc",
+      "target_depth": 2
+    },
+    {
+      "actual_depth": 2,
+      "directed": true,
+      "family": "directed_dag",
+      "graph_id": "phase1a-tiny-0010-directed_dag",
+      "instance_sha256": "c99dbaaa1da8a26748eead3c591b7fe8055ed30ed97104d63c7c28ac3e340345",
+      "num_arcs": 3,
+      "num_nodes": 4,
+      "role": "optimization",
+      "seed": 672596095,
+      "source": 1,
+      "split": "tiny",
+      "structure_sha256": "390bf8884a7b9c270a8d364a0015a47965ac53ec915f569bad5444114f0f200a",
+      "target_depth": 2
+    },
+    {
+      "actual_depth": 1,
+      "directed": true,
+      "family": "directed_dag",
+      "graph_id": "phase1a-tiny-0011-directed_dag",
+      "instance_sha256": "76d272f43c33058641d5354810f449b15bb26e04e4386aa6ef09bc6f6454f9f4",
+      "num_arcs": 3,
+      "num_nodes": 4,
+      "role": "optimization",
+      "seed": 1715249494,
+      "source": 0,
+      "split": "tiny",
+      "structure_sha256": "3d815c4e16649f066ace82717c119e850a59de247ded5b9f1f23b97c2d4156b2",
+      "target_depth": 1
+    }
+  ],
+  "isolation": {
+    "ood_generated": false,
+    "ood_master_seed_used": false,
+    "ood_opened": false
+  },
+  "matching": {
+    "assignments": [
+      {
+        "actual_depth": 3,
+        "class_id": 19,
+        "family": "path",
+        "num_nodes": 7,
+        "slot_id": "phase1a-tiny-0000-path",
+        "source": 3,
+        "split": "tiny",
+        "structure_sha256": "14a2cbf979e8331434ce3156b32686910ef12ad855af5a5ef7653db07593a03e"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 11,
+        "family": "cycle",
+        "num_nodes": 6,
+        "slot_id": "phase1a-tiny-0001-cycle",
+        "source": 0,
+        "split": "tiny",
+        "structure_sha256": "a1bd2e0e924b2ecceff0019019b639eb62d784c2b4644848c74ce69a4216a62e"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 15,
+        "family": "grid",
+        "num_nodes": 6,
+        "slot_id": "phase1a-tiny-0003-grid",
+        "source": 0,
+        "split": "tiny",
+        "structure_sha256": "c6b7e4f88a904100b0791bd585e8432c40c05f3ecd2d7927cade5bda0d098e18"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 10,
+        "family": "disconnected",
+        "num_nodes": 6,
+        "slot_id": "phase1a-tiny-0004-disconnected",
+        "source": 0,
+        "split": "tiny",
+        "structure_sha256": "8cd207eabe87321759b5a05a0a0b5bbd0d2b5ec632db5d45e03d382351cc0486"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 0,
+        "family": "disconnected",
+        "num_nodes": 4,
+        "slot_id": "phase1a-tiny-0005-disconnected",
+        "source": 0,
+        "split": "tiny",
+        "structure_sha256": "40aa626d7e5d53c6230ce7be1cd0be2a77f3c8e4d32ede8dcdf338f0a728564d"
+      },
+      {
+        "actual_depth": 0,
+        "class_id": 17,
+        "family": "isolated",
+        "num_nodes": 6,
+        "slot_id": "phase1a-tiny-0006-isolated",
+        "source": 5,
+        "split": "tiny",
+        "structure_sha256": "e6481f08add31a85b66d5081b0d9d6f3a4fdc01de7b7a7560573cd83af1f1841"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 1,
+        "family": "isolated",
+        "num_nodes": 4,
+        "slot_id": "phase1a-tiny-0007-isolated",
+        "source": 0,
+        "split": "tiny",
+        "structure_sha256": "6397435021d717b9ffaf06c6e0054e5e335c2cd59426754e5069725c850e86b5"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 13,
+        "family": "tie",
+        "num_nodes": 6,
+        "slot_id": "phase1a-tiny-0008-tie",
+        "source": 0,
+        "split": "tiny",
+        "structure_sha256": "b8cce6dec8063f03075151df401f77e16300e9a9d0f2d25e911404b0cc800742"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 12,
+        "family": "tie",
+        "num_nodes": 6,
+        "slot_id": "phase1a-tiny-0009-tie",
+        "source": 1,
+        "split": "tiny",
+        "structure_sha256": "a6349f9a328f92270fd23280040cbf0d4afaf0eb79d928b95fc17ad197c077cc"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 669,
+        "family": "directed_dag",
+        "num_nodes": 4,
+        "slot_id": "phase1a-tiny-0010-directed_dag",
+        "source": 1,
+        "split": "tiny",
+        "structure_sha256": "390bf8884a7b9c270a8d364a0015a47965ac53ec915f569bad5444114f0f200a"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 670,
+        "family": "directed_dag",
+        "num_nodes": 4,
+        "slot_id": "phase1a-tiny-0011-directed_dag",
+        "source": 0,
+        "split": "tiny",
+        "structure_sha256": "3d815c4e16649f066ace82717c119e850a59de247ded5b9f1f23b97c2d4156b2"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 115,
+        "family": "path",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0000-path",
+        "source": 6,
+        "split": "train",
+        "structure_sha256": "bd723adcffe6a206da832e0b8a0aec8f8b285ffa547b40311d91c74a75061748"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 50,
+        "family": "path",
+        "num_nodes": 9,
+        "slot_id": "phase1a-train-0001-path",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "f510496c6873f640f9105ab8e055fc30fa41d27229de9df63a1a25483cac4ded"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 31,
+        "family": "path",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0002-path",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "76f4b640a96c10007fbe14d946aa7e4cf51fab24ff9cdc58358830305f948706"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 52,
+        "family": "path",
+        "num_nodes": 10,
+        "slot_id": "phase1a-train-0003-path",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "1beeec31c534bdacfea72f192c2a36717052b423d8ccc13acb046ba99e2d808d"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 129,
+        "family": "cycle",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0004-cycle",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "5bbc69c901b38b2a1c359551a7cb9f10f859e35a0ec070191cc220a15f89d3ba"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 33,
+        "family": "cycle",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0005-cycle",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "9831daf973742e83a8669f86c0f1fe8bd1fc8953ae3c7de9f74c47b759d32426"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 193,
+        "family": "cycle",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0006-cycle",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "24781d5263cc96085caf3aee519b696627b8f6eef8f843892b4ba69eead87861"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 175,
+        "family": "cycle",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0007-cycle",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "abbabcd6870084eed3df99196e8c61720b3d02268b11ed0fa7110c39d378758b"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 62,
+        "family": "grid",
+        "num_nodes": 10,
+        "slot_id": "phase1a-train-0047-grid",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "d56423c933471b0542f8a2d27df6dd4c270b243528d6f4e9ea63612c550f6e5b"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 172,
+        "family": "grid",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0048-grid",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "97197cfba2c281bd4a7b035751b705d5812412f8b2d882889965dd14fc69c886"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 520,
+        "family": "grid",
+        "num_nodes": 28,
+        "slot_id": "phase1a-train-0049-grid",
+        "source": 10,
+        "split": "train",
+        "structure_sha256": "99721cf501851155763779636f1bdd660620393a25a21779d1612b5801055919"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 299,
+        "family": "grid",
+        "num_nodes": 21,
+        "slot_id": "phase1a-train-0050-grid",
+        "source": 10,
+        "split": "train",
+        "structure_sha256": "1c07d4c378801c3ac3857680ad95117a6e93436fcaedadbfadcce2cee95288d9"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 30,
+        "family": "grid",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0051-grid",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "6ef695722dde3ebc8bba9172ef3a16b92ce348da3d4639cbfe029fbe719b5345"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 576,
+        "family": "grid",
+        "num_nodes": 30,
+        "slot_id": "phase1a-train-0052-grid",
+        "source": 14,
+        "split": "train",
+        "structure_sha256": "2453c5d310cbe46c2282a1af502ae5fd37e350d5f8099edb9ccbfbb9d21efb25"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 285,
+        "family": "grid",
+        "num_nodes": 20,
+        "slot_id": "phase1a-train-0053-grid",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "8e8342e691a35fa0fe442e444aa1dbb6276320b2ef829ddf5ef78fd57b0cfb7b"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 165,
+        "family": "grid",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0054-grid",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "3420b7fd4e4946eb6f45a83de4d3b93561d82c8afb37f1d051cc54d4ca61cb83"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 486,
+        "family": "grid",
+        "num_nodes": 27,
+        "slot_id": "phase1a-train-0055-grid",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "7dff914f812fd6cd091982d21fefde2e0e2429c76c7c37f2790027b9b282c084"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 430,
+        "family": "grid",
+        "num_nodes": 25,
+        "slot_id": "phase1a-train-0056-grid",
+        "source": 12,
+        "split": "train",
+        "structure_sha256": "827b46e472624dbe2fa66d869730ea1aa08658d5827b4d9fa7f7cd949627d967"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 583,
+        "family": "grid",
+        "num_nodes": 30,
+        "slot_id": "phase1a-train-0057-grid",
+        "source": 14,
+        "split": "train",
+        "structure_sha256": "4fb69773349eab3c265a093f37b0269b22dd101251ec137007e0eb8bdcd22008"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 43,
+        "family": "grid",
+        "num_nodes": 9,
+        "slot_id": "phase1a-train-0058-grid",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "6de1f6a16eb8d0ca5608203fab86f845c7912e0db1c16ea9c6ffbe6143760b14"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 216,
+        "family": "grid",
+        "num_nodes": 18,
+        "slot_id": "phase1a-train-0059-grid",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "2a8e2508ef751e0c9fe1fb5cce2e9790f3be15e66a0314793f50c815e7f416bc"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 245,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-train-0152-disconnected",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "34d464302d587cd33d58c70598925a5e84871f56c216c5777614ce13733db2e1"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 32,
+        "family": "disconnected",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0153-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "79f33e81ed459cd681d69fb7677494b804745be4f56721969ed5dc96d90606fa"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 326,
+        "family": "disconnected",
+        "num_nodes": 22,
+        "slot_id": "phase1a-train-0154-disconnected",
+        "source": 5,
+        "split": "train",
+        "structure_sha256": "285a3efc9996071c3fdd86f29ca00ce05614e9de1141822390bdb2e74a11da9d"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 120,
+        "family": "disconnected",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0155-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "02cb5027daa1a8164568769eb60cf389158db445c26086e941a9a2ba87754c7b"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 308,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-train-0156-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "949d89f704aaf3c25b403481f0d21d152df7ccee4d81d996326b1976a349914f"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 185,
+        "family": "disconnected",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0157-disconnected",
+        "source": 8,
+        "split": "train",
+        "structure_sha256": "f9a01961835da8d6396aa97151c7076e73a0045f9d565ec01ffb32021cedd17f"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 114,
+        "family": "disconnected",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0158-disconnected",
+        "source": 5,
+        "split": "train",
+        "structure_sha256": "b529ded822514595ee7041c6e08b6c7360f7d0c12b3eb7d043b4bece8b20ef3a"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 218,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-train-0159-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "36f094574dad433f7a3556d2fa24d97ea1643ba47b53f0b7cb89ae23ab547129"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 110,
+        "family": "disconnected",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0160-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "5a4baa7bdd9bc5cd06186e8e33de21b42b786dfc378dabd4569895d016125f14"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 274,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-train-0161-disconnected",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "3614c0eb51b6c634d0e1ea58c0c9f2098437592930d6fadae73f6cc18c8bd484"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 149,
+        "family": "disconnected",
+        "num_nodes": 15,
+        "slot_id": "phase1a-train-0162-disconnected",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "5fb0715cf64c6880b15821cb1f3afcacab3c5bc90e768b5e15a6c18305d57795"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 166,
+        "family": "disconnected",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0163-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "4815502075863994a1ba14bf0c64288d9cbe07b3d6b10b0119c625df4e685586"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 324,
+        "family": "disconnected",
+        "num_nodes": 22,
+        "slot_id": "phase1a-train-0164-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "2243003fdfa192450959a5f9882a8b4614943825bb578191c2008050ebbd30cd"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 280,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-train-0165-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "7a99835664305a32f129ccb4fd0e0c1dae49e2fcccde3a397f82b5097566b8f9"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 258,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-train-0166-disconnected",
+        "source": 10,
+        "split": "train",
+        "structure_sha256": "a407dc1aa91407e141aed191c154e06c7345916d7a6f23c69f7b4eeb8ed82220"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 236,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-train-0167-disconnected",
+        "source": 9,
+        "split": "train",
+        "structure_sha256": "d0a9f7c3292d6e404b32ddda180aea09611dda3696303a01ee0f793d7a0bc80e"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 278,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-train-0168-disconnected",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "5f3be79275a790cb9c0a6c4bddd043ec12af11c70fadaf486c812be7d7da1ea9"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 190,
+        "family": "disconnected",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0169-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "1b66ee802ad10a275b7eaa19a4ba7322569f8edf4ff5baf049bf1ab7fc19939a"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 257,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-train-0170-disconnected",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "92428ef381009e39f5c6b9da8fe0953e984b4089ac487b25db583daf020ea191"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 169,
+        "family": "disconnected",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0171-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "527026662159f02229bde2d214afcd13ecf0c2bd0bc1eef57ef2897cf8a0577b"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 139,
+        "family": "disconnected",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0172-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "dc050681fde30c83ee708257a59461e0eef51996adec301ecf19e8ade0611b40"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 137,
+        "family": "disconnected",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0173-disconnected",
+        "source": 7,
+        "split": "train",
+        "structure_sha256": "d7570348f32e8d0e1dbb2f0ba706e35aefe08b1bb8f5683910a3d9eed086d5ef"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 243,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-train-0174-disconnected",
+        "source": 11,
+        "split": "train",
+        "structure_sha256": "25c8fe8f6d0d45682b70d540190315f372939e9a069de20b806a097b9da486a3"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 195,
+        "family": "disconnected",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0175-disconnected",
+        "source": 8,
+        "split": "train",
+        "structure_sha256": "52a77ff717a2453c01caae4299174e5491ab3da1b22783324cebe1bcccb43fac"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 155,
+        "family": "disconnected",
+        "num_nodes": 15,
+        "slot_id": "phase1a-train-0176-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "7c046ddba9fd970c60aca656c339b6d371bee261abbcc19900137dbfd46df3be"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 180,
+        "family": "disconnected",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0177-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "d556a30428791b965bf38ee33e7c78b016b80b1721a042e8bc076722fedc95e2"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 122,
+        "family": "disconnected",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0178-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "28c7766bfe4bd195f16f55540c0856ffe5a72a0cd0e11ce4826612d062c73088"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 310,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-train-0179-disconnected",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "9f922485e66f033d75c1440b807b47c7e0cfd454554b6526b6a54bcec89571fe"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 246,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-train-0180-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "4274f69208142ecfb3857abe3346f311d3b5e7adcc36852fa5f3cbad9a3005b1"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 191,
+        "family": "disconnected",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0181-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "1f770c8a34780c5e5cce2ecd967beb0f46314b78b8519622965d6085d43ad30d"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 108,
+        "family": "disconnected",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0182-disconnected",
+        "source": 5,
+        "split": "train",
+        "structure_sha256": "5876fc0fc87f9cbaa7af8986eeec802dbfc869fb01974377c3242ca2f7ec5ac5"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 296,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-train-0183-disconnected",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "11b45f6b8919f819a7ea32ab00dfb5a29404019ff96a219986eccbf34e6293da"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 133,
+        "family": "isolated",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0184-isolated",
+        "source": 6,
+        "split": "train",
+        "structure_sha256": "833a9a5c7f467825d88e522ce360bd6ba70672c27e9cfb534c416a7a41fbf6ea"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 69,
+        "family": "isolated",
+        "num_nodes": 11,
+        "slot_id": "phase1a-train-0185-isolated",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "2262679e6d0b9a40940566d3e80d9db2c0fdcb055213f470dd85c469e7785171"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 213,
+        "family": "isolated",
+        "num_nodes": 18,
+        "slot_id": "phase1a-train-0186-isolated",
+        "source": 8,
+        "split": "train",
+        "structure_sha256": "20dacd6a34a0ab3a23b2a5760d0a466ad658a2dbb7a51798ace69ff95efe5395"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 40,
+        "family": "isolated",
+        "num_nodes": 9,
+        "slot_id": "phase1a-train-0187-isolated",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "2a96fa6d7a4a2af4ead6da4209b6a2cac4ed2cfdeb8668e345115f035b41049f"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 85,
+        "family": "isolated",
+        "num_nodes": 12,
+        "slot_id": "phase1a-train-0188-isolated",
+        "source": 5,
+        "split": "train",
+        "structure_sha256": "23c505b0d970b56673c3b3481cd883233b73f2b7d3f299e43035b17503527b2a"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 28,
+        "family": "isolated",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0189-isolated",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "3bd0502194ba68ee6296d405c46df0b0fcee6978dafd1fed084746969c7769da"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 177,
+        "family": "isolated",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0190-isolated",
+        "source": 7,
+        "split": "train",
+        "structure_sha256": "b8495f2d3231b99648facc72d15c6140288a1e8c9bf24342219cf39e9ad8bbe2"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 117,
+        "family": "isolated",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0191-isolated",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "c5b959e00eea659fed43eda47178caf1ae6c7484b7b36b7214b73a1351974dc9"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 112,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0192-tie",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "98ff7b2decb06081784d3273ff5ed97f2e8ffa55a16b9eac952111a7cb31c8cb"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 160,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-train-0193-tie",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "d73420daddb70a1776587f22d162f714c70b3fa9a9f128abec254a9633d555bd"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 183,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0194-tie",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "e971e8fd422115fcd0056fa07631a1c36478abdd60f1c5e95d62887e5deb7cd8"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 135,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0195-tie",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "968e4a7d85a755ab7ad4aa16d3b7b0639191608c7dd45574910c29d9c4b57826"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 176,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0196-tie",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "b69cd2e46a0637860f102dcd3de7078477b09c53a5c51a385115a28f27611d20"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 161,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-train-0197-tie",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "e4da84751958e586b03f0f2828374c92aea56291f6e57a5f520accf560c90410"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 130,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0198-tie",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "6db629b1f862e57fbfe5475cc85b73422395d51cf6504031f5f95bf7a2644814"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 200,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0199-tie",
+        "source": 6,
+        "split": "train",
+        "structure_sha256": "870b7c4ca5408f23a04909dfcd25f519d405d557249038140663167829823f2b"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 207,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0200-tie",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "b50a1d44dd98e613e82c5557d35192d104e75950a0265ce692994216d27fd285"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 105,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0201-tie",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "481a41ae38a9f44a60d6f4bfea79fc67281cf36b2644ac3c239423a46853e501"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 178,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0202-tie",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "bc06aa7ded9dbbab50d84b7c78d77c0ab3e9e2b694f9a6e6fbae200af4d9996b"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 170,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0203-tie",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "724c25570839c6335aecb335fbcf234d34793b67dd77cf4ad4b81a96cfee8d27"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 106,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0204-tie",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "4b1dddc332b0ec301699743668e658391073ceb1bfc0f33221e3947537f64ce7"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 104,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0205-tie",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "395a8ca5e46b393e33b5bc409d107622486e47773bfafa71606eb3b71fa7e8d8"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 138,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0206-tie",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "da180db978958b5fb9d417dc43fb852281778f73ff50b87c8a37f5bfb2bf8604"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 197,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0207-tie",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "6e34f3032605508dfe5734bac345d51134244aac4dc7a2363b09204cabab084d"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 102,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0208-tie",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "20d5a64553b3077b2433518bea05d1462458c2b02395b5a8875c7fe10c1441fa"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 168,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0209-tie",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "5001b7bb292ca165ce9162697d60ac62298da4fc654ab32e14d6160eeacd4df6"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 198,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0210-tie",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "7422bb270f888c10508ffa253375f61b63cde47e5af413f10c7e238d168b6bf0"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 118,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-train-0211-tie",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "e4bfca404906f4bdbe70452c99eeb77ea4056dc7d4e428d66e902968b38b3b62"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 203,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-train-0212-tie",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "9ac665f3c2c411065ffc6b213078a25ac66a12e86c830f57bd00e06deb23a015"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 174,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0213-tie",
+        "source": 6,
+        "split": "train",
+        "structure_sha256": "a4941de701c94640f2d10009278b7de50c80d6f7967425913d9b88b88a77eff0"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 150,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-train-0214-tie",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "640914e748153f10c97bf4549672b378206badbd2fcfd0e217e179a61731a4e2"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 124,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-train-0215-tie",
+        "source": 7,
+        "split": "train",
+        "structure_sha256": "2dc88ae5f7c1acc7c1261243091fdb91652be8d3f6782b460592f75271630a19"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 147,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-train-0216-tie",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "53fa1b4d5f7851f58dd3d7ec54b8311d99277bb8eaf1a04931d2679afae417b4"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 171,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-train-0217-tie",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "749d10a83aae97631bb1bf2a9104f4b05284ac66e10f75d0178b9fc2d81fdf54"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 1024,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-train-0218-directed_dag",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "e841b6f4ba617e9f2cd2dca71bdfc261c1122e566516d82ff4f67d54505736f3"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 691,
+        "family": "directed_dag",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0219-directed_dag",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "9d97cf3f4a36756c0d141b913fbb322aef4f0f47d5574e239cd33b7fdaeacdde"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 687,
+        "family": "directed_dag",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0220-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "07e5d7f4975d17ea97f6672ec9f7996a0c9c3583eec1ed6242b3ab7264632a1b"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 690,
+        "family": "directed_dag",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0221-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "90881faf43070e7da86a257e95630f851d6f01e100161b2ddd6f14add4a779ab"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 1030,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-train-0222-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "46af424d63428c710e9f39c0be8fa2fe0626aa21c78d7711bd31157c79439832"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 692,
+        "family": "directed_dag",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0223-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "c1ce46913dcd5a7d1391f10d94d1d1826bd3042177a838362954c590eb78c11f"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 1031,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-train-0224-directed_dag",
+        "source": 15,
+        "split": "train",
+        "structure_sha256": "703243dbd85423403a9ee2e5e898f6a97df32d46db178df74c84d4595feb0463"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 1013,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-train-0225-directed_dag",
+        "source": 5,
+        "split": "train",
+        "structure_sha256": "18e86cba0a18b877b7ec9a3062a372aea2a0aa9ee3ada726711dd34f121427d0"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 1021,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-train-0226-directed_dag",
+        "source": 3,
+        "split": "train",
+        "structure_sha256": "863327fd9d66d53a0dc31cfd88fe0e951e0da6f965e688630003c14b172fa898"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 1035,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-train-0227-directed_dag",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "89bd6b6e338916acf4cfd06fc28c8fcf7b3922aa2eec45a722dc72ce939934fa"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 1020,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-train-0228-directed_dag",
+        "source": 7,
+        "split": "train",
+        "structure_sha256": "80ac8d42d96749c6a17f410b4092a27062cacc61224a4f32d9b341a98dc7643b"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 1005,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-train-0229-directed_dag",
+        "source": 2,
+        "split": "train",
+        "structure_sha256": "89aaa4320c90c1305120430b2ffc30f0e8fa63d4984ca7cffa84d8c3a85f7043"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 693,
+        "family": "directed_dag",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0230-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "c86afb92433d523f7b829eaa7792b81c0351be4b5890acae44da49add85c8c17"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 1041,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-train-0231-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "fc229e0e50bc0938c26769b8fb433c03f4e89fa2c280adec0db7c7cc8af434e3"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 1004,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-train-0232-directed_dag",
+        "source": 4,
+        "split": "train",
+        "structure_sha256": "87c6dee38052aeadc8448c678a3d3429660ea8006957304a3244f892700784ff"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 1001,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-train-0233-directed_dag",
+        "source": 5,
+        "split": "train",
+        "structure_sha256": "59dcdd59257582ad614a235d3a4018a45d017bb14b09423191c02a2e796081b4"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 694,
+        "family": "directed_dag",
+        "num_nodes": 9,
+        "slot_id": "phase1a-train-0234-directed_dag",
+        "source": 5,
+        "split": "train",
+        "structure_sha256": "1a9323fbd8a331fcc57da52a296bb6f8f00d87215953b6c2ac08fecc0cd43644"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 1006,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-train-0235-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "9a3d698c73c4ead3ff58aefd790000d87ffb5701e55ed8f2e304b7bba528c8e2"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 1033,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-train-0236-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "7e2f510c78b0fe66a82572e868feacc9b72e732e1bec3fb6b47f52950c708208"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 689,
+        "family": "directed_dag",
+        "num_nodes": 8,
+        "slot_id": "phase1a-train-0237-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "6eec976cea9736584cff3eb2268c62a5050f88bf2dbb85ff642b0d8cc9447b94"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 1010,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-train-0238-directed_dag",
+        "source": 1,
+        "split": "train",
+        "structure_sha256": "04663fece1886f64d5cfaf4cc68a39aa0d48d86d6f94f9d945f2220ddcc439cb"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 1015,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-train-0239-directed_dag",
+        "source": 0,
+        "split": "train",
+        "structure_sha256": "438a2ff76f06739f5f1863da26d7198f290a27652d1814301787d32e9dce5b10"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 184,
+        "family": "path",
+        "num_nodes": 16,
+        "slot_id": "phase1a-validation_iid-0000-path",
+        "source": 7,
+        "split": "validation_iid",
+        "structure_sha256": "e9cabb14f66ae69270cbff872c71c0e28a81a3305f1ab3ae915c5b35dce7690e"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 71,
+        "family": "path",
+        "num_nodes": 11,
+        "slot_id": "phase1a-validation_iid-0001-path",
+        "source": 5,
+        "split": "validation_iid",
+        "structure_sha256": "2f3a3261ad0eb698e872ee00a6533351baa621d920eccd66db8b14b9f51a664a"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 146,
+        "family": "cycle",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0002-cycle",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "4e8ad9329c0ca4c5e781772fe7a2b978864350402dcd5da61e9ce5261b984922"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 113,
+        "family": "cycle",
+        "num_nodes": 13,
+        "slot_id": "phase1a-validation_iid-0003-cycle",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "abc9d01ccd22fc7cc17eefd9fb91aa1d547f60fc916e3b2f62f56591aff4d1e6"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 159,
+        "family": "grid",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0024-grid",
+        "source": 7,
+        "split": "validation_iid",
+        "structure_sha256": "d65831ebfec3899f2c323d7ef8356aeb7324d2fb1ac2dbb1901d47e7dfd058d0"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 641,
+        "family": "grid",
+        "num_nodes": 32,
+        "slot_id": "phase1a-validation_iid-0025-grid",
+        "source": 11,
+        "split": "validation_iid",
+        "structure_sha256": "26af04af8deba3360e9c4b87d6841c816aa337e35538f04c5a98a17d9dd237ea"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 82,
+        "family": "grid",
+        "num_nodes": 12,
+        "slot_id": "phase1a-validation_iid-0026-grid",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "1237ff7226d67448057b190a827f40c645df2fbcb7f4d16178bd37f5fb11a9d6"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 387,
+        "family": "grid",
+        "num_nodes": 24,
+        "slot_id": "phase1a-validation_iid-0027-grid",
+        "source": 8,
+        "split": "validation_iid",
+        "structure_sha256": "25d2e6ac3e4f9e06c0865c9f2c9a8d0a5ca36a398b7474ca6497fd384c55855a"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 121,
+        "family": "grid",
+        "num_nodes": 14,
+        "slot_id": "phase1a-validation_iid-0028-grid",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "0acb06df44df03f61d0d52dbc36f9bcb7a2341478a3f548df24617d3084aaf73"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 224,
+        "family": "grid",
+        "num_nodes": 18,
+        "slot_id": "phase1a-validation_iid-0029-grid",
+        "source": 1,
+        "split": "validation_iid",
+        "structure_sha256": "6eafbdea679bd07c7225b0f3d4ca11e2ffdf8f34971c2295a2eca416ffd05e36"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 206,
+        "family": "disconnected",
+        "num_nodes": 17,
+        "slot_id": "phase1a-validation_iid-0076-disconnected",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "ae3e644bc4f58c262d5772022073c3b1d6989f0e03a4aacb9ce20448cfddf63b"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 164,
+        "family": "disconnected",
+        "num_nodes": 16,
+        "slot_id": "phase1a-validation_iid-0077-disconnected",
+        "source": 1,
+        "split": "validation_iid",
+        "structure_sha256": "192984a79b6e1b2589720cc3a8f078195b832d4c9845b9f898076f0ebee6b9a2"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 157,
+        "family": "disconnected",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0078-disconnected",
+        "source": 7,
+        "split": "validation_iid",
+        "structure_sha256": "a8c1bf57abad45ad721b8d7a2bdb81eff15adf2158536fcb4d3ce4e5893012cb"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 306,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-validation_iid-0079-disconnected",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "68b26371028b5f92adae35a4de76ec31e798c420364fba7e5193eb91c40a42db"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 319,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-validation_iid-0080-disconnected",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "ddc86bf235717397a749fdb980a64ae2c0578fa426c3db159e3d2a48089b67c1"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 221,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-validation_iid-0081-disconnected",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "44d0b213d249788487918596f6f5e8e28a457e8dc66a9a061ecd70d2ed1a47cc"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 247,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-validation_iid-0082-disconnected",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "4b7d5a1307a160ee0ef5d780f8c4cb4ff24a341da85bc8e494a2d4fd230373b1"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 231,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-validation_iid-0083-disconnected",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "a9343640cefbffec20898b98ca72383525de1287a0e4d641bd52b1b7ee2e4ede"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 100,
+        "family": "disconnected",
+        "num_nodes": 12,
+        "slot_id": "phase1a-validation_iid-0084-disconnected",
+        "source": 6,
+        "split": "validation_iid",
+        "structure_sha256": "f726a23c0a634d3194cf6ecd8374646ab093e8329ba7c133437f4fc247fc911d"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 125,
+        "family": "disconnected",
+        "num_nodes": 14,
+        "slot_id": "phase1a-validation_iid-0085-disconnected",
+        "source": 7,
+        "split": "validation_iid",
+        "structure_sha256": "33684728e9d25f4640acbab423cac990c3cdef828071aca5632c52db9e556487"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 158,
+        "family": "disconnected",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0086-disconnected",
+        "source": 7,
+        "split": "validation_iid",
+        "structure_sha256": "bca5a1aca1a209471df661ef71f9049ae36598018a1a8d87569eb517fe2804c4"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 205,
+        "family": "disconnected",
+        "num_nodes": 17,
+        "slot_id": "phase1a-validation_iid-0087-disconnected",
+        "source": 8,
+        "split": "validation_iid",
+        "structure_sha256": "a99930ce6fc312483a51afd9e34554732a1784aed809fd20a3cd1b9e9483253b"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 182,
+        "family": "disconnected",
+        "num_nodes": 16,
+        "slot_id": "phase1a-validation_iid-0088-disconnected",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "df61f28234c36b3b78a3698f8387833edc5676fc5649110c0bafa3eefe0e9c7c"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 219,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-validation_iid-0089-disconnected",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "438a21bf00ba7b3d0f30a646a3e4070ad086c26a79ab3ec1426cf14f74385826"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 181,
+        "family": "disconnected",
+        "num_nodes": 16,
+        "slot_id": "phase1a-validation_iid-0090-disconnected",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "d571168783be5afeff86ebe6bc2a90550173ea0f616944b1e6486e01a5349a2b"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 111,
+        "family": "disconnected",
+        "num_nodes": 13,
+        "slot_id": "phase1a-validation_iid-0091-disconnected",
+        "source": 1,
+        "split": "validation_iid",
+        "structure_sha256": "8c8bcac4e60aed8da7d3de346fedb25cec20d0047ac0657a3619ae4d8896567a"
+      },
+      {
+        "actual_depth": 5,
+        "class_id": 61,
+        "family": "isolated",
+        "num_nodes": 10,
+        "slot_id": "phase1a-validation_iid-0092-isolated",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "a3d9cbe18192a64b09fb3e3dc569d10a6bf0498f0caf692d6f8f04ad18a40ed2"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 143,
+        "family": "isolated",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0093-isolated",
+        "source": 6,
+        "split": "validation_iid",
+        "structure_sha256": "222da1836fc3edf848c35ed79e6ae319733f33c24449f564efc6bb54905e8a17"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 119,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-validation_iid-0094-tie",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "019db2ccc1eb7151006ab3b0f243e1cf613204970dc0e959a36e4d943a1739ba"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 202,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-validation_iid-0095-tie",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "9081f63648c6f504bdaa14074f1a55aa477d8124489ed4800f2ea274e2d5f5fa"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 204,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-validation_iid-0096-tie",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "a29cb03770c397631ed2c2c78f292ea6335d1fd68bb6e9208cc4f64cb70a8949"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 173,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-validation_iid-0097-tie",
+        "source": 4,
+        "split": "validation_iid",
+        "structure_sha256": "9e72b6df84139e85a81e86c2010bed6cf757558b45be3218c53d3a5f29f7dc34"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 162,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-validation_iid-0098-tie",
+        "source": 5,
+        "split": "validation_iid",
+        "structure_sha256": "0581e983f041f99fa09e8feef57e7a527fc97c617f9292a1a66582827bedb476"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 151,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0099-tie",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "6693a904d5089adace5b95f5133356cbcc8056c1ea8893043215a3a9d34c88f7"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 186,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-validation_iid-0100-tie",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "fd363e175aa35da8058c1cda31e2a3795857948af2eceff193b1a73012d58695"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 187,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-validation_iid-0101-tie",
+        "source": 5,
+        "split": "validation_iid",
+        "structure_sha256": "05ce50300e7e9ed63850ec451a3ccb8a486abdd2781d013f18f32efcb34db812"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 148,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0102-tie",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "583c672767e6b53b31b7b21e5877a87d6f205a765b0b547cd91129bf06e2d5aa"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 109,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-validation_iid-0103-tie",
+        "source": 6,
+        "split": "validation_iid",
+        "structure_sha256": "597dfe65bbaec40ed66293923cdf65c9e6209657e8405f43dec959aced0b8923"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 103,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-validation_iid-0104-tie",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "28d346d7fe2eff9be81052011fce6b5770b3588ebff16f1b193e62f27ce2de24"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 140,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-validation_iid-0105-tie",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "0bd6ebd6ae30318c2a8cbc54482f9343d6e03f7dda65d83d8fa85d417325f947"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 132,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-validation_iid-0106-tie",
+        "source": 2,
+        "split": "validation_iid",
+        "structure_sha256": "7ae7c57462f78e6cac9733e14438380535660d1f3fb7dfc01eb508fdbb81ca00"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 1019,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-validation_iid-0107-directed_dag",
+        "source": 10,
+        "split": "validation_iid",
+        "structure_sha256": "5e574e84e07e16768aca0b18325dde0663dac29f1ca3381139ee2c73ccb0533b"
+      },
+      {
+        "actual_depth": 4,
+        "class_id": 1032,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-validation_iid-0108-directed_dag",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "7a9591316f86e9bc0d478b7d6322c1e02c67976b511247d0de1cea19c4379e65"
+      },
+      {
+        "actual_depth": 6,
+        "class_id": 688,
+        "family": "directed_dag",
+        "num_nodes": 8,
+        "slot_id": "phase1a-validation_iid-0109-directed_dag",
+        "source": 1,
+        "split": "validation_iid",
+        "structure_sha256": "3ce4abca7d83dce6abadf3db227fcb8d499caa43a0658da3f7beeafaabd25e49"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 1002,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-validation_iid-0110-directed_dag",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "7a8572b5655216935aa5d2d8d81a44cd53e4cc5cf24f87dee279b53f6172f452"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 1023,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-validation_iid-0111-directed_dag",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "d04eec8b20031b19100c45e47570f79180d25e406812e13528984c0d48829c46"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 1025,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-validation_iid-0112-directed_dag",
+        "source": 4,
+        "split": "validation_iid",
+        "structure_sha256": "f343ff0223bb1b26747863f96018a5bfb5faacf6ced1e5b4e6846671f3914fd2"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 1000,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-validation_iid-0113-directed_dag",
+        "source": 4,
+        "split": "validation_iid",
+        "structure_sha256": "50c7a583de52ab4d9e746905a4ee0b243e90315075540b0b7682961be04b0931"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 1027,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-validation_iid-0114-directed_dag",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "00a99da22e04ac099c583cfa05a4c408137a50957185e96e96f54ed52fb28b58"
+      },
+      {
+        "actual_depth": 2,
+        "class_id": 1017,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-validation_iid-0115-directed_dag",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "51df16b0a9f88c729c798abec7272fd4059dfc46f5cbc0440a5b92a79863aafe"
+      },
+      {
+        "actual_depth": 3,
+        "class_id": 1037,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-validation_iid-0116-directed_dag",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "a9f6785e4b680e51c9c61a3d3df7d12568aea104d3ce7645ca990174c1e14515"
+      },
+      {
+        "actual_depth": 1,
+        "class_id": 1029,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-validation_iid-0117-directed_dag",
+        "source": 0,
+        "split": "validation_iid",
+        "structure_sha256": "0131ff943b6cbb16fd5941b7d3e7f7b8fdf0eb5c07990b134499a6c635313a8d"
+      },
+      {
+        "actual_depth": 7,
+        "class_id": 1016,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-validation_iid-0118-directed_dag",
+        "source": 3,
+        "split": "validation_iid",
+        "structure_sha256": "486503db377aaf3144567581aeffc1ada4426995a38478d7f60a5706975f7e4d"
+      },
+      {
+        "actual_depth": 8,
+        "class_id": 1036,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-validation_iid-0119-directed_dag",
+        "source": 1,
+        "split": "validation_iid",
+        "structure_sha256": "8c30c0ff17378149cf719e227b5d189b051b0792e96f6594b148c7baac409481"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 127,
+        "family": "path",
+        "num_nodes": 14,
+        "slot_id": "phase1a-development_diagnostic-0000-path",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "37c4467cf17d0d99553170e242eece42123d596bdfe8002aa3c39b1ad92fe04a"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 263,
+        "family": "path",
+        "num_nodes": 19,
+        "slot_id": "phase1a-development_diagnostic-0001-path",
+        "source": 8,
+        "split": "development_diagnostic",
+        "structure_sha256": "ee101fa3bc98ed88edb7640fd13035545b2209f4b34be7a4e508e24cd9eb9717"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 295,
+        "family": "path",
+        "num_nodes": 21,
+        "slot_id": "phase1a-development_diagnostic-0002-path",
+        "source": 9,
+        "split": "development_diagnostic",
+        "structure_sha256": "0e7e750211859c3d68ba1d2bdecc7af1673568a699c5dc7a2cf2e935076c54ed"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 156,
+        "family": "path",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0003-path",
+        "source": 2,
+        "split": "development_diagnostic",
+        "structure_sha256": "a4080eb01aebdf3f9567d1354f3822da62cd6c861526054ddf74337c185892aa"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 210,
+        "family": "path",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0004-path",
+        "source": 3,
+        "split": "development_diagnostic",
+        "structure_sha256": "fbf9191f603a59c9e209455215a263994111e0e3f978b8b9754cb1fbfae05481"
+      },
+      {
+        "actual_depth": 14,
+        "class_id": 211,
+        "family": "path",
+        "num_nodes": 18,
+        "slot_id": "phase1a-development_diagnostic-0005-path",
+        "source": 3,
+        "split": "development_diagnostic",
+        "structure_sha256": "16b043737771d6433ae63d7ec75ccea28c40e842790adba1ef5369a8ce56b18c"
+      },
+      {
+        "actual_depth": 15,
+        "class_id": 328,
+        "family": "path",
+        "num_nodes": 22,
+        "slot_id": "phase1a-development_diagnostic-0006-path",
+        "source": 6,
+        "split": "development_diagnostic",
+        "structure_sha256": "3795159c2c5928bf519ac73121bf6c9b574200c0cabb178215f4a11529ef8131"
+      },
+      {
+        "actual_depth": 16,
+        "class_id": 284,
+        "family": "path",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0007-path",
+        "source": 3,
+        "split": "development_diagnostic",
+        "structure_sha256": "8e5ba511ab548f1e82f8bf2b92ccec337d62521edf98bea97d15988223b2a702"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 358,
+        "family": "cycle",
+        "num_nodes": 23,
+        "slot_id": "phase1a-development_diagnostic-0008-cycle",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "3fc323ab5d5ddd9d98d6785239e0844e1f4494f8a418a0aee537a583d7525438"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 215,
+        "family": "cycle",
+        "num_nodes": 18,
+        "slot_id": "phase1a-development_diagnostic-0009-cycle",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "29783a59f74a0f7d8b93a320f7d74bcb9d15369a8ec3a5fb70872d6ae7e7d795"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 240,
+        "family": "cycle",
+        "num_nodes": 19,
+        "slot_id": "phase1a-development_diagnostic-0010-cycle",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "0a9df446ec6e444ace2a85b2e9e44b8d3ecf335b0a458fd93219eb9d51b46569"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 314,
+        "family": "cycle",
+        "num_nodes": 21,
+        "slot_id": "phase1a-development_diagnostic-0011-cycle",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "b7e062fecada9e81d3f22eb607ccde36ef77cd97e66f878eb2c2202d962215d9"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 349,
+        "family": "cycle",
+        "num_nodes": 22,
+        "slot_id": "phase1a-development_diagnostic-0012-cycle",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "f59327a4b84e7dc322de3162acb4c57327d54b3e85c3df734957920401bdbe35"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 276,
+        "family": "cycle",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0013-cycle",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "3f3f0d0b95850cd6aea26c32243436de4c0b7874e2f221ad61d81fac39d8879a"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 407,
+        "family": "grid",
+        "num_nodes": 24,
+        "slot_id": "phase1a-development_diagnostic-0038-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "e108e7d1d18f784d84f1c130d366cf9c2aaddfab41461fcebca41d6394d61606"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 270,
+        "family": "grid",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0039-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "2e8add3769b6bb2f47c0b844f9ce40e2851e229ef7851ca09fa94f381076642a"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 350,
+        "family": "grid",
+        "num_nodes": 22,
+        "slot_id": "phase1a-development_diagnostic-0040-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "f5e6171f65f2b033df7fc07acd5bff1c603f65428bb74e71ad8fd8120c6578b2"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 398,
+        "family": "grid",
+        "num_nodes": 24,
+        "slot_id": "phase1a-development_diagnostic-0041-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "9e016fbd2c86183e229f9f29ed001af1a9744e41c8d5322efbfec42712f8c0b3"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 464,
+        "family": "grid",
+        "num_nodes": 26,
+        "slot_id": "phase1a-development_diagnostic-0042-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "ca211dfd70f6f4e5bfcf451c9483c0e39347ee81bb06c8fce652e0ed93b8d685"
+      },
+      {
+        "actual_depth": 14,
+        "class_id": 506,
+        "family": "grid",
+        "num_nodes": 28,
+        "slot_id": "phase1a-development_diagnostic-0043-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "1836a760cc8312a17933ed4dd77f80fad6481327ca8ca586ca998b8ce5427feb"
+      },
+      {
+        "actual_depth": 15,
+        "class_id": 571,
+        "family": "grid",
+        "num_nodes": 30,
+        "slot_id": "phase1a-development_diagnostic-0044-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "0b880965a05c7a843ffb5416ef193b607c2bace012fa68262f85a3f011c603ba"
+      },
+      {
+        "actual_depth": 16,
+        "class_id": 659,
+        "family": "grid",
+        "num_nodes": 32,
+        "slot_id": "phase1a-development_diagnostic-0045-grid",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "9ccbc20c57979e19bddff82da40fae6c4d7f9b8dca2e560a22e1f5f969e55054"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 217,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-development_diagnostic-0046-disconnected",
+        "source": 7,
+        "split": "development_diagnostic",
+        "structure_sha256": "2d3b54f71d3ccc615dcf4bb9814e04b97cb213798d699a92263676f721e713e3"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 311,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-development_diagnostic-0047-disconnected",
+        "source": 10,
+        "split": "development_diagnostic",
+        "structure_sha256": "a1bc2a9d6cd870712446a78b1812409b10c9ab83ea725c31a2751942f3e0ccfe"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 226,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-development_diagnostic-0048-disconnected",
+        "source": 8,
+        "split": "development_diagnostic",
+        "structure_sha256": "830b49a49d48ca254a1f5c80003852551cfd19bee408c4c06b7b0cbe6d142e9d"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 116,
+        "family": "disconnected",
+        "num_nodes": 13,
+        "slot_id": "phase1a-development_diagnostic-0049-disconnected",
+        "source": 3,
+        "split": "development_diagnostic",
+        "structure_sha256": "be4d8840ef829dde47d2e42ed362b07b2fc26e6d489230e04bb4ff293a3f2701"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 275,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0050-disconnected",
+        "source": 8,
+        "split": "development_diagnostic",
+        "structure_sha256": "399376556fc8d61e09f96a65987c3d21f312e2cc3c909415840f961b2ffb7a5c"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 273,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0051-disconnected",
+        "source": 7,
+        "split": "development_diagnostic",
+        "structure_sha256": "34c334d7294d69caffde7cce202bf0ec54cc621b930b93ae9ba65f4ad5486643"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 294,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-development_diagnostic-0052-disconnected",
+        "source": 7,
+        "split": "development_diagnostic",
+        "structure_sha256": "0daf0478eead4825b2b1dd96faf2f7f9bfd7439e61fc05a29c37f5e58ff36b31"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 212,
+        "family": "disconnected",
+        "num_nodes": 18,
+        "slot_id": "phase1a-development_diagnostic-0053-disconnected",
+        "source": 6,
+        "split": "development_diagnostic",
+        "structure_sha256": "19dbc952cc705bb4ca544cc9aa95f7f587e94893dc9dfe82db397d7f4f2bb432"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 199,
+        "family": "disconnected",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0054-disconnected",
+        "source": 3,
+        "split": "development_diagnostic",
+        "structure_sha256": "7a2ac6a4706d8a6172a3757ef2d6bc6daef217a1fe3142392a1619878b7d3bdd"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 154,
+        "family": "disconnected",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0055-disconnected",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "740fc0e3c2816b94ac19b492c6933ebcbcc38876b6d65c68f6286807a849aee6"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 327,
+        "family": "disconnected",
+        "num_nodes": 22,
+        "slot_id": "phase1a-development_diagnostic-0056-disconnected",
+        "source": 12,
+        "split": "development_diagnostic",
+        "structure_sha256": "357227a04a64c29fd047ab8447715805bbdefba0f4f6e2f8c84f6fe3bddd98ba"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 252,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-development_diagnostic-0057-disconnected",
+        "source": 8,
+        "split": "development_diagnostic",
+        "structure_sha256": "7a5253391d9fb769f7a6e0f9517105f40a627106521539c0ae6106232db1fda5"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 315,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-development_diagnostic-0058-disconnected",
+        "source": 9,
+        "split": "development_diagnostic",
+        "structure_sha256": "bac9d251b874281ce2e924636b71e25089ef68399114fa09ca93841534e08cae"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 194,
+        "family": "disconnected",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0059-disconnected",
+        "source": 6,
+        "split": "development_diagnostic",
+        "structure_sha256": "2a2dbbba4f1bf33f97a19329597afe9aea003f7d48007b8c5b7b3db9b7c5f792"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 277,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0060-disconnected",
+        "source": 7,
+        "split": "development_diagnostic",
+        "structure_sha256": "55b85d94e3c49b1a44b660590ec2b5c8f3e3189de81947935b44a93057b430b2"
+      },
+      {
+        "actual_depth": 14,
+        "class_id": 312,
+        "family": "disconnected",
+        "num_nodes": 21,
+        "slot_id": "phase1a-development_diagnostic-0061-disconnected",
+        "source": 6,
+        "split": "development_diagnostic",
+        "structure_sha256": "a807da4da69f2681a924d5de99492d1f5e2d8da243de0a79c5804c7b13ac209d"
+      },
+      {
+        "actual_depth": 15,
+        "class_id": 271,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0062-disconnected",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "30b9fc1c43ab70982a9a6fa4d3e4d828ec313198d89c09a223ee6360befd39b9"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 283,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0063-disconnected",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "8c5657f510f7964367b69c2743f4386a17a2d6203b0473b069fe91b31e8582c6"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 262,
+        "family": "disconnected",
+        "num_nodes": 19,
+        "slot_id": "phase1a-development_diagnostic-0064-disconnected",
+        "source": 9,
+        "split": "development_diagnostic",
+        "structure_sha256": "eda0d0968d5af0ce8f8882ae486a8bfd1fb2914a2b715d7711a28c0a64b53388"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 144,
+        "family": "disconnected",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0065-disconnected",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "2755b25e14efa526261f48eb00b768fe94e872b54f958e00becd184aabfda2cb"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 123,
+        "family": "disconnected",
+        "num_nodes": 14,
+        "slot_id": "phase1a-development_diagnostic-0066-disconnected",
+        "source": 3,
+        "split": "development_diagnostic",
+        "structure_sha256": "2a691ce214528909bfb8f74a5cc223e95b6d954d0c544bb359f42143b124bbbe"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 272,
+        "family": "disconnected",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0067-disconnected",
+        "source": 7,
+        "split": "development_diagnostic",
+        "structure_sha256": "346e0ca54b7522dff1f3e5f4984660198c0b1b7ae8f63907d807843098674f17"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 249,
+        "family": "isolated",
+        "num_nodes": 19,
+        "slot_id": "phase1a-development_diagnostic-0068-isolated",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "55fdcd50447b1f3a34fae5161bb3f8cd4fb11a7bf83b8023ac5f6bd6537f71f2"
+      },
+      {
+        "actual_depth": 14,
+        "class_id": 286,
+        "family": "isolated",
+        "num_nodes": 20,
+        "slot_id": "phase1a-development_diagnostic-0069-isolated",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "8ed491b600c60fe7cedc170ec0dab9b468d628fc2bf6a79eefbbbf7bf7f7ee6b"
+      },
+      {
+        "actual_depth": 15,
+        "class_id": 339,
+        "family": "isolated",
+        "num_nodes": 22,
+        "slot_id": "phase1a-development_diagnostic-0070-isolated",
+        "source": 5,
+        "split": "development_diagnostic",
+        "structure_sha256": "7e53762aefcc11b4b76d3c70428f547436730ef6a5d010496417a38f3ec6412f"
+      },
+      {
+        "actual_depth": 16,
+        "class_id": 390,
+        "family": "isolated",
+        "num_nodes": 24,
+        "slot_id": "phase1a-development_diagnostic-0071-isolated",
+        "source": 6,
+        "split": "development_diagnostic",
+        "structure_sha256": "5b74d534f3a0752a98223eaea5e83e5e929f8cf37884ad88e26f897b0e65f833"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 302,
+        "family": "isolated",
+        "num_nodes": 21,
+        "slot_id": "phase1a-development_diagnostic-0072-isolated",
+        "source": 9,
+        "split": "development_diagnostic",
+        "structure_sha256": "5352267268174c19229f8e52f9157f2d76bf960cc1ca269462480ba4f81548fa"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 196,
+        "family": "isolated",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0073-isolated",
+        "source": 5,
+        "split": "development_diagnostic",
+        "structure_sha256": "67ceb34fbd644c81d77f9dda3b70a1ccb9cd21cab18dbc7fe728b881584ee77b"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 360,
+        "family": "isolated",
+        "num_nodes": 23,
+        "slot_id": "phase1a-development_diagnostic-0074-isolated",
+        "source": 10,
+        "split": "development_diagnostic",
+        "structure_sha256": "6d89d435be5011c23a9a1fd06168002c026a250e5dcf505ca54b0878f5053997"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 429,
+        "family": "isolated",
+        "num_nodes": 25,
+        "slot_id": "phase1a-development_diagnostic-0075-isolated",
+        "source": 11,
+        "split": "development_diagnostic",
+        "structure_sha256": "7fc0c7bf265a53b6eaf43151a17ffee6e6924ec9fddd29f35c91abc84a615413"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 107,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-development_diagnostic-0076-tie",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "4d3ecffff8765ec770c84c9b6c899cd45cf6ad72f1b0824f370054ce44c93612"
+      },
+      {
+        "actual_depth": 14,
+        "class_id": 192,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0077-tie",
+        "source": 1,
+        "split": "development_diagnostic",
+        "structure_sha256": "20acd26095c0b1d95793ebd1ed6f7bde9da3c9b628792a857fcce9048c3a7894"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 163,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-development_diagnostic-0078-tie",
+        "source": 8,
+        "split": "development_diagnostic",
+        "structure_sha256": "167be87a33dcfc6bd66e192ad0f25282752fee5021c0156bc0a9d751bd795ae5"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 153,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0079-tie",
+        "source": 11,
+        "split": "development_diagnostic",
+        "structure_sha256": "6febaa915be8dc22e64bee1e72089947c8cbe92c801d69a783bce378bb078777"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 209,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0080-tie",
+        "source": 5,
+        "split": "development_diagnostic",
+        "structure_sha256": "f883e9d9e21891068c50affc492d7b5ad396af24640d910aa441ad45ce68cd22"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 145,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0081-tie",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "391a1efadc43739c57e67cd49da7208c2d957eeace772773cb908ed266c49e4f"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 134,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-development_diagnostic-0082-tie",
+        "source": 9,
+        "split": "development_diagnostic",
+        "structure_sha256": "8df88a01b6aae41fbe736a1d4aa9fb24cc146e131bd123cbba97a59cbe53b885"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 101,
+        "family": "tie",
+        "num_nodes": 13,
+        "slot_id": "phase1a-development_diagnostic-0083-tie",
+        "source": 8,
+        "split": "development_diagnostic",
+        "structure_sha256": "1db4187bc56a9493696d9a8bd40105f372ac627d5f6dccada42192ad3dfb90f2"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 126,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-development_diagnostic-0084-tie",
+        "source": 11,
+        "split": "development_diagnostic",
+        "structure_sha256": "33fd443af39585e3ec8baa18e4dbee61c150c8d7e6dc48691f01c16a63cfc5e9"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 188,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0085-tie",
+        "source": 9,
+        "split": "development_diagnostic",
+        "structure_sha256": "0ac03c863fd69a1973ad4fe89fc1df3fc993693edf0463278d40c06b5188fc9c"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 189,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0086-tie",
+        "source": 10,
+        "split": "development_diagnostic",
+        "structure_sha256": "1a7822b044ecb3d36c4309648172ce821bd614be9593b99f2addf8512fdf677e"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 142,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0087-tie",
+        "source": 12,
+        "split": "development_diagnostic",
+        "structure_sha256": "1c72f2bb71d1f4c786b2bb2175b63d5dd4061158c726cef57771c4bd71c3d758"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 214,
+        "family": "tie",
+        "num_nodes": 18,
+        "slot_id": "phase1a-development_diagnostic-0088-tie",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "26fecb9dde56a1e1f05efad04ba4ca78e93771299fed80dd9d259a7f96e710bf"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 167,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-development_diagnostic-0089-tie",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "4c92c197620f6ec77ec82c470bddd3bff4ffd6297ea05e6fbf94848e1df1e0aa"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 131,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-development_diagnostic-0090-tie",
+        "source": 10,
+        "split": "development_diagnostic",
+        "structure_sha256": "70452b378fba723163ba53fa69ffb9eb13b34989ac10ffaaba8d37ef1a563bc9"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 152,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0091-tie",
+        "source": 1,
+        "split": "development_diagnostic",
+        "structure_sha256": "6cdfbbcd63f1014042156a48aedea57f16a99eef4837a8eeef0ca2cffdef9932"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 136,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-development_diagnostic-0092-tie",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "cf9482136cf4ef824534cdb8c7ca9b10089537cda899d85b08d4465bd4734b3d"
+      },
+      {
+        "actual_depth": 14,
+        "class_id": 201,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0093-tie",
+        "source": 13,
+        "split": "development_diagnostic",
+        "structure_sha256": "88d9363cf15ad51ee823f30e6a6556d01a0354a63be2c2bb6333e7e39375fcf3"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 128,
+        "family": "tie",
+        "num_nodes": 14,
+        "slot_id": "phase1a-development_diagnostic-0094-tie",
+        "source": 8,
+        "split": "development_diagnostic",
+        "structure_sha256": "58652ff8a6d1b8182004408e966a68e9608d0811dfc640fdfba0c2cb5a268270"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 208,
+        "family": "tie",
+        "num_nodes": 17,
+        "slot_id": "phase1a-development_diagnostic-0095-tie",
+        "source": 12,
+        "split": "development_diagnostic",
+        "structure_sha256": "cc2c5a6821206b07f0c1a4f7bc56bbe761612df62bb519193481ff5c0f767552"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 141,
+        "family": "tie",
+        "num_nodes": 15,
+        "slot_id": "phase1a-development_diagnostic-0096-tie",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "0f3923bfc1b3988da164f599e3a28c24703cd9d2d892f91029a0953aeef8f246"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 179,
+        "family": "tie",
+        "num_nodes": 16,
+        "slot_id": "phase1a-development_diagnostic-0097-tie",
+        "source": 1,
+        "split": "development_diagnostic",
+        "structure_sha256": "c67814919302326bfa24b6a6a6a166abba847497b790b93c3d1162f2f0cde5b3"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 1003,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-development_diagnostic-0098-directed_dag",
+        "source": 4,
+        "split": "development_diagnostic",
+        "structure_sha256": "7dd0e96f3a15fe6d679ddee4d80879c6a27aaca096e84e2ae4504bc465c6d447"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 1039,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-development_diagnostic-0099-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "ef9f6c6ca56aedf0e54b300c3cd7f614ed0198fc990f64dec3e4d4f82c1d86b0"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 1014,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-development_diagnostic-0100-directed_dag",
+        "source": 3,
+        "split": "development_diagnostic",
+        "structure_sha256": "2d2351794510c36347eb8e3b5b72f886b6528ebc024cc835a164dedaa535c7ed"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 1012,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-development_diagnostic-0101-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "184f1be4c4bd767e4aa9b51ceb3e8ded58aae2103754fdfb1bd98ef86cdb032c"
+      },
+      {
+        "actual_depth": 14,
+        "class_id": 1008,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-development_diagnostic-0102-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "da7b1344a3d2f1fb9bf5f9db17ec46c50452cdb413621ae65fbd5a857640e502"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 1018,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-development_diagnostic-0103-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "59f2a6a5036ae1c1b8705655559545d58afd9b10784f015db2a5949abdacb54c"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 1007,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-development_diagnostic-0104-directed_dag",
+        "source": 7,
+        "split": "development_diagnostic",
+        "structure_sha256": "a1e54790a88e696d374172ec970e7ca873ea5fb80f1b36c62e58d157dae445b8"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 731,
+        "family": "directed_dag",
+        "num_nodes": 12,
+        "slot_id": "phase1a-development_diagnostic-0105-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "ff2d095f20adc7412adab2f8150555e4f7727632e9c273a53c00f839246a367a"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 711,
+        "family": "directed_dag",
+        "num_nodes": 11,
+        "slot_id": "phase1a-development_diagnostic-0106-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "1189795515485793149772d050a12db0102e7da1baf04c642f040831fbaf8cda"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 1040,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-development_diagnostic-0107-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "f944f90fe18b059865e01a0100a68e40002d9095b9562740caea6d6e52c03c7f"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 1028,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-development_diagnostic-0108-directed_dag",
+        "source": 1,
+        "split": "development_diagnostic",
+        "structure_sha256": "00c9ddc4d4d36e4eed407fef1a02f98b4fda44f22afd391a8e04584de7cf880d"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 707,
+        "family": "directed_dag",
+        "num_nodes": 10,
+        "slot_id": "phase1a-development_diagnostic-0109-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "c60889ae42de9ea7b8023ed6454327660b28632df71e90b7fdbda35ac0eb1cfe"
+      },
+      {
+        "actual_depth": 13,
+        "class_id": 1011,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-development_diagnostic-0110-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "06e96b2f6e527928b09196bd3be537b70bb591facd807b54e1b5ed523f5fb44e"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 1009,
+        "family": "directed_dag",
+        "num_nodes": 30,
+        "slot_id": "phase1a-development_diagnostic-0111-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "ef8f922c405483128b2790a239652005363b24b3b8964f2f105a058b03a6c2c5"
+      },
+      {
+        "actual_depth": 9,
+        "class_id": 1026,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-development_diagnostic-0112-directed_dag",
+        "source": 6,
+        "split": "development_diagnostic",
+        "structure_sha256": "0026045f340b51ad203fbfa8cb6ff0d8dc88b683189e7c17f83bd6d18137c349"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 726,
+        "family": "directed_dag",
+        "num_nodes": 12,
+        "slot_id": "phase1a-development_diagnostic-0113-directed_dag",
+        "source": 1,
+        "split": "development_diagnostic",
+        "structure_sha256": "95c0b6c93ae9b09e58b2046dd3b25aeaf6cdf4c7b9594d06b055d76cbcf2d650"
+      },
+      {
+        "actual_depth": 11,
+        "class_id": 1034,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-development_diagnostic-0114-directed_dag",
+        "source": 2,
+        "split": "development_diagnostic",
+        "structure_sha256": "8454711d6d4409a098e9953511f65faca314b5ad286f1e9986e0f6cc1ec50bbd"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 1038,
+        "family": "directed_dag",
+        "num_nodes": 32,
+        "slot_id": "phase1a-development_diagnostic-0115-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "ea2b0a6594c2a9db2181044a0392d960afb4f107332bddc6884d95d0708bda09"
+      },
+      {
+        "actual_depth": 12,
+        "class_id": 733,
+        "family": "directed_dag",
+        "num_nodes": 13,
+        "slot_id": "phase1a-development_diagnostic-0116-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "0fae7a16b7a220e622923847ac350642c04ea09626b3de6cc0f5f1d5fda7b69c"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 724,
+        "family": "directed_dag",
+        "num_nodes": 12,
+        "slot_id": "phase1a-development_diagnostic-0117-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "615edd3565bba797904d95ead537b6f7d6f433bb803f336168bc473d9317f421"
+      },
+      {
+        "actual_depth": 15,
+        "class_id": 1022,
+        "family": "directed_dag",
+        "num_nodes": 31,
+        "slot_id": "phase1a-development_diagnostic-0118-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "c1a91bebcf946a725fcb8c79e45a11f409a53287384c226f47ed6ebfdcaa6ed3"
+      },
+      {
+        "actual_depth": 10,
+        "class_id": 720,
+        "family": "directed_dag",
+        "num_nodes": 11,
+        "slot_id": "phase1a-development_diagnostic-0119-directed_dag",
+        "source": 0,
+        "split": "development_diagnostic",
+        "structure_sha256": "f95024f6e026da99b19a55f11e0fbad8c6f249f8ef00e23b1971e24a52946334"
+      }
+    ],
+    "candidate_count_max": 355,
+    "candidate_count_min": 1,
+    "matched_slots": 270,
+    "required_slots": 270,
+    "unmatched_slots": []
+  },
+  "milestone": "D0",
+  "milestone_requires": [],
+  "milestone_splits": [
+    "tiny"
+  ],
+  "protocol_id": "neural-extrapolate-phase1a",
+  "protocol_sha256": "76300319c348001e4e6daf0fdbbc5a87e7111a20fb041e786dc744c1bcbcc3a8",
+  "protocol_version": "0.4.0",
+  "rejections": [],
+  "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+  "staged_acceptance": {
+    "acceptance_scope": "this milestone only; it does not authorize the next milestone",
+    "deterministic_regeneration_required": true,
+    "frozen_slot_identities": true,
+    "frozen_target_depths": true,
+    "global_deterministic_reservations": true,
+    "immutable_after_acceptance": true,
+    "symbolic_controls": [
+      "global_isomorphism",
+      "node_and_depth_constraints",
+      "split_isolation"
+    ]
+  },
+  "target_content_sha256": "94eac481e2b95d17fd12ac89250ae6f1a836129864c2a4ebf5f132ba09f8a721",
+  "target_depth_counts": {
+    "0": 1,
+    "1": 2,
+    "2": 5,
+    "3": 3,
+    "4": 1
+  },
+  "target_keys": [
+    "convergence_step",
+    "depth",
+    "distance",
+    "first_reach",
+    "frontier",
+    "reachable",
+    "visited"
+  ]
+}

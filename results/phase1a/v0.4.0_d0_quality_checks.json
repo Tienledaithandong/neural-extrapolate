@@ -1,0 +1,19 @@
+{
+  "pytest": {
+    "command": "python -m pytest -q",
+    "exit_code": 0,
+    "passed": 89
+  },
+  "ruff": {
+    "command": "python -m ruff check .",
+    "exit_code": 0,
+    "result": "All checks passed!"
+  },
+  "mypy": {
+    "command": "python -m mypy src tests",
+    "exit_code": 0,
+    "source_files": 37,
+    "result": "Success: no issues found"
+  },
+  "environment": "CPU-only; no CUDA initialization; no training; no optimizer step"
+}

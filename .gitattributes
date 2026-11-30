@@ -1,2 +1,3 @@
 * text=auto eol=lf
 *.npz binary
+data/phase1a/v0.4.0-d0/manifest.json -text

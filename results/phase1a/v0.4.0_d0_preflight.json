@@ -1,0 +1,70 @@
+{
+  "approved_commit": "c46e37e9a3dfdd1cf3fbba388b71ba7e1ad5749f",
+  "d0_output_absent_at_initial_check": true,
+  "d0_output_present_after_build": true,
+  "historical_v030": {
+    "actual": {
+      "authorization/phase1a_dataset_generation_v0.3.0.json": "772217fc52b83658fb638ab5feceb9d167712a72b299d50253be83c37173b234",
+      "configs/phase1a/proposed_protocol_v0.3.0.json": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714",
+      "results/phase1a/v0.3.0_build_attempt.json": "0ffda57b7ac089600307db527777a40c808ac11da75614dc2bb1dadfde9a8ebe",
+      "results/phase1a/v0.3.0_build_evidence.json": "21e8e9b25339e59dbd4c669295f71c27e524b721cb60304f87d9354622e80882"
+    },
+    "all_match": true,
+    "expected": {
+      "authorization/phase1a_dataset_generation_v0.3.0.json": "772217fc52b83658fb638ab5feceb9d167712a72b299d50253be83c37173b234",
+      "configs/phase1a/proposed_protocol_v0.3.0.json": "dd139c6d05d485db8c981d855f7dff52947310087d7214df055943122317d714",
+      "results/phase1a/v0.3.0_build_attempt.json": "0ffda57b7ac089600307db527777a40c808ac11da75614dc2bb1dadfde9a8ebe",
+      "results/phase1a/v0.3.0_build_evidence.json": "21e8e9b25339e59dbd4c669295f71c27e524b721cb60304f87d9354622e80882"
+    },
+    "historical_commit_present": true
+  },
+  "initial_worktree_clean": true,
+  "matching": {
+    "classes": 270,
+    "matched_slots": 270,
+    "required_slots": 270,
+    "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+    "status": "target_specific_matching_passed",
+    "unmatched_slots": []
+  },
+  "ood": {
+    "access": false,
+    "ood_generated": false,
+    "ood_master_seed": 20261133,
+    "ood_opened": false
+  },
+  "phase0": {
+    "actual": {
+      "configs/phase0_protocol.json": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+      "results/phase0/pilot/inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "results/phase0/pilot/manifest.json": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+      "results/phase0/pilot/metrics.json": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+      "results/phase0/pilot/run_manifest.json": "ed2b14954ad9a5bddb2c32629ef39ca42c7ef1ae4844e61ea803cf35e274ac74",
+      "results/phase0/pilot/targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979"
+    },
+    "all_match": true,
+    "content_expected": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+    "expected": {
+      "configs/phase0_protocol.json": "049450cf47b6846ad6f76a5cc4a20ffe1dc40e62f19e904c7113ac20d3c63569",
+      "results/phase0/pilot/inputs.npz": "75bf96015aadac127f45fe007e8b839e0ebf1c7c10cb1e4b07891cfca14ae8e6",
+      "results/phase0/pilot/manifest.json": "db794ad33a22149d18cb97da9e8dd8943c5fdd107a7991cdf5188d3afd009fdf",
+      "results/phase0/pilot/metrics.json": "29de5bbbb3391c914353fd62f72cd0b3153cc2ded42f3e3bc4a7f02a27d0c1fc",
+      "results/phase0/pilot/run_manifest.json": "ed2b14954ad9a5bddb2c32629ef39ca42c7ef1ae4844e61ea803cf35e274ac74",
+      "results/phase0/pilot/targets.npz": "00e0a8d59e6e1a1e8cfb5d95647f5bf310820ff185a22fb363bd26b8f0a2c979"
+    }
+  },
+  "protocol_sha256": "76300319c348001e4e6daf0fdbbc5a87e7111a20fb041e786dc744c1bcbcc3a8",
+  "protocol_version": "0.4.0",
+  "reservations": {
+    "before_stochastic_sampling": true,
+    "class_count": 270
+  },
+  "resource_limits": {
+    "cpu_only": true,
+    "max_memory_gib": 8,
+    "max_wall_minutes": 10,
+    "network_access": false
+  },
+  "verdict": "PASS"
+}
