@@ -37,15 +37,23 @@ def main() -> int:
     protocol = json.loads(protocol_path.read_text(encoding="utf-8"))
     protocol_hash = file_sha256(protocol_path)
     authorization = json.loads(Path(args.authorization).read_text(encoding="utf-8"))
-    validate_training_authorization(
-        protocol, protocol_hash, authorization, stage=args.stage, seed=args.seed
-    )
-    manifest_path = Path(args.dataset) / "manifest.json"
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    expected_dataset_hash = authorization.get("dataset_manifest_sha256")
-    if expected_dataset_hash is not None and manifest.get("content_sha256") != expected_dataset_hash:
-        raise TrainingAuthorizationError("authorization dataset hash does not match")
-    dataset = Phase1ADataset.load(args.dataset, protocol_sha256=protocol_hash)
+    if args.stage == "main":
+        if args.device.split(":", 1)[0] == "cuda" and authorization.get("gpu_authorized") is not True:
+            raise TrainingAuthorizationError("GPU use is not authorized")
+        dataset = Phase1ADataset.load_training_view(
+            args.dataset, protocol=protocol, protocol_sha256=protocol_hash,
+            authorization=authorization, seed=args.seed,
+        )
+    else:
+        validate_training_authorization(
+            protocol, protocol_hash, authorization, stage=args.stage, seed=args.seed
+        )
+        manifest_path = Path(args.dataset) / "manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        expected_dataset_hash = authorization.get("dataset_manifest_sha256")
+        if expected_dataset_hash is not None and manifest.get("content_sha256") != expected_dataset_hash:
+            raise TrainingAuthorizationError("authorization dataset hash does not match")
+        dataset = Phase1ADataset.load(args.dataset, protocol_sha256=protocol_hash)
     result = train(
         protocol,
         protocol_hash,

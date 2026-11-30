@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "scope": "D1 split-isolated training-view projection and E004 readiness",
+  "approved_source_commit": "47eaff8de3e1c10d98641ad6d1f02842e9d6cd45",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "parent": {
+    "path": "data/phase1a/v0.4.1-d1",
+    "milestone": "D1",
+    "content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "train_content_sha256": "b41651195e014a689d0dfb58e0b6ba895a673a01dd515a3defd8529356512653",
+    "validation_iid_content_sha256": "388607abed78436d2a80d350fe189c1e424ba20eb062ac3bb204397edb13da23",
+    "files": {
+      "inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+      "targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb",
+      "manifest.json": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84"
+    },
+    "graphs": 360,
+    "train_graphs": 240,
+    "validation_iid_graphs": 120,
+    "nodes": 5949,
+    "arcs": 15405
+  },
+  "training_view": {
+    "path": "data/phase1a/v0.4.1-d1-train-view",
+    "dataset_kind": "phase1a_train_view",
+    "extraction_version": "1",
+    "content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "manifest_file_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+    "files": {
+      "inputs.npz": "687b24b560a0e844bd854baea434cfd52e77113dd1146a5436d20b5a336e4fe9",
+      "targets.npz": "f4cb8090a64b197a7df5def433574816b34e8ae3e484707f5a1f268646698521"
+    },
+    "graphs": 240,
+    "roles": {
+      "optimization": 192,
+      "internal_tune": 48
+    },
+    "splits": {
+      "train": 240
+    },
+    "iid_graphs": 0,
+    "diagnostic_graphs": 0,
+    "ood_graphs": 0,
+    "new_generated_graphs": 0,
+    "target_depth_removed": true,
+    "input_keys": [
+      "arc_ptr",
+      "edge_index",
+      "edge_weight",
+      "family",
+      "graph_id",
+      "node_mask",
+      "node_ptr",
+      "num_nodes",
+      "role",
+      "source",
+      "split",
+      "time_mask"
+    ],
+    "target_keys": [
+      "convergence_step",
+      "depth",
+      "distance",
+      "first_reach",
+      "frontier",
+      "reachable",
+      "visited"
+    ],
+    "hash_definitions": {
+      "parent_train_content_sha256": "dataset content hash over the projected parent train arrays before removal of audit-only target_depth, preserving original D1 padding and dtypes with rebased pointers",
+      "content_sha256": "dataset content hash over the written training-view arrays after removal of audit-only target_depth"
+    }
+  },
+  "projection_verification": {
+    "source": "training_view_manifest.verification",
+    "status": "PASS",
+    "graphs": 240,
+    "identity_matches": 240,
+    "node_structure_matches": 240,
+    "edge_structure_matches": 240,
+    "mask_matches": 240,
+    "target_array_matches": 240,
+    "first_reach_matches": 240,
+    "visited_matches": 240,
+    "frontier_matches": 240,
+    "rollout_mask_matches": 240,
+    "optimization_selected": 192,
+    "internal_tune_selected": 48,
+    "iid_selected": 0,
+    "diagnostic_selected": 0,
+    "ood_selected": 0,
+    "target_depth_excluded": 1
+  },
+  "independent_projection_audit": {
+    "method": "separate NumPy read of both archives and row-by-row comparison",
+    "graphs": 240,
+    "roles": {
+      "optimization": 192,
+      "internal_tune": 48
+    },
+    "iid_rows": 0,
+    "checks": {
+      "identity": 240,
+      "node_ptr": 240,
+      "arc_ptr": 240,
+      "edge_index": 240,
+      "edge_weight": 240,
+      "node_mask": 240,
+      "time_mask": 240,
+      "targets_all": 240,
+      "first_reach": 240,
+      "visited": 240,
+      "frontier": 240,
+      "depth": 240,
+      "convergence_step": 240
+    },
+    "all_240": true,
+    "target_depth_in_view": false
+  },
+  "isolation": {
+    "authorization_checked_before_targets": true,
+    "main_loader_read_paths": [
+      "data/phase1a/v0.4.1-d1-train-view/manifest.json",
+      "data/phase1a/v0.4.1-d1-train-view/inputs.npz",
+      "data/phase1a/v0.4.1-d1-train-view/targets.npz"
+    ],
+    "parent_target_reads": 0,
+    "iid_target_reads": 0,
+    "parent_target_access_denied": true,
+    "full_d1_fails_closed": true,
+    "full_d1_error": "TrainingAuthorizationError: authorization training-view manifest hash does not match",
+    "full_d1_read_paths": [
+      "data/phase1a/v0.4.1-d1/manifest.json"
+    ],
+    "full_d1_parent_target_reads": 0,
+    "no_fallback_to_parent_archive": true
+  },
+  "regeneration": {
+    "status": "PASS",
+    "method": "second independent extraction to a temporary directory, byte comparison, then temporary output removed",
+    "manifest_byte_identical": true,
+    "inputs_byte_identical": true,
+    "targets_byte_identical": true,
+    "manifest_objects_equal": true,
+    "artifact_sha256": {
+      "manifest.json": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+      "inputs.npz": "687b24b560a0e844bd854baea434cfd52e77113dd1146a5436d20b5a336e4fe9",
+      "targets.npz": "f4cb8090a64b197a7df5def433574816b34e8ae3e484707f5a1f268646698521"
+    },
+    "temporary_output_removed": true
+  },
+  "accepted_artifact_integrity": {
+    "status": "PASS",
+    "checks": 48,
+    "failures": 0,
+    "scope": "protocol, D0, D1, G5 evidence and checkpoints, Phase 0 pilot, historical NO-GO commit"
+  },
+  "quality": {
+    "pytest": "109 passed",
+    "ruff": "PASS",
+    "mypy": "PASS (48 source files)"
+  },
+  "e004": {
+    "status": "BLOCKED_PENDING_HUMAN_AUTHORIZATION",
+    "authorization_created": false,
+    "executed": false,
+    "proposed_command": "python -c \"import subprocess, sys; sys.exit(subprocess.run([sys.executable, *sys.argv[1:]], timeout=1800).returncode)\" experiments/phase1a/run_training.py --config configs/phase1a/proposed_protocol_v0.4.1.json --stage main --seed 42 --device cpu --dataset data/phase1a/v0.4.1-d1-train-view --output results/phase1a/main-seed42 --authorization authorization/phase1a_training_v0.4.1_e004.json",
+    "required_binding": {
+      "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+      "dataset_manifest_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+      "dataset_manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+      "training_view_content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+      "training_view_manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+      "approved_seed": 42,
+      "authorized_runs": 1
+    }
+  },
+  "counters": {
+    "accepted_d0_milestones": 1,
+    "accepted_d1_milestones": 1,
+    "accepted_formal_instances": 372,
+    "training_view_generated_graph_instances": 0,
+    "training_runs": 3,
+    "optimizer_steps": 1500,
+    "gpu_experiments": 0,
+    "formal_neural_iid_evaluations": 0,
+    "formal_neural_diagnostic_evaluations": 0,
+    "ood_accesses": 0
+  }
+}

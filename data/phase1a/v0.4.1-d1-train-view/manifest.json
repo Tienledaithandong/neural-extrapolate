@@ -1,0 +1,1033 @@
+{
+  "content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+  "dataset_kind": "phase1a_train_view",
+  "extraction_version": "1",
+  "files": {
+    "inputs.npz": "687b24b560a0e844bd854baea434cfd52e77113dd1146a5436d20b5a336e4fe9",
+    "targets.npz": "f4cb8090a64b197a7df5def433574816b34e8ae3e484707f5a1f268646698521"
+  },
+  "hash_definitions": {
+    "content_sha256": "dataset content hash over the written training-view arrays after removal of audit-only target_depth",
+    "parent_train_content_sha256": "dataset content hash over the projected parent train arrays before removal of audit-only target_depth, preserving original D1 padding and dtypes with rebased pointers"
+  },
+  "input_content_sha256": "10b84350bebd8938a0107579d82f7a90036d9c7c8d4dbc1d52e12d4517ed25cd",
+  "input_keys": [
+    "arc_ptr",
+    "edge_index",
+    "edge_weight",
+    "family",
+    "graph_id",
+    "node_mask",
+    "node_ptr",
+    "num_nodes",
+    "role",
+    "source",
+    "split",
+    "time_mask"
+  ],
+  "parent": {
+    "content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "files": {
+      "inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+      "manifest.json": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+      "targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+    },
+    "train_content_sha256": "b41651195e014a689d0dfb58e0b6ba895a673a01dd515a3defd8529356512653"
+  },
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "role_counts": {
+    "internal_tune": 48,
+    "optimization": 192
+  },
+  "selected_graphs": [
+    {
+      "graph_id": "phase1a-train-0000-path",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0001-path",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0002-path",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0003-path",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0004-cycle",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0005-cycle",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0006-cycle",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0007-cycle",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0008-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0009-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0010-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0011-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0012-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0013-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0014-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0015-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0016-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0017-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0018-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0019-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0020-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0021-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0022-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0023-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0024-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0025-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0026-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0027-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0028-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0029-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0030-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0031-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0032-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0033-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0034-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0035-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0036-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0037-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0038-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0039-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0040-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0041-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0042-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0043-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0044-tree",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0045-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0046-tree",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0047-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0048-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0049-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0050-grid",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0051-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0052-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0053-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0054-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0055-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0056-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0057-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0058-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0059-grid",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0060-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0061-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0062-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0063-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0064-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0065-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0066-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0067-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0068-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0069-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0070-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0071-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0072-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0073-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0074-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0075-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0076-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0077-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0078-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0079-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0080-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0081-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0082-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0083-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0084-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0085-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0086-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0087-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0088-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0089-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0090-erdos_renyi",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0091-erdos_renyi",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0092-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0093-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0094-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0095-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0096-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0097-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0098-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0099-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0100-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0101-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0102-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0103-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0104-barabasi_albert",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0105-barabasi_albert",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0106-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0107-barabasi_albert",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0108-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0109-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0110-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0111-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0112-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0113-barabasi_albert",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0114-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0115-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0116-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0117-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0118-barabasi_albert",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0119-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0120-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0121-barabasi_albert",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0122-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0123-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0124-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0125-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0126-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0127-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0128-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0129-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0130-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0131-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0132-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0133-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0134-watts_strogatz",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0135-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0136-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0137-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0138-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0139-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0140-watts_strogatz",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0141-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0142-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0143-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0144-watts_strogatz",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0145-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0146-watts_strogatz",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0147-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0148-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0149-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0150-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0151-watts_strogatz",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0152-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0153-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0154-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0155-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0156-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0157-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0158-disconnected",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0159-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0160-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0161-disconnected",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0162-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0163-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0164-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0165-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0166-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0167-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0168-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0169-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0170-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0171-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0172-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0173-disconnected",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0174-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0175-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0176-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0177-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0178-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0179-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0180-disconnected",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0181-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0182-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0183-disconnected",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0184-isolated",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0185-isolated",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0186-isolated",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0187-isolated",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0188-isolated",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0189-isolated",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0190-isolated",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0191-isolated",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0192-tie",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0193-tie",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0194-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0195-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0196-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0197-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0198-tie",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0199-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0200-tie",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0201-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0202-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0203-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0204-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0205-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0206-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0207-tie",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0208-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0209-tie",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0210-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0211-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0212-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0213-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0214-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0215-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0216-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0217-tie",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0218-directed_dag",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0219-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0220-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0221-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0222-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0223-directed_dag",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0224-directed_dag",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0225-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0226-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0227-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0228-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0229-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0230-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0231-directed_dag",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0232-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0233-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0234-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0235-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0236-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0237-directed_dag",
+      "role": "optimization"
+    },
+    {
+      "graph_id": "phase1a-train-0238-directed_dag",
+      "role": "internal_tune"
+    },
+    {
+      "graph_id": "phase1a-train-0239-directed_dag",
+      "role": "optimization"
+    }
+  ],
+  "target_content_sha256": "8defd471a95fb1230580c6dc5d0d1a98d36cf9c2198b3b6f5152fb42c730ab34",
+  "target_keys": [
+    "convergence_step",
+    "depth",
+    "distance",
+    "first_reach",
+    "frontier",
+    "reachable",
+    "visited"
+  ],
+  "verification": {
+    "diagnostic_selected": 0,
+    "edge_structure_matches": 240,
+    "first_reach_matches": 240,
+    "frontier_matches": 240,
+    "graphs": 240,
+    "identity_matches": 240,
+    "iid_selected": 0,
+    "internal_tune_selected": 48,
+    "mask_matches": 240,
+    "node_structure_matches": 240,
+    "ood_selected": 0,
+    "optimization_selected": 192,
+    "rollout_mask_matches": 240,
+    "status": "PASS",
+    "target_array_matches": 240,
+    "target_depth_excluded": 1,
+    "visited_matches": 240
+  }
+}

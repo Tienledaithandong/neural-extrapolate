@@ -5,7 +5,7 @@ details live in docs/AGENT_WORKFLOW.md, docs/RESEARCH_GOVERNANCE.md,
 docs/SKILL_REGISTRY.md, and .dsh/skills/. Do not duplicate conflicting rules
 in CLAUDE.md. Claude Code is not the active harness for this project.
 
-## Current status: Phase 0 mechanical GO; human acceptance pending
+## Current status: Phase 0 mechanical GO; D0/D1 accepted; G5 PASS; E004 blocked
 
 The CPU-only Phase 0 pilot passed all seven frozen gates on 38 instances. The
 runner's decision is a GO recommendation for Phase 1 planning, not a
@@ -15,48 +15,48 @@ Protocol: configs/phase0_protocol.json (SHA-256
 source commit: 73c9bd42bd441b945229f4bb5739e322b679f989. See
 docs/PHASE0_RESULTS.md and results/phase0/pilot/metrics.json.
 
-This is engineering validation only. No neural model has been trained, no
-optimizer step has run, and the project H0-H3 failure hypotheses are untested.
-Phase 1A received a conditional scientific GO for protocol correction and
-CPU-only implementation/verification. A single D0 dataset build was separately
-authorized and attempted; it is NO-GO because an isolated regeneration changed
-the constructive matching and content hash. D1/D2/D3 generation, training, GPU
-workloads, predictor fitting, and OOD evaluation remain unauthorized. The
-reserved OOD-test split remains ungenerated and closed.
-
-A Phase 1A implementation packet is present under `docs/phase1a/`. The
-v0.2.0 protocol and its NO-GO evidence are preserved at
-`configs/phase1a/proposed_protocol.json`. PA-002 preserves the capacity-aware
-v0.3.0 draft and its failed-build evidence at
-`configs/phase1a/proposed_protocol_v0.3.0.json`. PA-003 adds the constructive
-v0.4.0 candidate at `configs/phase1a/proposed_protocol_v0.4.0.json`
-(SHA-256 `76300319c348001e4e6daf0fdbbc5a87e7111a20fb041e786dc744c1bcbcc3a8`);
-its status is `d0-no-go-nondeterministic-matching`. See
-`docs/phase1a/PA003_CONSTRUCTIVE_ALLOCATION.md` and
-`results/phase1a/v0.4.0_d0_decision.json`. The packet contains controls, a
-dataset builder, an untrained model, losses, metrics, training infrastructure,
-tests, CPU-only synthetic matching evidence, and documentation. The D0 build
-produced 12 graphs that passed the symbolic checks, but a separate-process
-regeneration selected a different maximum matching, changing one source
-assignment and the dataset content hash; the build is preserved as failed
-evidence and is not accepted. It contains no accepted formal Phase 1A dataset,
-checkpoint from a training run, optimizer-step log, or result. D1/D2/D3
-generation, training, GPU workloads, predictor fitting, and OOD evaluation
-remain unauthorized. A protocol hash, passing test, or commit is not execution
-authorization.
-
-PA-004 freezes candidate v0.4.1 at
+Phase 1A uses the frozen v0.4.1 protocol at
 `configs/phase1a/proposed_protocol_v0.4.1.json` (SHA-256
 `4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09`).
-It replaces NetworkX assignment selection with ordered Kuhn matching and
-preserves every v0.4.0 dataset, model, training, gate, and OOD constraint. The
-candidate is pending human review; it is not a dataset-build or training
-authorization. See `docs/phase1a/PA004_DETERMINISTIC_MATCHING.md`.
+The accepted D0 milestone is `data/phase1a/v0.4.1-d0` (12 graphs; content
+`b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d`;
+manifest `b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e`).
+The accepted D1 milestone is `data/phase1a/v0.4.1-d1` (360 graphs; content
+`eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c`;
+manifest `e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84`).
+D1 has 240 train graphs (192 optimization, 48 internal_tune) and 120 held-out
+IID validation graphs. Accepted formal D0+D1 instances total 372.
+G5 passed 3/3 seeds (12/12 D0 graphs each) in three CPU tiny-overfit runs.
 
-Current Phase 1A counters: formal dataset builds attempted 1 (D0); accepted
-formal datasets 0; accepted formal instances 0; training runs 0; optimizer
-steps 0; GPU experiments 0; neural IID evaluations 0; neural diagnostic
-evaluations 0; OOD accesses 0. Synthetic capacity probes are recorded
+The v0.4.0 D0 failure remains preserved as negative evidence at
+`configs/phase1a/proposed_protocol_v0.4.0.json`,
+`docs/phase1a/PA003_CONSTRUCTIVE_ALLOCATION.md`, and
+`results/phase1a/v0.4.0_d0_decision.json`. PA-004 replaced NetworkX
+assignment selection with ordered Kuhn matching.
+
+E004 main training is blocked. The original loader materialized every D1
+target array, including the 120 IID graphs, before role selection. The
+split-isolated correction is the derived view
+`data/phase1a/v0.4.1-d1-train-view` (240 graphs; 192 optimization, 48
+internal_tune; no IID, diagnostic, or OOD graphs). Main training may open only
+that view and must authorize its content and manifest hashes plus the accepted
+D1 parent identity. The view is a projection, not a new dataset: it adds zero
+generated graph instances. The generic eager loader remains valid for D0 tiny
+data and fails closed when pointed at full D1 for main training; it must not be
+used for main training. See `docs/phase1a/D1_TRAIN_VIEW.md` and
+`results/phase1a/v0.4.1_d1_train_view/evidence.json`. No E004 authorization has
+been created and no E004 run has executed.
+
+D2/D3 generation, formal D1 main training, GPU workloads, predictor fitting,
+neural IID/diagnostic evaluation, and OOD access remain unauthorized. The
+reserved OOD-test split remains ungenerated and closed. A protocol hash,
+passing test, commit, or view extraction is not execution authorization.
+
+Current Phase 1A counters: accepted D0 milestones 1; accepted D1 milestones 1;
+accepted formal instances 372; new generated graph instances for the training
+view 0; training runs 3; optimizer steps 1500; GPU experiments 0; formal neural
+IID evaluations 0; formal neural diagnostic evaluations 0; OOD accesses 0;
+D2/D3 generations 0; E004 runs 0. Synthetic capacity probes are recorded
 separately in
 `results/phase1a/pa002_synthetic_probe.json`,
 `results/phase1a/pa003_synthetic_feasibility.json`, and

@@ -10,7 +10,10 @@ from __future__ import annotations
 import json
 import math
 import time
+from collections import Counter
 from dataclasses import dataclass
+from hashlib import sha256
+from io import BytesIO
 from pathlib import Path
 from typing import Any
 
@@ -18,7 +21,14 @@ import numpy as np
 import torch
 from torch import Tensor
 
-from data.dataset import dataset_content_hash, file_sha256
+from data.dataset import content_hash, dataset_content_hash, file_sha256
+from data.phase1a_train_view import (
+    TRAIN_VIEW_EXTRACTION_VERSION,
+    TRAIN_VIEW_INPUT_KEYS,
+    TRAIN_VIEW_KIND,
+    TRAIN_VIEW_ROLES,
+    TRAIN_VIEW_TARGET_KEYS,
+)
 from evaluation.phase1a import (
     balanced_visited_accuracy,
     first_reach_from_rollout,
@@ -37,6 +47,7 @@ class Phase1ADataset:
     inputs: dict[str, np.ndarray]
     targets: dict[str, np.ndarray]
     manifest: dict[str, Any]
+    training_view_manifest_sha256: str | None = None
 
     @classmethod
     def load(cls, dataset_dir: str | Path, *, protocol_sha256: str) -> Phase1ADataset:
@@ -59,6 +70,39 @@ class Phase1ADataset:
             raise ValueError("dataset content hash does not match the manifest")
         return cls(inputs=inputs, targets=targets, manifest=manifest)
 
+    @classmethod
+    def load_training_view(
+        cls,
+        dataset_dir: str | Path,
+        *,
+        protocol: dict[str, Any],
+        protocol_sha256: str,
+        authorization: dict[str, Any] | None,
+        seed: int,
+    ) -> Phase1ADataset:
+        """Open only the authorized training view, validating inputs before targets."""
+        validate_training_authorization(
+            protocol, protocol_sha256, authorization, stage="main", seed=seed
+        )
+        assert authorization is not None
+        directory = Path(dataset_dir).resolve()
+        manifest_bytes = _read_view_file(directory, "manifest.json")
+        manifest_sha256 = sha256(manifest_bytes).hexdigest()
+        if manifest_sha256 != authorization["training_view_manifest_sha256"]:
+            raise TrainingAuthorizationError("authorization training-view manifest hash does not match")
+        manifest = json.loads(manifest_bytes)
+        _validate_view_manifest(manifest, protocol_sha256, authorization)
+
+        inputs = _load_view_archive(
+            directory, "inputs.npz", manifest["files"]["inputs.npz"], TRAIN_VIEW_INPUT_KEYS
+        )
+        _validate_view_inputs(inputs, manifest)
+        targets = _load_view_archive(
+            directory, "targets.npz", manifest["files"]["targets.npz"], TRAIN_VIEW_TARGET_KEYS
+        )
+        _validate_view_targets(inputs, targets, manifest)
+        return cls(inputs, targets, manifest, manifest_sha256)
+
     def indices(self, split: str, *, role: str | None = None) -> np.ndarray:
         mask = self.inputs["split"] == split
         if role is not None:
@@ -70,6 +114,111 @@ class Phase1ADataset:
             values = [str(value) for value in self.inputs[key].tolist()]
             if any("ood" in value.lower() for value in values):
                 raise ValueError("dataset contains a forbidden OOD label")
+
+
+def _is_sha256(value: object) -> bool:
+    return isinstance(value, str) and len(value) == 64 and all(
+        character in "0123456789abcdef" for character in value
+    )
+
+
+def _read_view_file(directory: Path, name: str) -> bytes:
+    path = directory / name
+    if path.resolve() != path:
+        raise TrainingAuthorizationError(f"training-view artifact is an alias: {name}")
+    return path.read_bytes()
+
+
+def _load_view_archive(
+    directory: Path, name: str, expected_sha256: str, expected_keys: frozenset[str]
+) -> dict[str, np.ndarray]:
+    payload = _read_view_file(directory, name)
+    if sha256(payload).hexdigest() != expected_sha256:
+        raise ValueError(f"training-view artifact hash mismatch: {name}")
+    with np.load(BytesIO(payload), allow_pickle=False) as archive:
+        if set(archive.files) != expected_keys or len(archive.files) != len(expected_keys):
+            raise ValueError(f"training-view archive schema mismatch: {name}")
+        return {key: archive[key] for key in archive.files}
+
+
+def _validate_view_manifest(
+    manifest: dict[str, Any], protocol_sha256: str, authorization: dict[str, Any]
+) -> None:
+    if (
+        not isinstance(manifest, dict)
+        or manifest.get("dataset_kind") != TRAIN_VIEW_KIND
+        or manifest.get("extraction_version") != TRAIN_VIEW_EXTRACTION_VERSION
+    ):
+        raise TrainingAuthorizationError("main training requires a verified training-only view")
+    if manifest.get("protocol_sha256") != protocol_sha256:
+        raise TrainingAuthorizationError("training-view protocol hash does not match")
+    parent = manifest.get("parent")
+    if not isinstance(parent, dict) or parent.get("content_sha256") != authorization[
+        "dataset_manifest_sha256"
+    ]:
+        raise TrainingAuthorizationError("authorization parent dataset hash does not match")
+    if manifest.get("content_sha256") != authorization["training_view_content_sha256"]:
+        raise TrainingAuthorizationError("authorization training-view content hash does not match")
+    parent_files = parent.get("files")
+    if not isinstance(parent_files, dict) or parent_files.get("manifest.json") != authorization.get(
+        "dataset_manifest_file_sha256"
+    ):
+        raise TrainingAuthorizationError("authorization parent manifest hash does not match")
+
+    files = manifest.get("files")
+    if (
+        not isinstance(files, dict)
+        or set(files) != {"inputs.npz", "targets.npz"}
+        or not all(_is_sha256(value) for value in files.values())
+        or not isinstance(parent_files, dict)
+        or set(parent_files) != {"inputs.npz", "targets.npz", "manifest.json"}
+        or not all(_is_sha256(value) for value in parent_files.values())
+        or not _is_sha256(parent.get("train_content_sha256"))
+    ):
+        raise ValueError("training-view artifact provenance is invalid")
+    if (
+        manifest.get("input_keys") != sorted(TRAIN_VIEW_INPUT_KEYS)
+        or manifest.get("target_keys") != sorted(TRAIN_VIEW_TARGET_KEYS)
+        or manifest.get("role_counts") != TRAIN_VIEW_ROLES
+    ):
+        raise ValueError("training-view manifest schema or roles are invalid")
+
+
+def _validate_view_inputs(inputs: dict[str, np.ndarray], manifest: dict[str, Any]) -> None:
+    if set(inputs) != TRAIN_VIEW_INPUT_KEYS:
+        raise ValueError("training-view input schema is invalid")
+    count = sum(TRAIN_VIEW_ROLES.values())
+    for key in ("graph_id", "split", "family", "role"):
+        if inputs[key].shape != (count,) or inputs[key].dtype.kind != "U":
+            raise ValueError(f"training-view input shape or dtype is invalid: {key}")
+    graph_ids = inputs["graph_id"].tolist()
+    roles = inputs["role"].tolist()
+    if (
+        set(inputs["split"]) != {"train"}
+        or Counter(roles) != TRAIN_VIEW_ROLES
+        or len(set(graph_ids)) != count
+        or any("ood" in value.lower() for value in (*graph_ids, *inputs["family"]))
+    ):
+        raise ValueError("training view contains ineligible graphs or roles")
+    selection = [{"graph_id": graph_id, "role": role} for graph_id, role in zip(graph_ids, roles)]
+    if manifest.get("selected_graphs") != selection:
+        raise ValueError("training-view graph identities or roles do not match the manifest")
+    if content_hash(inputs) != manifest.get("input_content_sha256"):
+        raise ValueError("training-view input content hash does not match the manifest")
+
+
+def _validate_view_targets(
+    inputs: dict[str, np.ndarray], targets: dict[str, np.ndarray], manifest: dict[str, Any]
+) -> None:
+    if set(targets) != TRAIN_VIEW_TARGET_KEYS or any(
+        array.ndim == 0 or array.shape[0] != len(inputs["graph_id"]) for array in targets.values()
+    ):
+        raise ValueError("training-view target schema or graph count is invalid")
+    if (
+        content_hash(targets) != manifest.get("target_content_sha256")
+        or dataset_content_hash(inputs, targets) != manifest.get("content_sha256")
+    ):
+        raise ValueError("training-view target or dataset content hash does not match the manifest")
 
 
 @dataclass(frozen=True)
@@ -191,6 +340,15 @@ def validate_training_authorization(
         raise TrainingAuthorizationError("stage is not approved")
     if stage not in {"tiny-overfit", "main"}:
         raise TrainingAuthorizationError("unknown stage")
+    if stage == "main" and not all(
+        _is_sha256(authorization.get(key)) for key in (
+            "dataset_manifest_sha256",
+            "dataset_manifest_file_sha256",
+            "training_view_content_sha256",
+            "training_view_manifest_sha256",
+        )
+    ):
+        raise TrainingAuthorizationError("main training requires parent and training-view hashes")
     approved_seeds = authorization.get("approved_seeds")
     if not isinstance(approved_seeds, list) or int(seed) not in [int(value) for value in approved_seeds]:
         raise TrainingAuthorizationError("seed is not approved")
@@ -290,15 +448,27 @@ def train(
     output_dir: str | Path,
     maximum_steps: int | None = None,
 ) -> TrainingResult:
+    dataset_identity = {"dataset_manifest_sha256": str(dataset.manifest.get("content_sha256", ""))}
     validate_training_authorization(
         protocol,
         protocol_sha256,
         authorization,
         stage=stage,
         seed=seed,
-        dataset_manifest_sha256=str(dataset.manifest.get("content_sha256", "")),
+        dataset_manifest_sha256=dataset_identity["dataset_manifest_sha256"] if stage != "main" else None,
     )
     assert authorization is not None
+    if stage == "main":
+        if dataset.training_view_manifest_sha256 != authorization["training_view_manifest_sha256"]:
+            raise TrainingAuthorizationError("main training requires a verified training-only view")
+        _validate_view_manifest(dataset.manifest, protocol_sha256, authorization)
+        _validate_view_inputs(dataset.inputs, dataset.manifest)
+        _validate_view_targets(dataset.inputs, dataset.targets, dataset.manifest)
+        dataset_identity = {
+            "dataset_manifest_sha256": dataset.manifest["parent"]["content_sha256"],
+            "training_view_content_sha256": dataset.manifest["content_sha256"],
+            "training_view_manifest_sha256": authorization["training_view_manifest_sha256"],
+        }
     dataset.validate_no_ood()
     stage_budget = int(
         protocol["training"]["tiny_steps"]
@@ -442,7 +612,7 @@ def train(
                     torch.save(
                         {
                             "protocol_sha256": protocol_sha256,
-                            "dataset_manifest_sha256": dataset.manifest.get("content_sha256"),
+                            **dataset_identity,
                             "stage": stage,
                             "seed": seed,
                             "step": step,
@@ -478,7 +648,7 @@ def train(
                 {
                     "status": "completed",
                     "protocol_sha256": protocol_sha256,
-                    "dataset_manifest_sha256": dataset.manifest.get("content_sha256"),
+                    **dataset_identity,
                     "stage": stage,
                     "seed": seed,
                     "steps": completed,
@@ -505,6 +675,7 @@ def train(
                 {
                     "status": "interrupted",
                     "protocol_sha256": protocol_sha256,
+                    **dataset_identity,
                     "stage": stage,
                     "seed": seed,
                     "steps_completed": completed,
