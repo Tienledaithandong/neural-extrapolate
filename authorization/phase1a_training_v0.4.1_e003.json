@@ -1,0 +1,46 @@
+{
+  "approval_recorded_at": "2026-11-30T15:14:22Z",
+  "approval_reference": "NeuralExtrapolate \u2014 E002/E003 Three-Seed Learnability Verification",
+  "approved_by": "Human researcher (E002/E003 authorization in this session)",
+  "approved_seeds": [
+    44
+  ],
+  "approved_splits": [
+    "tiny"
+  ],
+  "approved_stages": [
+    "tiny-overfit",
+    "evaluation"
+  ],
+  "authorization_id": "phase1a-training-20261130-pa004-v041-e003",
+  "authorized_runs": 1,
+  "checkpoint_analysis_scope": "E003 selected checkpoint on the 12 accepted D0 training graphs",
+  "cpu_math_threads": 1,
+  "dataset_access": true,
+  "dataset_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "dataset_dir": "data/phase1a/v0.4.1-d0",
+  "dataset_manifest_file_sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+  "dataset_manifest_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "decision": "GO for E003, one fresh tiny-overfit run on CPU FP32 and selected-checkpoint D0 training-set evaluation",
+  "device": "cpu",
+  "evaluation": true,
+  "evaluation_interval_steps": 500,
+  "execution_approval_recorded": true,
+  "experiment_id": "E003",
+  "gpu_authorized": false,
+  "human_approved": true,
+  "initialization": "fresh",
+  "max_optimizer_steps": 5000,
+  "max_training_command_seconds": 1800,
+  "ood_evaluation": false,
+  "ood_generation": false,
+  "output_dir": "results/phase1a/tiny-seed44",
+  "precision": "FP32",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "source_commit": "94045023958d883f8cc7b6e740d750944e1349db",
+  "stages": [
+    "training",
+    "evaluation"
+  ],
+  "training": true
+}

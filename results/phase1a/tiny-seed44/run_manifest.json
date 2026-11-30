@@ -1,0 +1,17 @@
+{
+  "best_internal_tune_first_reach": 1.0,
+  "checkpoint": "results\\phase1a\\tiny-seed44\\checkpoint.pt",
+  "checkpoint_step": 500,
+  "dataset_manifest_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "device": "cpu",
+  "early_stopped": true,
+  "elapsed_seconds": 10.542266699980246,
+  "max_cuda_allocated_bytes": 0,
+  "ood_accessed": false,
+  "parameter_count": 42498,
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "seed": 44,
+  "stage": "tiny-overfit",
+  "status": "completed",
+  "steps": 500
+}

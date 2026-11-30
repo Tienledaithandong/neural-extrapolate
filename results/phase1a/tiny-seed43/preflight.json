@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-c",
+    "import subprocess, sys; sys.exit(subprocess.run([sys.executable, *sys.argv[1:]], timeout=1800).returncode)",
+    "experiments/phase1a/run_training.py",
+    "--config",
+    "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "--stage",
+    "tiny-overfit",
+    "--seed",
+    "43",
+    "--device",
+    "cpu",
+    "--dataset",
+    "data/phase1a/v0.4.1-d0",
+    "--output",
+    "results/phase1a/tiny-seed43",
+    "--authorization",
+    "authorization/phase1a_training_v0.4.1_e002.json"
+  ],
+  "experiment": "E002",
+  "seed": 43,
+  "shared_preflight": "results/phase1a/v0.4.1_g5/preflight.json"
+}

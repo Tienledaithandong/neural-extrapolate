@@ -1,0 +1,18 @@
+{
+  "mypy": {
+    "command": "python -m mypy src tests experiments/phase1a/probe_matching_determinism.py",
+    "files": 39,
+    "status": "PASS"
+  },
+  "pytest": {
+    "command": "python -m pytest -q",
+    "passed": 94,
+    "scope": "Repository unit tests with synthetic CPU fixtures.",
+    "seconds": 45.14,
+    "status": "PASS"
+  },
+  "ruff": {
+    "command": "python -m ruff check .",
+    "status": "PASS"
+  }
+}

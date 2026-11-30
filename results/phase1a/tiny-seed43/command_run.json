@@ -1,0 +1,38 @@
+{
+  "actual_training_runs": 1,
+  "authorization_sha256": "26f76a9a6a4ef5433afcc6105c74f7a11a931ec44e4093a89635000f87a10f55",
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-c",
+    "import subprocess, sys; sys.exit(subprocess.run([sys.executable, *sys.argv[1:]], timeout=1800).returncode)",
+    "experiments/phase1a/run_training.py",
+    "--config",
+    "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "--stage",
+    "tiny-overfit",
+    "--seed",
+    "43",
+    "--device",
+    "cpu",
+    "--dataset",
+    "data/phase1a/v0.4.1-d0",
+    "--output",
+    "results/phase1a/tiny-seed43",
+    "--authorization",
+    "authorization/phase1a_training_v0.4.1_e002.json"
+  ],
+  "command_wall_seconds": 21.715109,
+  "exit_code": 0,
+  "finished_at_utc": "2026-11-30T15:14:44Z",
+  "no_training_process_remaining": true,
+  "peak_memory_method": "sampled Windows PeakWorkingSetSize from the training subprocess",
+  "resource_stop": null,
+  "started_at_utc": "2026-11-30T15:14:22Z",
+  "timed_out": false,
+  "training_child_pids": [
+    8116
+  ],
+  "training_process_peak_observed_rss_bytes": 595783680,
+  "training_wrapper_pid": 25280,
+  "wrapper_peak_observed_rss_bytes": 12582912
+}

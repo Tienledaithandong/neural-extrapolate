@@ -1,0 +1,15 @@
+{
+  "actual_optimizer_steps": 500,
+  "authorization_sha256": "26f76a9a6a4ef5433afcc6105c74f7a11a931ec44e4093a89635000f87a10f55",
+  "decision": "PASS",
+  "experiment": "E002",
+  "failure_taxonomy": null,
+  "graph_exact_count": 12,
+  "graphs": 12,
+  "peak_observed_rss_bytes": 595783680,
+  "runtime_seconds": 21.715109,
+  "seed": 43,
+  "selected_checkpoint_sha256": "2b469c2f9b07da695d84e810142312e9609f25131d9096ec3cfe5d2bcde8757f",
+  "selected_checkpoint_step": 500,
+  "stop_reason": "first scheduled 12/12 evaluation"
+}

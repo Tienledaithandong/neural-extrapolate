@@ -1,0 +1,504 @@
+{
+  "approved_source_commit": "94045023958d883f8cc7b6e740d750944e1349db",
+  "counters": {
+    "accepted_d0_instances": 12,
+    "accepted_d0_milestones": 1,
+    "cumulative_optimizer_steps": 1500,
+    "cumulative_training_runs": 3,
+    "formal_d1_d2_d3_generations": 0,
+    "gpu_experiments": 0,
+    "neural_diagnostic_evaluations": 0,
+    "neural_iid_evaluations": 0,
+    "new_actual_training_runs": 2,
+    "new_authorized_training_runs": 2,
+    "new_optimizer_steps": 1000,
+    "ood_accesses": 0
+  },
+  "d1_recommendation": "GO",
+  "dataset_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "dataset_manifest_file_sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+  "e001_preserved": true,
+  "g5": "PASS",
+  "passed_seeds": 3,
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "registered_seeds": [
+    42,
+    43,
+    44
+  ],
+  "results": [
+    {
+      "actual_optimizer_steps": 500,
+      "authorization_sha256": "99f0d32593fd4700fb1b550041578f425364ac23e7ba550bb56197a855dad9ab",
+      "autonomous_corrected_balanced_accuracy": 1.0,
+      "autonomous_graphs_exact": 12,
+      "autonomous_raw_balanced_accuracy": 1.0,
+      "autonomous_raw_graphs_exact": 12,
+      "checkpoint_sha256": "ba0c1bf3f47472a5c08aecd19ed40f4bb19a444fcfee287fd79b36f0295c567a",
+      "corrected_balanced_accuracy": 1.0,
+      "decision": "PASS",
+      "derived_and_auxiliary_frontier": {
+        "autonomous": {
+          "auxiliary_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          },
+          "derived_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          }
+        },
+        "oracle_conditioned": {
+          "auxiliary_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          },
+          "derived_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          }
+        }
+      },
+      "eligible_node_rounds": 296,
+      "evidence_directory": "results/phase1a/tiny-seed42",
+      "experiment": "E001",
+      "failure_graphs": [],
+      "first_exact_evaluation_step": 500,
+      "first_reach_errors": {
+        "delayed": 0,
+        "exact": 49,
+        "missed": 0,
+        "premature": 0,
+        "reachable_nodes": 49
+      },
+      "frontier_f1": 1.0,
+      "graph_exact_accuracy": 1.0,
+      "graphs": 12,
+      "graphs_with_erroneous_steps": 0,
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "oracle_transition_balanced_error": 0.0,
+      "oracle_transition_balanced_rounds": 5,
+      "peak_observed_rss_bytes": 595443712,
+      "peak_observed_rss_mib": 567.859375,
+      "predicted_convergence_agreement": {
+        "agreement": 1.0,
+        "exact": 12,
+        "total": 12
+      },
+      "prediction_state_errors": {
+        "autonomous": {
+          "corrected_state_error_count": 0,
+          "interventions": {
+            "count": 0.0,
+            "eligible_node_rounds": 296.0,
+            "rate": 0.0
+          },
+          "raw_state_error_count": 0
+        },
+        "oracle_conditioned": {
+          "corrected_state_error_count": 0,
+          "interventions": {
+            "count": 0.0,
+            "eligible_node_rounds": 296.0,
+            "rate": 0.0
+          },
+          "raw_state_error_count": 0
+        }
+      },
+      "raw_balanced_accuracy": 1.0,
+      "registered_evaluation_points": [
+        {
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_loss": 0.00647253543138504,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 500,
+          "train_loss": 0.006488945335149765
+        }
+      ],
+      "seed": 42,
+      "selected_auxiliary_frontier_loss": 0.002669145353138447,
+      "selected_checkpoint_loss": 0.00647253543138504,
+      "selected_checkpoint_step": 500,
+      "selected_visited_loss": 0.0038033900782465935,
+      "stop_reason": "first scheduled 12/12 graph-exact evaluation",
+      "trainer_loop_seconds": 7.591751699976157,
+      "training_command_seconds": 15.434062,
+      "unavailable_during_training": [
+        "per-component training losses",
+        "gradient norms",
+        "per-optimizer-step loss curve"
+      ],
+      "unreachable_false_positive_rate": 0.0,
+      "unreachable_false_positives": 0,
+      "unreachable_nodes": 9
+    },
+    {
+      "actual_optimizer_steps": 500,
+      "authorization_sha256": "26f76a9a6a4ef5433afcc6105c74f7a11a931ec44e4093a89635000f87a10f55",
+      "autonomous_corrected_balanced_accuracy": 1.0,
+      "autonomous_graphs_exact": 12,
+      "autonomous_raw_balanced_accuracy": 1.0,
+      "autonomous_raw_graphs_exact": 12,
+      "checkpoint_sha256": "2b469c2f9b07da695d84e810142312e9609f25131d9096ec3cfe5d2bcde8757f",
+      "corrected_balanced_accuracy": 1.0,
+      "decision": "PASS",
+      "derived_and_auxiliary_frontier": {
+        "autonomous": {
+          "auxiliary_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          },
+          "derived_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          }
+        },
+        "oracle_conditioned": {
+          "auxiliary_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          },
+          "derived_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          }
+        }
+      },
+      "eligible_node_rounds": 296,
+      "evidence_directory": "results/phase1a/tiny-seed43",
+      "experiment": "E002",
+      "failure_graphs": [],
+      "first_exact_evaluation_step": 500,
+      "first_reach_errors": {
+        "delayed": 0,
+        "exact": 49,
+        "missed": 0,
+        "premature": 0,
+        "reachable_nodes": 49
+      },
+      "frontier_f1": 1.0,
+      "graph_exact_accuracy": 1.0,
+      "graphs": 12,
+      "graphs_with_erroneous_steps": 0,
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "oracle_transition_balanced_error": 0.0,
+      "oracle_transition_balanced_rounds": 5,
+      "peak_observed_rss_bytes": 595783680,
+      "peak_observed_rss_mib": 568.18359375,
+      "predicted_convergence_agreement": {
+        "agreement": 1.0,
+        "exact": 12,
+        "total": 12
+      },
+      "prediction_state_errors": {
+        "autonomous": {
+          "corrected_state_error_count": 0,
+          "interventions": {
+            "count": 0.0,
+            "eligible_node_rounds": 296.0,
+            "rate": 0.0
+          },
+          "raw_state_error_count": 0
+        },
+        "oracle_conditioned": {
+          "corrected_state_error_count": 0,
+          "interventions": {
+            "count": 0.0,
+            "eligible_node_rounds": 296.0,
+            "rate": 0.0
+          },
+          "raw_state_error_count": 0
+        }
+      },
+      "raw_balanced_accuracy": 1.0,
+      "registered_evaluation_points": [
+        {
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_loss": 0.0066690752282738686,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 500,
+          "train_loss": 0.006686506327241659
+        }
+      ],
+      "seed": 43,
+      "selected_auxiliary_frontier_loss": 0.002633066847920418,
+      "selected_checkpoint_loss": 0.0066690752282738686,
+      "selected_checkpoint_step": 500,
+      "selected_visited_loss": 0.004036008380353451,
+      "stop_reason": "first scheduled 12/12 evaluation",
+      "trainer_loop_seconds": 13.653822799999034,
+      "training_command_seconds": 21.715109,
+      "unavailable_during_training": [
+        "per-component training losses",
+        "gradient norms",
+        "per-optimizer-step loss curve"
+      ],
+      "unreachable_false_positive_rate": 0.0,
+      "unreachable_false_positives": 0,
+      "unreachable_nodes": 9
+    },
+    {
+      "actual_optimizer_steps": 500,
+      "authorization_sha256": "deac31db1ddb227cde061a72c887dd93a9510ee13865e12b2d86a479a95e9f4f",
+      "autonomous_corrected_balanced_accuracy": 1.0,
+      "autonomous_graphs_exact": 12,
+      "autonomous_raw_balanced_accuracy": 1.0,
+      "autonomous_raw_graphs_exact": 12,
+      "checkpoint_sha256": "40e9c3afcf0fda75b8e91900d2dc1f575003aacf394d865a619b0d284adbd82d",
+      "corrected_balanced_accuracy": 1.0,
+      "decision": "PASS",
+      "derived_and_auxiliary_frontier": {
+        "autonomous": {
+          "auxiliary_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          },
+          "derived_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          }
+        },
+        "oracle_conditioned": {
+          "auxiliary_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          },
+          "derived_frontier": {
+            "f1": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "true_positive": 37,
+            "valid": true
+          }
+        }
+      },
+      "eligible_node_rounds": 296,
+      "evidence_directory": "results/phase1a/tiny-seed44",
+      "experiment": "E003",
+      "failure_graphs": [],
+      "first_exact_evaluation_step": 500,
+      "first_reach_errors": {
+        "delayed": 0,
+        "exact": 49,
+        "missed": 0,
+        "premature": 0,
+        "reachable_nodes": 49
+      },
+      "frontier_f1": 1.0,
+      "graph_exact_accuracy": 1.0,
+      "graphs": 12,
+      "graphs_with_erroneous_steps": 0,
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "oracle_transition_balanced_error": 0.0,
+      "oracle_transition_balanced_rounds": 5,
+      "peak_observed_rss_bytes": 595456000,
+      "peak_observed_rss_mib": 567.87109375,
+      "predicted_convergence_agreement": {
+        "agreement": 1.0,
+        "exact": 12,
+        "total": 12
+      },
+      "prediction_state_errors": {
+        "autonomous": {
+          "corrected_state_error_count": 0,
+          "interventions": {
+            "count": 0.0,
+            "eligible_node_rounds": 296.0,
+            "rate": 0.0
+          },
+          "raw_state_error_count": 0
+        },
+        "oracle_conditioned": {
+          "corrected_state_error_count": 0,
+          "interventions": {
+            "count": 0.0,
+            "eligible_node_rounds": 296.0,
+            "rate": 0.0
+          },
+          "raw_state_error_count": 0
+        }
+      },
+      "raw_balanced_accuracy": 1.0,
+      "registered_evaluation_points": [
+        {
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_loss": 0.006805111654102802,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 500,
+          "train_loss": 0.006822644267231226
+        }
+      ],
+      "seed": 44,
+      "selected_auxiliary_frontier_loss": 0.0028124405071139336,
+      "selected_checkpoint_loss": 0.006805111654102802,
+      "selected_checkpoint_step": 500,
+      "selected_visited_loss": 0.003992671146988869,
+      "stop_reason": "first scheduled 12/12 evaluation",
+      "trainer_loop_seconds": 10.542266699980246,
+      "training_command_seconds": 18.431874,
+      "unavailable_during_training": [
+        "per-component training losses",
+        "gradient norms",
+        "per-optimizer-step loss curve"
+      ],
+      "unreachable_false_positive_rate": 0.0,
+      "unreachable_false_positives": 0,
+      "unreachable_nodes": 9
+    }
+  ],
+  "statistics": {
+    "actual_optimizer_steps": {
+      "maximum": 500,
+      "mean": 500,
+      "minimum": 500,
+      "n": 3,
+      "sample_standard_deviation": 0.0,
+      "undefined": 0
+    },
+    "corrected_balanced_accuracy": {
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "n": 3,
+      "sample_standard_deviation": 0.0,
+      "undefined": 0
+    },
+    "frontier_f1": {
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "n": 3,
+      "sample_standard_deviation": 0.0,
+      "undefined": 0
+    },
+    "graph_exact_accuracy": {
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "n": 3,
+      "sample_standard_deviation": 0.0,
+      "undefined": 0
+    },
+    "monotonicity_interventions": {
+      "maximum": 0,
+      "mean": 0,
+      "minimum": 0,
+      "n": 3,
+      "sample_standard_deviation": 0.0,
+      "undefined": 0
+    },
+    "peak_observed_rss_mib": {
+      "maximum": 568.18359375,
+      "mean": 567.9713541666666,
+      "minimum": 567.859375,
+      "n": 3,
+      "sample_standard_deviation": 0.18389824040898498,
+      "undefined": 0
+    },
+    "raw_balanced_accuracy": {
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "n": 3,
+      "sample_standard_deviation": 0.0,
+      "undefined": 0
+    },
+    "selected_checkpoint_loss": {
+      "maximum": 0.006805111654102802,
+      "mean": 0.00664890743792057,
+      "minimum": 0.00647253543138504,
+      "n": 3,
+      "sample_standard_deviation": 0.00016720284329252463,
+      "undefined": 0
+    },
+    "trainer_loop_seconds": {
+      "maximum": 13.653822799999034,
+      "mean": 10.595947066651812,
+      "minimum": 7.591751699976157,
+      "n": 3,
+      "sample_standard_deviation": 3.0313920386115747,
+      "undefined": 0
+    },
+    "training_command_seconds": {
+      "maximum": 21.715109,
+      "mean": 18.527015000000002,
+      "minimum": 15.434062,
+      "n": 3,
+      "sample_standard_deviation": 3.1416041621221162,
+      "undefined": 0
+    },
+    "unreachable_false_positives": {
+      "maximum": 0,
+      "mean": 0,
+      "minimum": 0,
+      "n": 3,
+      "sample_standard_deviation": 0.0,
+      "undefined": 0
+    }
+  },
+  "statistics_note": "Sample standard deviation across three registered seeds on the same D0 training graphs.",
+  "undefined_metrics": "Balanced error is undefined for rounds without both classes. Null first-error step means no observed error. Nonlogged training metrics are unavailable."
+}

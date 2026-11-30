@@ -1,0 +1,746 @@
+{
+  "analysis_wall_seconds": 0.4957373999932315,
+  "checkpoint_bytes": 529269,
+  "checkpoint_sha256": "40e9c3afcf0fda75b8e91900d2dc1f575003aacf394d865a619b0d284adbd82d",
+  "checkpoint_step": 500,
+  "dataset_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+  "device": "cpu",
+  "existing_evaluator": {
+    "autonomous_correction_count": 0,
+    "autonomous_correction_rate": 0.0,
+    "autonomous_frontier_f1": 1.0,
+    "checkpoint_step": 500,
+    "g6_criterion_met": false,
+    "g6_raw_balanced_accuracy": 1.0,
+    "g6_valid": true,
+    "g7_criterion_met": false,
+    "g7_graph_exact_first_reach": 1.0,
+    "g7_graphs_exact": 12,
+    "graphs": 12,
+    "oracle_correction_count": 0,
+    "oracle_correction_rate": 0.0,
+    "oracle_frontier_f1": 1.0,
+    "seed": 44,
+    "split": "tiny",
+    "unreachable_false_positive_rate": 0.0
+  },
+  "integrity": "PASS",
+  "optimizer_steps_during_analysis": 0,
+  "optimizer_steps_from_checkpoint_state": [
+    500
+  ],
+  "per_graph": [
+    {
+      "bfs_depth": 2,
+      "corrected_visited_state_errors": 0,
+      "family": "path",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0000-path",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 4,
+      "predicted_first_empty_frontier_round": 3,
+      "predicted_first_reach": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "raw_first_reach": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 1,
+      "true_first_reach": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "true_terminal_no_change_round": 3,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 2,
+      "corrected_visited_state_errors": 0,
+      "family": "cycle",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0001-cycle",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 5,
+      "predicted_first_empty_frontier_round": 3,
+      "predicted_first_reach": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "raw_first_reach": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 0,
+      "true_first_reach": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "true_terminal_no_change_round": 3,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 2,
+      "corrected_visited_state_errors": 0,
+      "family": "tree",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0002-tree",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 8,
+      "predicted_first_empty_frontier_round": 3,
+      "predicted_first_reach": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "raw_first_reach": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 6,
+      "true_first_reach": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "true_terminal_no_change_round": 3,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 3,
+      "corrected_visited_state_errors": 0,
+      "family": "grid",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0003-grid",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 6,
+      "predicted_first_empty_frontier_round": 4,
+      "predicted_first_reach": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "raw_first_reach": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 0,
+      "true_first_reach": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "true_terminal_no_change_round": 4,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 2,
+      "corrected_visited_state_errors": 0,
+      "family": "disconnected",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0004-disconnected",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 5,
+      "predicted_first_empty_frontier_round": 3,
+      "predicted_first_reach": [
+        -1,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "raw_first_reach": [
+        -1,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 2,
+      "true_first_reach": [
+        -1,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "true_terminal_no_change_round": 3,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 1,
+      "corrected_visited_state_errors": 0,
+      "family": "disconnected",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0005-disconnected",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 4,
+      "predicted_first_empty_frontier_round": 2,
+      "predicted_first_reach": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "raw_first_reach": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 0,
+      "true_first_reach": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "true_terminal_no_change_round": 2,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 0,
+      "corrected_visited_state_errors": 0,
+      "family": "isolated",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0006-isolated",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 5,
+      "predicted_first_empty_frontier_round": 1,
+      "predicted_first_reach": [
+        -1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "raw_first_reach": [
+        -1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 4,
+      "true_first_reach": [
+        -1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "true_terminal_no_change_round": 1,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 2,
+      "corrected_visited_state_errors": 0,
+      "family": "isolated",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0007-isolated",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 4,
+      "predicted_first_empty_frontier_round": 3,
+      "predicted_first_reach": [
+        0,
+        1,
+        2,
+        -1
+      ],
+      "raw_first_reach": [
+        0,
+        1,
+        2,
+        -1
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 0,
+      "true_first_reach": [
+        0,
+        1,
+        2,
+        -1
+      ],
+      "true_terminal_no_change_round": 3,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 3,
+      "corrected_visited_state_errors": 0,
+      "family": "tie",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0008-tie",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 5,
+      "predicted_first_empty_frontier_round": 4,
+      "predicted_first_reach": [
+        2,
+        1,
+        0,
+        1,
+        3
+      ],
+      "raw_first_reach": [
+        2,
+        1,
+        0,
+        1,
+        3
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 2,
+      "true_first_reach": [
+        2,
+        1,
+        0,
+        1,
+        3
+      ],
+      "true_terminal_no_change_round": 4,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 2,
+      "corrected_visited_state_errors": 0,
+      "family": "tie",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0009-tie",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 4,
+      "predicted_first_empty_frontier_round": 3,
+      "predicted_first_reach": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "raw_first_reach": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 0,
+      "true_first_reach": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "true_terminal_no_change_round": 3,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 1,
+      "corrected_visited_state_errors": 0,
+      "family": "directed_dag",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0010-directed_dag",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 4,
+      "predicted_first_empty_frontier_round": 2,
+      "predicted_first_reach": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "raw_first_reach": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 0,
+      "true_first_reach": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "true_terminal_no_change_round": 2,
+      "unreachable_node_violations": []
+    },
+    {
+      "bfs_depth": 3,
+      "corrected_visited_state_errors": 0,
+      "family": "directed_dag",
+      "first_erroneous_computation_step": null,
+      "first_raw_erroneous_computation_step": null,
+      "first_reach_exact": true,
+      "graph_id": "phase1a-tiny-0011-directed_dag",
+      "monotonicity_intervention_rate": 0.0,
+      "monotonicity_interventions": 0,
+      "nodes": 4,
+      "predicted_first_empty_frontier_round": 4,
+      "predicted_first_reach": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_first_reach": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_unreachable_node_violations": [],
+      "raw_visited_state_errors": 0,
+      "source": 0,
+      "true_first_reach": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "true_terminal_no_change_round": 4,
+      "unreachable_node_violations": []
+    }
+  ],
+  "precision": "FP32",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "registered_evaluation_points": [
+    {
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "internal_tune_loss": 0.006805111654102802,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 500,
+      "train_loss": 0.006822644267231226
+    }
+  ],
+  "scope": "Training-set evaluation on all 12 accepted D0 graphs",
+  "selected_checkpoint_metrics": {
+    "autonomous_corrected_rollout_error": {
+      "mean_balanced_error": 0.0,
+      "rounds": [
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 1
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 2
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 3
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 4
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 34,
+          "hamming_error": 0.0,
+          "round": 5
+        },
+        {
+          "balanced_error": null,
+          "eligible_node_rounds": 14,
+          "hamming_error": 0.0,
+          "round": 6
+        },
+        {
+          "balanced_error": null,
+          "eligible_node_rounds": 8,
+          "hamming_error": 0.0,
+          "round": 7
+        },
+        {
+          "balanced_error": null,
+          "eligible_node_rounds": 8,
+          "hamming_error": 0.0,
+          "round": 8
+        }
+      ],
+      "rounds_with_both_classes": 5
+    },
+    "autonomous_graphs_exact": 12,
+    "autonomous_raw_graphs_exact": 12,
+    "checkpoint_oracle_conditioned_loss": {
+      "auxiliary_frontier": 0.0028124405071139336,
+      "auxiliary_frontier_positive_weight": 7.0,
+      "total": 0.006805111654102802,
+      "visited": 0.003992671146988869,
+      "visited_positive_weight": 1.0
+    },
+    "eligible_node_rounds": 296,
+    "first_reach_errors": {
+      "delayed": 0,
+      "exact": 49,
+      "missed": 0,
+      "premature": 0,
+      "reachable_nodes": 49
+    },
+    "graphs": 12,
+    "oracle_conditioned_transition_error_with_latent_carryover": {
+      "mean_balanced_error": 0.0,
+      "rounds": [
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 1
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 2
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 3
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 58,
+          "hamming_error": 0.0,
+          "round": 4
+        },
+        {
+          "balanced_error": 0.0,
+          "eligible_node_rounds": 34,
+          "hamming_error": 0.0,
+          "round": 5
+        },
+        {
+          "balanced_error": null,
+          "eligible_node_rounds": 14,
+          "hamming_error": 0.0,
+          "round": 6
+        },
+        {
+          "balanced_error": null,
+          "eligible_node_rounds": 8,
+          "hamming_error": 0.0,
+          "round": 7
+        },
+        {
+          "balanced_error": null,
+          "eligible_node_rounds": 8,
+          "hamming_error": 0.0,
+          "round": 8
+        }
+      ],
+      "rounds_with_both_classes": 5
+    },
+    "predicted_convergence_agreement": {
+      "agreement": 1.0,
+      "exact": 12,
+      "total": 12
+    },
+    "unreachable_node_false_positive_rate": 0.0,
+    "unreachable_nodes": 9,
+    "visited_and_frontier": {
+      "autonomous": {
+        "auxiliary_frontier": {
+          "f1": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "true_positive": 37,
+          "valid": true
+        },
+        "corrected": {
+          "balanced_accuracy": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "true_negative": 61,
+          "true_negative_rate": 1.0,
+          "true_positive": 235,
+          "true_positive_rate": 1.0,
+          "valid": true
+        },
+        "corrected_state_error_count": 0,
+        "derived_frontier": {
+          "f1": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "true_positive": 37,
+          "valid": true
+        },
+        "interventions": {
+          "count": 0.0,
+          "eligible_node_rounds": 296.0,
+          "rate": 0.0
+        },
+        "raw": {
+          "balanced_accuracy": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "true_negative": 61,
+          "true_negative_rate": 1.0,
+          "true_positive": 235,
+          "true_positive_rate": 1.0,
+          "valid": true
+        },
+        "raw_state_error_count": 0
+      },
+      "oracle_conditioned": {
+        "auxiliary_frontier": {
+          "f1": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "true_positive": 37,
+          "valid": true
+        },
+        "corrected": {
+          "balanced_accuracy": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "true_negative": 61,
+          "true_negative_rate": 1.0,
+          "true_positive": 235,
+          "true_positive_rate": 1.0,
+          "valid": true
+        },
+        "corrected_state_error_count": 0,
+        "derived_frontier": {
+          "f1": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "true_positive": 37,
+          "valid": true
+        },
+        "interventions": {
+          "count": 0.0,
+          "eligible_node_rounds": 296.0,
+          "rate": 0.0
+        },
+        "raw": {
+          "balanced_accuracy": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "true_negative": 61,
+          "true_negative_rate": 1.0,
+          "true_positive": 235,
+          "true_positive_rate": 1.0,
+          "valid": true
+        },
+        "raw_state_error_count": 0
+      }
+    }
+  },
+  "unavailable_during_training": [
+    "per-component training losses",
+    "gradient norms",
+    "per-optimizer-step loss curve"
+  ],
+  "undefined_values": "null represents an undefined metric when its required classes or denominator are absent"
+}
