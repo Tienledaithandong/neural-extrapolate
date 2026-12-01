@@ -1,0 +1,20 @@
+{
+  "cause": "production target arrays were sliced from t=0; registered S001 metric compares output t to target t+1",
+  "corrected_aux_mismatches": 0,
+  "corrected_corrected_mismatches": 0,
+  "corrected_derived_mismatches": 0,
+  "corrected_raw_mismatches": 0,
+  "corrected_valid_positions": 84849,
+  "disclosure": "This is a post-forward offline revalidation, not the frozen production validator. The production failure remains authoritative for protocol conformance.",
+  "discovered_at_utc": "2026-12-01T11:05:02.861141Z",
+  "model_forward_repeated": false,
+  "monotonicity_interventions": 0,
+  "production_raw_mismatches": 478,
+  "production_status": "EXACTNESS_FAILED",
+  "protocol_sha256": "e087844620210334876015ccfa2db3b1b024cca1daf39de5df0718edb0f6c0c4",
+  "raw_trace_preserved": true,
+  "registered_reference": "src/evaluation/phase1a_s001.py lines 259-261 use time_mask[:,1:], target_visited[:,1:], target_frontier[:,1:]",
+  "seed": 43,
+  "status": "VALIDATION_ALIGNMENT_DEFECT_PRESERVED",
+  "trace_sha256": "4941afc6fec686b21b3146d3ef4264600f19f7e9efdda5d13bbbbb6a46c76a15"
+}

@@ -1,0 +1,64 @@
+{
+  "auxiliary_mismatches": 962,
+  "corrected_mismatches": 478,
+  "derived_frontier_mismatches": 962,
+  "monotonicity_interventions": 0,
+  "per_graph": [
+    {
+      "auxiliary_mismatches": 63,
+      "corrected_mismatches": 31,
+      "derived_frontier_mismatches": 63,
+      "graph_id": "s001-path-032-s000",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 31,
+      "valid_positions": 1056
+    },
+    {
+      "auxiliary_mismatches": 63,
+      "corrected_mismatches": 31,
+      "derived_frontier_mismatches": 63,
+      "graph_id": "s001-path-032-s015",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 31,
+      "valid_positions": 1056
+    },
+    {
+      "auxiliary_mismatches": 511,
+      "corrected_mismatches": 255,
+      "derived_frontier_mismatches": 511,
+      "graph_id": "s001-path-256-s000",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 255,
+      "valid_positions": 65536
+    },
+    {
+      "auxiliary_mismatches": 255,
+      "corrected_mismatches": 127,
+      "derived_frontier_mismatches": 255,
+      "graph_id": "s001-tree-128-d016-backbone_root",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 127,
+      "valid_positions": 16512
+    },
+    {
+      "auxiliary_mismatches": 23,
+      "corrected_mismatches": 11,
+      "derived_frontier_mismatches": 23,
+      "graph_id": "phase1a-development_diagnostic-0098-directed_dag",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 11,
+      "valid_positions": 272
+    },
+    {
+      "auxiliary_mismatches": 47,
+      "corrected_mismatches": 23,
+      "derived_frontier_mismatches": 47,
+      "graph_id": "phase1a-development_diagnostic-0068-isolated",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 23,
+      "valid_positions": 650
+    }
+  ],
+  "raw_mismatches": 478,
+  "valid_positions": 85082
+}
