@@ -1,0 +1,101 @@
+{
+  "files": [
+    {
+      "path": "configs/phase1a/m001_invariants_v0.1.0.json",
+      "bytes": 7768,
+      "sha256": "96e4fda2ca76d28e7261892b624e09afa6bd28435bc1faadad9b761290f529ed"
+    },
+    {
+      "path": "authorization/phase1a_m001_invariants_v0.1.0.json",
+      "bytes": 6948,
+      "sha256": "e1f2ac6a568edc7d19a539a8f42db601861e636191d6672a241ac4d8d8434bda"
+    },
+    {
+      "path": "src/analysis/m001_trace.py",
+      "bytes": 38764,
+      "sha256": "a4e410d3776b9f28222b44163cadb3127b7bf6c40354708cde1e7c3c56ce4182"
+    },
+    {
+      "path": "src/analysis/m001_monitor.py",
+      "bytes": 4105,
+      "sha256": "b68b906d78c1ea23fe70773f388df12c1c8bb41223c9c26376b1fc522938a9bd"
+    },
+    {
+      "path": "experiments/phase1a/m001_trace.py",
+      "bytes": 11425,
+      "sha256": "08f22bf5abce62b330fbc049e8ad0ef0526d3a2288959e14baecff1022be6b5d"
+    },
+    {
+      "path": "experiments/phase1a/m001_run.py",
+      "bytes": 1288,
+      "sha256": "b9d54727772eccc58dc930f2a5b713347d0cad70d55a3840ba90ed0fdc3592b6"
+    },
+    {
+      "path": "experiments/phase1a/m001_monitor_check.py",
+      "bytes": 2349,
+      "sha256": "31142f06cdd247d5f04cbcb2a0873acfcb730cff46b0720b8fb058b2253457c0"
+    },
+    {
+      "path": "experiments/phase1a/m001_audit.py",
+      "bytes": 6094,
+      "sha256": "bf4029e52c8ccdd8034648ede921103db0ff2fae5694d393f9858feb9c0de2ee"
+    },
+    {
+      "path": "tests/test_m001.py",
+      "bytes": 3695,
+      "sha256": "09ae0b4d8a4596ee8e6d995596816a572eb26eb17ac7823cac70172b08e32047"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/monitor_check/normal.json",
+      "bytes": 594,
+      "sha256": "781d918a446bd297ed6b3f75cbc02e37d0da1df41f416e95fa280132a55eacf9"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/monitor_check/memory_limit.json",
+      "bytes": 629,
+      "sha256": "a7b8dc38caa4ddf79f3fd82a054dfd937acd0b8af1e6f95ffcb5fa33b9ee61a6"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/monitor_check/summary.json",
+      "bytes": 1411,
+      "sha256": "69276ae130a86ad4009ebf76a41e4d4414f2f0a294ed5add7bd99342ea5134f3"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/preflight/artifact_audit.json",
+      "bytes": 3420,
+      "sha256": "7c6f2f24d3a27c880eea46819ec871df0168a24904f98453677f7f727acad17f"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/primary/seed-42/status.json",
+      "bytes": 435,
+      "sha256": "50531a096287e5bb191bd50cd65fafb36426dc647e5473836cb978b4789f39ee"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/monitor/seed-42.json",
+      "bytes": 569,
+      "sha256": "a384c38fa514671799ed1af8d600b3203a1c96b3922b0c8ad577281fd68a2851"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/failure.json",
+      "bytes": 2189,
+      "sha256": "f660b7f6cfb868292f1ad7d80d8a3e70350c1e9be16fd586addfb31461aa2190"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/M001.md",
+      "bytes": 12947,
+      "sha256": "7d4ec82da26a35467b432788459e8b680c3e1d5ec3c70365e140b11c20209f73"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/quality.json",
+      "bytes": 1121,
+      "sha256": "37546b039db5ced5badf7384f28b6a97ebd1a227cb0499a5cd35a886d41f414c"
+    },
+    {
+      "path": "results/phase1a/m001-invariants/counters_after.json",
+      "bytes": 603,
+      "sha256": "aaa557abc25cb428e2fa0603bf2f253181472e6f7edfbf14e47b7d4cb65c3ab3"
+    }
+  ],
+  "status": "INCONCLUSIVE",
+  "note": "Hashes cover the preserved M001 protocol, authorization, code, preflight audit, failed execution, and final report."
+}

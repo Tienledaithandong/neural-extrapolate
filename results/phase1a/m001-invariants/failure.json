@@ -1,0 +1,42 @@
+{
+  "status": "FAILED_POST_INFERENCE_VALIDATION",
+  "protocol_sha256": "96e4fda2ca76d28e7261892b624e09afa6bd28435bc1faadad9b761290f529ed",
+  "authorization_sha256": "e1f2ac6a568edc7d19a539a8f42db601861e636191d6672a241ac4d8d8434bda",
+  "authorized_source_commit": "8d5f96829c8d39ed4f777a4801c386fbe3c3d9c4",
+  "seed": 42,
+  "stage": "post-forward exactness validation in experiments/phase1a/m001_trace.py::_exactness",
+  "forward_completed": true,
+  "trace_persisted": false,
+  "autonomous_rollouts_executed": 6,
+  "model_forward_calls": 1,
+  "repeat_inference_performed": false,
+  "error_type": "IndexError",
+  "error_message": "boolean index did not match indexed array along axis 0; size of axis is 256 but size of corresponding boolean axis is 1",
+  "cause": "The valid-position mask was built with shape [B, 1, N] instead of [B, T, N], so it could not index [B, T, N] arrays. This is an analysis-validation defect, not a model, checkpoint, instance, or resource failure.",
+  "monitor": {
+    "path": "results/phase1a/m001-invariants/monitor/seed-42.json",
+    "status": "child_failed",
+    "exit_code": 1,
+    "wall_seconds": 9.620410200033803,
+    "peak_process_tree_working_set_bytes": 580280320,
+    "samples": 161,
+    "max_wall_seconds": 300.0,
+    "max_working_set_bytes": 4294967296
+  },
+  "history_status_file": "results/phase1a/m001-invariants/primary/seed-42/status.json",
+  "history_status_note": "status.json records RUNNING because the process failed before the final status update; this failure record is authoritative.",
+  "budget_after_failure": {
+    "new_autonomous_graph_rollouts_charged": 6,
+    "new_autonomous_graph_rollouts_remaining": 12,
+    "model_forward_calls_charged": 1,
+    "model_forward_calls_remaining": 2,
+    "valid_m001_traces": 0,
+    "oracle_graph_rollouts": 0,
+    "permutation_rollouts": 0,
+    "optimizer_steps": 0,
+    "new_graphs": 0,
+    "gpu_experiments": 0,
+    "ood_accesses": 0
+  },
+  "decision": "Do not rerun seed 42 and do not execute seeds 43 or 44 under the frozen v0.1.0 authorization. Preserve the failed attempt and report a blocker; a corrected protocol and fresh human authorization would be required for any continuation."
+}

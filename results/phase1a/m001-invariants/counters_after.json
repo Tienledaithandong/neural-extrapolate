@@ -1,0 +1,22 @@
+{
+  "counters": {
+    "new_graphs": 0,
+    "new_autonomous_traces": 0,
+    "autonomous_graph_rollouts_executed": 6,
+    "model_forward_calls": 1,
+    "oracle_graph_rollouts": 0,
+    "permutation_rollouts": 0,
+    "repeat_inference": 0,
+    "optimizer_steps": 0,
+    "predictor_or_probe_fits": 0,
+    "gpu_experiments": 0,
+    "ood_accesses": 0,
+    "accepted_formal_graphs": 492,
+    "accepted_d3_instances": 0,
+    "historical_optimizer_steps": 12500,
+    "historical_training_launches": 8,
+    "s001_autonomous_graph_rollouts": 144,
+    "s001_model_forward_calls": 6
+  },
+  "status": "INCONCLUSIVE"
+}

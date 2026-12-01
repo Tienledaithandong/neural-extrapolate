@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "experiments/phase1a/m001_trace.py",
+    "--seed",
+    "42",
+    "--authorization",
+    "authorization/phase1a_m001_invariants_v0.1.0.json",
+    "--output-dir",
+    "results/phase1a/m001-invariants/primary"
+  ],
+  "detail": "child exit code 1",
+  "exit_code": 1,
+  "max_wall_seconds": 300.0,
+  "max_working_set_bytes": 4294967296,
+  "peak_process_tree_working_set_bytes": 580280320,
+  "sample_interval_seconds": 0.05,
+  "samples": 161,
+  "status": "child_failed",
+  "wall_seconds": 9.620410200033803
+}

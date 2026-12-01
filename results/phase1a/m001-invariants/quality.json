@@ -1,0 +1,31 @@
+{
+  "status": "INCONCLUSIVE",
+  "disposition_reason": "The only authorized attempt completed one forward but failed post-forward validation before persisting a trace; rerunning would be repeat inference, so no valid hidden-state evidence exists.",
+  "valid_m001_traces": 0,
+  "m001_autonomous_graph_rollouts_executed": 6,
+  "m001_model_forward_calls": 1,
+  "m001_autonomous_graph_rollouts_remaining": 12,
+  "m001_model_forward_calls_remaining": 2,
+  "m001_repeat_inference": 0,
+  "m001_new_graphs": 0,
+  "m001_oracle_graph_rollouts": 0,
+  "m001_permutation_rollouts": 0,
+  "m001_optimizer_steps": 0,
+  "m001_predictor_or_probe_fits": 0,
+  "m001_gpu_experiments": 0,
+  "m001_ood_accesses": 0,
+  "accepted_formal_graphs": 492,
+  "accepted_d3_instances": 0,
+  "s001_audit": {
+    "status": "PASS",
+    "graph_exact_pairs": 144,
+    "valid_positions": 3750912,
+    "mismatches": 0,
+    "monotonicity_interventions": 0,
+    "resource_status": "PASS_WITH_RESOURCE_MONITORING_DEVIATION"
+  },
+  "failed_seed": 42,
+  "failed_stage": "post-forward exactness validation",
+  "failure_record": "failure.json",
+  "report": "M001.md"
+}
