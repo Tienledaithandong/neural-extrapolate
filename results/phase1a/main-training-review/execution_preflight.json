@@ -1,0 +1,183 @@
+{
+  "approved_source_commit": "a3335c771a63ef26f33a79c84290f6d05f700242",
+  "authorizations": {
+    "E005": {
+      "path": "authorization/phase1a_training_v0.4.1_e005.json",
+      "sha256": "21523569700afdebb1136c66fc78deacd1ffb3d3ad148f82ed7148744c3fd314"
+    },
+    "E006": {
+      "path": "authorization/phase1a_training_v0.4.1_e006.json",
+      "sha256": "66369d86d51bd29d24882cf61a74cd3a6039886a0f4a4be776dd9185ad53c43d"
+    }
+  },
+  "bind": {
+    "dataset_manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "dataset_manifest_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "training_view_content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "training_view_manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa"
+  },
+  "checkpoint_eligibility_review": "E004 has a valid best-preserved checkpoint and incomplete run provenance. No interrupted-checkpoint exception or cross-seed stopping requirement is stated. Formal held-out eligibility remains unresolved and blocked pending review.",
+  "device": "CPU",
+  "effective_torch_interop_threads": 8,
+  "effective_torch_intraop_threads": 8,
+  "fresh_initialization": true,
+  "initial_clean_worktree": true,
+  "launcher": "native_scheduler",
+  "launcher_lifecycle": "Native Windows launch outside the agent command lifetime; transcript and execution status are separately durable.",
+  "limits": {
+    "aggregate_step_limit": 75000,
+    "aggregate_wall_limit_seconds": 10800,
+    "max_checkpoint_bytes": 100000000,
+    "max_wall_seconds_per_run": 1800,
+    "prior_checkpoint_bytes": 2117332,
+    "prior_launches": 4,
+    "prior_optimizer_steps_range": [
+      4000,
+      4500
+    ],
+    "prior_wall_seconds_upper": 1855.581045,
+    "projected_launches_upper": 6,
+    "projected_optimizer_steps_upper": 44500,
+    "projected_wall_seconds_upper": 5455.581045
+  },
+  "native_scheduler_probe_status": {
+    "LastTaskResult": 0,
+    "Limit": "PT31M",
+    "State": "Ready",
+    "Triggers": 0
+  },
+  "packages": {
+    "mypy": "2.4.1",
+    "networkx": "3.6.1",
+    "numpy": "2.5.2",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "ruff": "0.17.3",
+    "torch": "2.11.0+cu128"
+  },
+  "parents": {
+    "approved_d0_d1_g5_phase0_and_view_files": 82,
+    "e004_checkpoint_sha256": "0d8e738059fedfffbb4aeb3068acb8716801112f310756c241121cc377dab926",
+    "e004_evidence_sha256": "b293a30fdf95b5d146ee752bfafb822cd61bd3409082d5334a5e0465f45dff52",
+    "e004_frozen_files": 15,
+    "e004_interruption": {
+      "completion_manifest_present": false,
+      "declared_training_timeout_observed": false,
+      "exact_training_wall_seconds": null,
+      "launch_acknowledgement_to_stop_seconds": 537.579,
+      "official_trainer_exit_observable": false,
+      "original_capture_stderr_bytes": 0,
+      "original_capture_stdout_bytes": 0,
+      "prior_progress_wait": {
+        "scope": "Harness progress wait",
+        "timed_out_at_utc": "2026-11-30T16:30:56.306Z",
+        "tool_item_id": "call_d88deaf660b648cf8c7389cc",
+        "tool_timeout_milliseconds": 120000,
+        "training_checkpoint_written_afterward": true
+      },
+      "process_status_report_present": false,
+      "provider_turn_interrupted_at_utc": "2026-11-30T16:33:44.205Z",
+      "provider_turn_interrupted_event_sequence": 161680,
+      "run_attempt_interrupted_event_sequence": 161682,
+      "run_interrupted_at_utc": "2026-11-30T16:33:44.432Z",
+      "run_interrupted_event_sequence": 161686,
+      "stop_accepted_at_utc": "2026-11-30T16:33:43.898Z",
+      "stop_command_id": "8c01855a-7886-44e1-b2f6-8539625e7772",
+      "stop_command_status": "accepted",
+      "stop_command_type": "thread.stop",
+      "stop_requested_event_sequence": 161673,
+      "training_exit_code": null,
+      "type": "external_thread_stop",
+      "wait_aborted_at_utc": "2026-11-30T16:33:44.196Z",
+      "wait_error": "Error: wait aborted",
+      "wait_tool_item_id": "call_e3a252c135ea44f8acebda24:ptc:1",
+      "wrapper_tool_canceled_at_utc": "2026-11-30T16:33:44.203Z",
+      "wrapper_tool_error": "Error: tool call aborted: execution canceled",
+      "wrapper_tool_item_id": "call_e3a252c135ea44f8acebda24"
+    },
+    "e004_resource_snapshot": {
+      "checkpoint_storage_bytes": 529525,
+      "checkpoint_storage_limit_mb": 100,
+      "completion_manifest_present": false,
+      "events_created_at_utc": "2026-11-30T16:24:51.795843+00:00",
+      "exact_command_wall_seconds": null,
+      "exact_peak_unavailable": true,
+      "exit_status": null,
+      "harness_stop_acceptance_at_utc": "2026-11-30T16:33:43.898000+00:00",
+      "harness_trace_artifact": "results/phase1a/main-seed42/harness_trace.json",
+      "last_checkpoint_write_at_utc": "2026-11-30T16:33:22.809508+00:00",
+      "last_logged_event_write_at_utc": "2026-11-30T16:33:22.806878+00:00",
+      "max_command_wall_seconds": 1800,
+      "maximum_observed_working_set_sample_bytes": 827596800,
+      "observed_capture_to_last_event_seconds": 515.090583,
+      "observed_launch_to_stop_seconds": 537.579,
+      "original_harness_launch_at_utc": "2026-11-30T16:24:46.319000+00:00",
+      "original_trainer_pid": 21364,
+      "original_wrapper_pid": 9544,
+      "peak_observed_training_rss_bytes": null,
+      "recorded_math_threads": 8,
+      "stdout_capture_created_at_utc": "2026-11-30T16:24:47.716295+00:00",
+      "tiny_training_math_threads": 1,
+      "training_process_remaining": false,
+      "training_timeout_confirmed": false
+    },
+    "historical_anchors": {
+      "v0.2.0": [
+        "d0c7400",
+        "authorization/phase1a_dataset_generation.json",
+        "configs/phase1a/proposed_protocol.json",
+        "results/phase1a/preflight.json",
+        "docs/phase1a/DATASET_GENERATION_REPORT.md"
+      ],
+      "v0.3.0": [
+        "d6e090e",
+        "authorization/phase1a_dataset_generation_v0.3.0.json",
+        "configs/phase1a/proposed_protocol_v0.3.0.json",
+        "results/phase1a/v0.3.0_build_attempt.json",
+        "results/phase1a/v0.3.0_build_evidence.json",
+        "docs/phase1a/DATASET_GENERATION_V030_REPORT.md"
+      ],
+      "v0.4.0": [
+        "b98e9e3",
+        "data/phase1a/v0.4.0-d0",
+        "configs/phase1a/proposed_protocol_v0.4.0.json",
+        "authorization/phase1a_dataset_generation_v0.4.0_d0.json",
+        "docs/phase1a/PA003_CONSTRUCTIVE_ALLOCATION.md",
+        "results/phase1a/v0.4.0_d0_build_run.json",
+        "results/phase1a/v0.4.0_d0_decision.json",
+        "results/phase1a/v0.4.0_d0_oracle_checks.json",
+        "results/phase1a/v0.4.0_d0_preflight.json",
+        "results/phase1a/v0.4.0_d0_quality_checks.json",
+        "results/phase1a/v0.4.0_d0_regeneration.json"
+      ]
+    },
+    "ood_accesses": 0,
+    "prior_active_training_pids": [],
+    "status": "PASS"
+  },
+  "platform": "Windows-11-10.0.22621-SP0",
+  "precision": "FP32",
+  "probe": {
+    "elapsed_seconds": 15.029403299966361,
+    "nested_exit": 7,
+    "nested_stderr": "stderr marker",
+    "nested_stdout": "stdout marker",
+    "pid": 23104,
+    "windows_job_member": true
+  },
+  "protocol_threads": "No fixed thread count. Eight matches E004 effective math threads; tiny runs used one.",
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "runtime_model_parameters": 42498,
+  "selected_partition_counts": {
+    "internal_tune": 48,
+    "optimization": 192
+  },
+  "status": "PASS",
+  "thread_env": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_NUM_THREADS": "8",
+    "OMP_NUM_THREADS": "8"
+  },
+  "training_targets_location": "data/phase1a/v0.4.1-d1-train-view"
+}

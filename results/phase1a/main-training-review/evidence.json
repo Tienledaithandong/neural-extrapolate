@@ -1,0 +1,22 @@
+{
+  "approved_source_commit": "a3335c771a63ef26f33a79c84290f6d05f700242",
+  "e004_evidence_sha256": "b293a30fdf95b5d146ee752bfafb822cd61bd3409082d5334a5e0465f45dff52",
+  "file_sha256": {
+    "authorization/phase1a_training_v0.4.1_e005.json": "21523569700afdebb1136c66fc78deacd1ffb3d3ad148f82ed7148744c3fd314",
+    "authorization/phase1a_training_v0.4.1_e006.json": "66369d86d51bd29d24882cf61a74cd3a6039886a0f4a4be776dd9185ad53c43d",
+    "results/phase1a/main-seed43/.gitattributes": "17b629de2c876b7d9a7a4347092ba94d822a946579f86bc4cafa97e73abeb504",
+    "results/phase1a/main-seed43/checkpoint.pt": "94b88b230a522bef2692f2dc62f5bcc633c244a22aace48f6a038320c45fa3e2",
+    "results/phase1a/main-seed43/command_run.json": "22815facdeb13b8fdc584625d774fe196ae368693c89ffa45e1fe814bd56acfb",
+    "results/phase1a/main-seed43/events.jsonl": "915d271cd6d82867ae07bba28385a3ecc3e004b222e5e2fa2d4285ca51099f5f",
+    "results/phase1a/main-seed43/native_launch.json": "6ba3ad95008c692a75f262c2b9c4942829807f323ee59a80014d159f6769fc2c",
+    "results/phase1a/main-seed43/native_scheduler_final.json": "3abebbc1d25872a44835dc6b49f65254eff5a50df63d28048a1063abb9e176a1",
+    "results/phase1a/main-seed43/run_validation.json": "68256b8788030eb59308bba76d421b91803c558fc6e66d40049bcd67a3ac838b",
+    "results/phase1a/main-seed43/training_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/phase1a/main-seed43/training_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/phase1a/main-training-review/E004-E006.md": "0c83bc84626991ccbdab016dd30e95c5d38fcb35ddec06589b8720fc0eb068b2",
+    "results/phase1a/main-training-review/execution_preflight.json": "a4985224acddd8d5123be4596871c39ef2bc7bdf15281fc273d7f66a7a1e2bf9",
+    "results/phase1a/main-training-review/integrity.json": "9c13ac2b0f9344af695b05a290072c733c9a3e4a028dbd3d7158a73f510d45ee",
+    "results/phase1a/main-training-review/quality.json": "27a77610bf5da361ab991c9dde8e9c67da7febe76d87e6b5d91c2096f3c96bce",
+    "results/phase1a/main-training-review/summary.json": "26dcd95d39e7a207ec29718ac5da5c49ce6bc6de90e61ca5419af2501b1b026c"
+  }
+}

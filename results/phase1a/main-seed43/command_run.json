@@ -1,0 +1,47 @@
+{
+  "authorization_sha256": "21523569700afdebb1136c66fc78deacd1ffb3d3ad148f82ed7148744c3fd314",
+  "checkpoint_aggregate_bytes": 2646857,
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-c",
+    "import subprocess, sys; sys.exit(subprocess.run([sys.executable, *sys.argv[1:]], timeout=1800).returncode)",
+    "experiments/phase1a/run_training.py",
+    "--config",
+    "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "--stage",
+    "main",
+    "--seed",
+    "43",
+    "--device",
+    "cpu",
+    "--dataset",
+    "data/phase1a/v0.4.1-d1-train-view",
+    "--output",
+    "results/phase1a/main-seed43",
+    "--authorization",
+    "authorization/phase1a_training_v0.4.1_e005.json"
+  ],
+  "command_wall_seconds": 1800.0426171,
+  "exit_code": 1,
+  "experiment": "E005",
+  "finished_at": "2026-12-01T03:39:53.658+00:00",
+  "launcher": "native_scheduler",
+  "no_training_process_remaining": true,
+  "observed_peak_working_set_bytes": 838463488,
+  "peak_method": "Sampled Windows PeakWorkingSetSize of owned training process, polled every 250 ms",
+  "source_commit": "a3335c771a63ef26f33a79c84290f6d05f700242",
+  "started_at": "2026-12-01T03:09:51.960+00:00",
+  "state": "RESOURCE_WALL_TIMEOUT",
+  "supervisor_pid": 7284,
+  "thread_env": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_NUM_THREADS": "8",
+    "OMP_NUM_THREADS": "8"
+  },
+  "trainer_pids": [
+    2300,
+    26812
+  ],
+  "windows_job_member": true,
+  "wrapper_pid": 22804
+}

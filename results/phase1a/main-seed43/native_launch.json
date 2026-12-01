@@ -1,0 +1,8 @@
+{
+  "Experiment": "E005",
+  "TaskName": "NeuralExtrapolate-E005-ba7dcaef",
+  "Limit": "PT31M",
+  "Triggers": 0,
+  "SubmittedAtUtc": "2026-12-01T03:09:50.2703169+00:00",
+  "Launcher": "Native Windows Task Scheduler, manual one-shot"
+}

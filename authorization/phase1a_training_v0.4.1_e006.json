@@ -1,0 +1,49 @@
+{
+  "approval_recorded_at": "2026-12-01T03:09:26.280+00:00",
+  "approval_reference": "NeuralExtrapolate \u2014 E004 Review and E005/E006 Conditional Authorization",
+  "approved_by": "Human researcher (E005/E006 conditional authorization in this session)",
+  "approved_seeds": [
+    44
+  ],
+  "approved_splits": [
+    "train_optimization",
+    "train_internal_tune"
+  ],
+  "approved_stages": [
+    "main",
+    "evaluation"
+  ],
+  "authorization_id": "phase1a-training-20261201-pa004-v041-e006",
+  "authorized_runs": 1,
+  "checkpoint_analysis_scope": "Selected checkpoint on the D1 optimization and internal-tune roles only",
+  "cpu_math_threads": 8,
+  "dataset_access": true,
+  "dataset_dir": "data/phase1a/v0.4.1-d1-train-view",
+  "dataset_manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+  "dataset_manifest_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+  "decision": "GO for exactly one fresh E006 main run at seed 44 on verified CPU eight-thread execution",
+  "device": "cpu",
+  "early_stop_patience_evals": 10,
+  "evaluation": true,
+  "evaluation_interval_steps": 500,
+  "execution_approval_recorded": true,
+  "experiment_id": "E006",
+  "gpu_authorized": false,
+  "human_approved": true,
+  "initialization": "fresh",
+  "max_optimizer_steps": 20000,
+  "max_training_command_seconds": 1800,
+  "ood_evaluation": false,
+  "ood_generation": false,
+  "output_dir": "results/phase1a/main-seed44",
+  "precision": "FP32",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "source_commit": "a3335c771a63ef26f33a79c84290f6d05f700242",
+  "stages": [
+    "training",
+    "evaluation"
+  ],
+  "training": true,
+  "training_view_content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+  "training_view_manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa"
+}

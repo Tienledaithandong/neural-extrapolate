@@ -1,0 +1,529 @@
+{
+  "aggregate_training_checkpoint_bytes": 2646857,
+  "bindings": {
+    "dataset_manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "dataset_manifest_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "training_view_content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "training_view_manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa"
+  },
+  "checkpoint_eligibility_review": "E004 has a valid best-preserved checkpoint and incomplete run provenance. No interrupted-checkpoint exception or cross-seed stopping requirement is stated. Formal held-out eligibility remains unresolved and blocked pending review.",
+  "conservative_aggregate_command_wall_upper_seconds": 3655.6236621,
+  "counters": {
+    "accepted_d0_milestones": 1,
+    "accepted_d1_milestones": 1,
+    "accepted_formal_graphs": 372,
+    "complete_492_graph_datasets": 0,
+    "confirmed_optimizer_steps_lower_bound": 12500,
+    "d2_d3_generations": 0,
+    "formal_neural_diagnostic_evaluations": 0,
+    "formal_neural_iid_evaluations": 0,
+    "gpu_experiments": 0,
+    "ood_accesses": 0,
+    "optimizer_steps_upper_bound": 13500,
+    "training_runs_started": 5
+  },
+  "experiment_status": [
+    {
+      "checkpoint_bytes": 529525,
+      "checkpoint_sha256": "0d8e738059fedfffbb4aeb3068acb8716801112f310756c241121cc377dab926",
+      "eligibility": "Blocked pending human review; incomplete confirmatory provenance.",
+      "exact_optimizer_steps": null,
+      "execution_status": "INCOMPLETE",
+      "experiment": "E004",
+      "math_threads": 8,
+      "observed_launch_to_stop_seconds": 537.579,
+      "omp_mkl_environment": "unset",
+      "optimizer_step_range": [
+        2500,
+        3000
+      ],
+      "peak_is_spot_lower_bound": true,
+      "peak_working_set_observed_bytes": 827596800,
+      "registered_history": [
+        {
+          "best_step_after_evaluation": 500,
+          "consecutive_non_improving_evaluations": 0,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "improved": true,
+          "internal_tune_loss": 0.003946044482290745,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 500,
+          "train_loss": 0.0014140665298327804
+        },
+        {
+          "best_step_after_evaluation": 1000,
+          "consecutive_non_improving_evaluations": 0,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "improved": true,
+          "internal_tune_loss": 0.0021165430080145597,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 1000,
+          "train_loss": 0.0011806031689047813
+        },
+        {
+          "best_step_after_evaluation": 1500,
+          "consecutive_non_improving_evaluations": 0,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "improved": true,
+          "internal_tune_loss": 0.001356018241494894,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 1500,
+          "train_loss": 0.0006625312962569296
+        },
+        {
+          "best_step_after_evaluation": 2000,
+          "consecutive_non_improving_evaluations": 0,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "improved": true,
+          "internal_tune_loss": 0.0009193990845233202,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 2000,
+          "train_loss": 0.00016573707398492843
+        },
+        {
+          "best_step_after_evaluation": 2500,
+          "consecutive_non_improving_evaluations": 0,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "improved": true,
+          "internal_tune_loss": 0.000623866100795567,
+          "raw_balanced_visited_accuracy": 1.0,
+          "step": 2500,
+          "train_loss": 0.00046440126607194543
+        }
+      ],
+      "runs_started": 1,
+      "runtime_seconds_exact": null,
+      "seed": 42,
+      "selected_checkpoint_step": 2500,
+      "selected_metrics": {
+        "internal_tune": {
+          "autonomous_corrected_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 2636,
+            "true_negative_rate": 1.0,
+            "true_positive": 11076,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "autonomous_raw_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 2636,
+            "true_negative_rate": 1.0,
+            "true_positive": 11076,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "convergence_agreement": {
+            "agreement": 1.0,
+            "exact": 48,
+            "total": 48
+          },
+          "graph_exact_first_reach": {
+            "exact": 48,
+            "rate": 1.0
+          },
+          "monotonicity_interventions": {
+            "autonomous": {
+              "count": 0,
+              "eligible_node_rounds": 13712,
+              "rate": 0.0
+            },
+            "oracle": {
+              "count": 0,
+              "eligible_node_rounds": 13712,
+              "rate": 0.0
+            }
+          },
+          "oracle_corrected_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 2636,
+            "true_negative_rate": 1.0,
+            "true_positive": 11076,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "oracle_raw_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 2636,
+            "true_negative_rate": 1.0,
+            "true_positive": 11076,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "selected_checkpoint_loss": {
+            "auxiliary_frontier": 0.0003456123813521117,
+            "total": 0.000623866100795567,
+            "visited": 0.0002782536903396249
+          },
+          "unreachable": {
+            "false_positives": 0,
+            "rate": 0.0,
+            "unreachable_nodes": 91
+          }
+        },
+        "optimization": {
+          "autonomous_corrected_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 11595,
+            "true_negative_rate": 1.0,
+            "true_positive": 52199,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "autonomous_raw_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 11595,
+            "true_negative_rate": 1.0,
+            "true_positive": 52199,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "convergence_agreement": {
+            "agreement": 1.0,
+            "exact": 192,
+            "total": 192
+          },
+          "graph_exact_first_reach": {
+            "exact": 192,
+            "rate": 1.0
+          },
+          "monotonicity_interventions": {
+            "autonomous": {
+              "count": 0,
+              "eligible_node_rounds": 63794,
+              "rate": 0.0
+            },
+            "oracle": {
+              "count": 0,
+              "eligible_node_rounds": 63794,
+              "rate": 0.0
+            }
+          },
+          "oracle_corrected_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 11595,
+            "true_negative_rate": 1.0,
+            "true_positive": 52199,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "oracle_raw_balanced_visited_accuracy": {
+            "balanced_accuracy": 1.0,
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 11595,
+            "true_negative_rate": 1.0,
+            "true_positive": 52199,
+            "true_positive_rate": 1.0,
+            "valid": true
+          },
+          "selected_checkpoint_loss": {
+            "auxiliary_frontier": 0.0002477977250237018,
+            "total": 0.00044721513404510915,
+            "visited": 0.00019941740902140737
+          },
+          "unreachable": {
+            "false_positives": 0,
+            "rate": 0.0,
+            "unreachable_nodes": 399
+          }
+        }
+      },
+      "stop_reason": "External harness thread.stop, before the registered training-command timeout"
+    },
+    {
+      "analysis_disposition": "Resource or execution stop. Preserved checkpoint metadata and logged tuning results; no new inference.",
+      "authorization_consumed": true,
+      "authorization_sha256": "21523569700afdebb1136c66fc78deacd1ffb3d3ad148f82ed7148744c3fd314",
+      "checkpoint_bytes": 529525,
+      "checkpoint_sha256": "94b88b230a522bef2692f2dc62f5bcc633c244a22aace48f6a038320c45fa3e2",
+      "eligibility": "Partial evidence; confirmatory eligibility requires review.",
+      "exact_optimizer_steps": null,
+      "execution_status": "INCOMPLETE",
+      "exit_code": 1,
+      "experiment": "E005",
+      "launch_status": "RESOURCE_WALL_TIMEOUT",
+      "math_threads": 8,
+      "omp_mkl_environment": {
+        "MKL": 8,
+        "OMP": 8
+      },
+      "optimizer_step_range": [
+        8500,
+        9000
+      ],
+      "peak_working_set_observed_bytes": 838463488,
+      "registered_history": [
+        {
+          "best_step_after_evaluation": 500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.004058826714754105,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 500,
+          "train_loss": 0.0019452172564342618
+        },
+        {
+          "best_step_after_evaluation": 1000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.0021449557971209288,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 1000,
+          "train_loss": 0.0010667331516742706
+        },
+        {
+          "best_step_after_evaluation": 1500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.0013786194613203406,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 1500,
+          "train_loss": 0.0006472256500273943
+        },
+        {
+          "best_step_after_evaluation": 2000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.0009432480437681079,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 2000,
+          "train_loss": 0.00048793695168569684
+        },
+        {
+          "best_step_after_evaluation": 2500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.0006529515376314521,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 2500,
+          "train_loss": 0.000482580391690135
+        },
+        {
+          "best_step_after_evaluation": 3000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.0004507087869569659,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 3000,
+          "train_loss": 0.00022849718516226858
+        },
+        {
+          "best_step_after_evaluation": 3500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.00030784442787989974,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 3500,
+          "train_loss": 0.0003443004097789526
+        },
+        {
+          "best_step_after_evaluation": 4000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.00020937045337632298,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 4000,
+          "train_loss": 0.00019863282795995474
+        },
+        {
+          "best_step_after_evaluation": 4500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 0.00014340569032356143,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 4500,
+          "train_loss": 6.714700430165976e-05
+        },
+        {
+          "best_step_after_evaluation": 5000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 9.902793681249022e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 5000,
+          "train_loss": 5.566469917539507e-05
+        },
+        {
+          "best_step_after_evaluation": 5500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 6.88539439579472e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 5500,
+          "train_loss": 5.887742736376822e-05
+        },
+        {
+          "best_step_after_evaluation": 6000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 4.8373229219578207e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 6000,
+          "train_loss": 5.3333467803895473e-05
+        },
+        {
+          "best_step_after_evaluation": 6500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 3.47758068528492e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 6500,
+          "train_loss": 2.7337340725352988e-05
+        },
+        {
+          "best_step_after_evaluation": 7000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 2.4719838620512746e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 7000,
+          "train_loss": 3.756833029910922e-05
+        },
+        {
+          "best_step_after_evaluation": 7500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 1.8071548765874468e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 7500,
+          "train_loss": 1.0505415048100986e-05
+        },
+        {
+          "best_step_after_evaluation": 8000,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 1.3482148460752796e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 8000,
+          "train_loss": 5.029522071708925e-06
+        },
+        {
+          "best_step_after_evaluation": 8500,
+          "event": "internal_tune",
+          "graph_exact_first_reach": 1.0,
+          "internal_tune_graph_count": 48,
+          "internal_tune_graphs_exact": 48,
+          "internal_tune_loss": 1.0141069651581347e-05,
+          "raw_balanced_visited_accuracy": 1.0,
+          "selected_at_step": true,
+          "stale_evaluations_after_event": 0,
+          "step": 8500,
+          "train_loss": 3.298079263913678e-06
+        }
+      ],
+      "runs_started": 1,
+      "runtime_seconds_exact": 1800.0426171,
+      "seed": 43,
+      "selected_checkpoint_step": 8500,
+      "selected_metrics": null,
+      "stop_reason": "Registered 1,800-second wall-time cutoff"
+    },
+    {
+      "authorization_consumed": false,
+      "authorization_sha256": "66369d86d51bd29d24882cf61a74cd3a6039886a0f4a4be776dd9185ad53c43d",
+      "checkpoint_sha256": null,
+      "eligibility": "No checkpoint",
+      "exact_optimizer_steps": 0,
+      "execution_status": "NOT RUN",
+      "experiment": "E006",
+      "optimizer_step_range": [
+        0,
+        0
+      ],
+      "peak_working_set_observed_bytes": null,
+      "registered_history": [],
+      "runs_started": 0,
+      "runtime_seconds_exact": null,
+      "seed": 44,
+      "stop_reason": "Sequential resource or execution gate blocked launch"
+    }
+  ],
+  "g6_g7": "UNEVALUATED; NO-GO for formal held-out evaluation pending eligibility review",
+  "no_automatic_retry": true,
+  "source_commit": "a3335c771a63ef26f33a79c84290f6d05f700242"
+}

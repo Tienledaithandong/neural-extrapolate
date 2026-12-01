@@ -1,0 +1,11 @@
+{
+  "task_name": "NeuralExtrapolate-E005-ba7dcaef",
+  "task_state": "Ready",
+  "task_exit_code": 1,
+  "scheduler_limit": "PT31M",
+  "trigger_count": 0,
+  "last_run_time_utc": "2026-12-01T03:09:09.0000000Z",
+  "trainer_state": "RESOURCE_WALL_TIMEOUT",
+  "trainer_exit_code": 1,
+  "confirmed_at_utc": "2026-12-01T03:40:12.7200814+00:00"
+}
