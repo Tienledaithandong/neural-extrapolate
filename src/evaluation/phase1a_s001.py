@@ -351,8 +351,34 @@ def run_s001_campaign(
 ) -> dict[str, Any]:
     output = Path(output_dir).resolve()
     auth = _validate_authorization(protocol, protocol_hash, authorization, checkpoints, output, device_name)
-    if _git_head() != auth["source_commit"]:
-        raise S001AuthorizationError("S001 source commit does not match the authorized commit")
+    source_paths = (
+        "src",
+        "experiments",
+        "tests",
+        "configs/phase1a/s001_stress_v0.1.0.json",
+        "data/phase1a/s001-stress-v0.1.0",
+    )
+    head = _git_head()
+    if (
+        subprocess.run(
+            ["git", "merge-base", "--is-ancestor", cast(str, auth["source_commit"]), head],
+            check=False,
+        ).returncode
+        != 0
+        or subprocess.run(
+            ["git", "diff", "--quiet", cast(str, auth["source_commit"]), head, "--", *source_paths],
+            check=False,
+        ).returncode
+        != 0
+        or subprocess.run(
+            ["git", "status", "--porcelain", "--", *source_paths],
+            check=True,
+            capture_output=True,
+            text=True,
+        ).stdout
+        != ""
+    ):
+        raise S001AuthorizationError("S001 frozen source tree differs from the authorized commit")
     dataset = _load_dataset(Path(dataset_dir), protocol_hash, auth)
     if torch.get_num_threads() != 8:
         raise S001AuthorizationError("S001 requires eight PyTorch math threads")
