@@ -1,0 +1,28 @@
+{
+  "artifacts": {
+    "M004.md": "fc4943c1680f72868fef465264cc3f6635b3b69615e34c3195d5353df73e3520",
+    "analysis.json": "e90c57b0144e72b6f813ad8275c52af7a55461592c3d97716602d05c8062d065",
+    "analysis_core.json": "9dde1b7dfa28cb667f82d9bd5e09b9cb6b011733d1329397a7ec698f985cd1e9",
+    "counters.json": "22b8c6f82f18fa16b7bb452bb4a70928198f1a68e2f25cbe484160f096ac0c94",
+    "integrity.json": "79a767a941961f6f405922619e6c07a03444a363fa9aafe972f4ed96100e2040",
+    "m004_finalize.py": "35694c17ddb5d7f69472f0e8fab68fcf230c35bbc8fc13c97515b43c3d332b24",
+    "m004_monitor_run.py": "c3444c40c6ce2cddcd150190f01cfb8ecd19c14151f265e4f255933fa66f4967",
+    "m004_refine.py": "9188cf1a058a4d50de2acad043e2ac42b5f86aa9e785d29f77567d5d5d8becb8",
+    "monitor/preflight.json": "c8a7119a70903e8e26831e50c97afabe7f934a094fcf1868c25fbd354f9d10a4",
+    "monitor/run.json": "586166df5fbfd213305a6e6e5408fb8ad29c56fbf8e7fb573ea6bd7726eb388c",
+    "quality.json": "043ed9a7601c499d2bfdeb15ae3b930f85284b364c7c755111b8dd8f04992f7e",
+    "test_m004_refine.py": "1cac0e4b22b2f132ca064964ee04ea7fa5cb902da1bfaa9fefb3667df787cc09"
+  },
+  "base_commit": "d7c4ddc877888113794fe6a4ed56191a655ac5d7",
+  "checkpoint_hashes": {
+    "results/phase1a/recovery-r002/checkpoint.pt": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+    "results/phase1a/recovery-r003/checkpoint.pt": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+  },
+  "exploratory_disposition": "EXPLORATORY_RESTRICTED_CLOSURE",
+  "formal_disposition": "INCONCLUSIVE",
+  "milestone": "M004",
+  "trace_hashes": {
+    "results/phase1a/m002-invariants/primary/seed-43/trace.npz": "4941afc6fec686b21b3146d3ef4264600f19f7e9efdda5d13bbbbb6a46c76a15",
+    "results/phase1a/m002-invariants/primary/seed-44/trace.npz": "bcb4156865bcfa2c15966135b14407b270c1a3212ac6c9ca4c801e80993292f4"
+  }
+}

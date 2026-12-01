@@ -1,0 +1,48 @@
+{
+  "certified": false,
+  "checks": {
+    "census_post_14826": true,
+    "census_post_visited_14804": true,
+    "census_reconciles": true,
+    "corrected_global_zero_pass": true,
+    "decoder_no_wrong_observed_labels": true,
+    "m003_original_zero_pass": true,
+    "monitor_preflight_completed": true,
+    "monitor_run_completed": true,
+    "no_gpu": true,
+    "no_new_graph_instances": true,
+    "no_new_graph_rollouts": true,
+    "no_new_model_forwards": true,
+    "no_ood": true,
+    "no_optimizer_steps": true,
+    "no_predictor_or_probe_fits": true,
+    "no_repeat_inference": true,
+    "preservation_all_expected_hashes_match": true,
+    "restricted_vv_closed_both_seeds": true,
+    "within_memory_limit": true,
+    "within_wall_limit": true
+  },
+  "commands": {
+    "finalize": "python -B experiments/phase1a/m004_finalize.py",
+    "focused_tests": "python -m pytest tests/test_m004_refine.py -q",
+    "full_tests": "python -m pytest -q",
+    "monitor_preflight_and_compute": "python -B experiments/phase1a/m004_monitor_run.py",
+    "ruff_m004": "python -m ruff check experiments/phase1a/m004_refine.py experiments/phase1a/m004_monitor_run.py experiments/phase1a/m004_finalize.py tests/test_m004_refine.py"
+  },
+  "formal_disposition": "INCONCLUSIVE",
+  "full_seven_composition_closure": false,
+  "milestone": "M004",
+  "outcome": "EXPLORATORY_RESTRICTED_CLOSURE",
+  "pointwise_decoder_robustness": true,
+  "restricted_domain": "R_VV",
+  "results": {
+    "corrected_global_pass_total": 0,
+    "decoder_incorrect_total": 0,
+    "fixedpoint_converged_total": 10,
+    "m003_original_fail_total": 14,
+    "m003_original_pass_total": 0,
+    "restricted_vv_closed_seeds": 2
+  },
+  "scope": "offline only; no model forward, rollout, repeat inference, optimizer step, probe fit, GPU experiment, or OOD access",
+  "status": "PASS"
+}

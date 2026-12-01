@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "experiments/phase1a/m004_refine.py"
+  ],
+  "detail": "child exit code 0",
+  "exit_code": 0,
+  "max_wall_seconds": 1800.0,
+  "max_working_set_bytes": 4294967296,
+  "peak_process_tree_working_set_bytes": 1148559360,
+  "sample_interval_seconds": 0.25,
+  "samples": 453,
+  "status": "completed",
+  "wall_seconds": 121.50869970000349
+}

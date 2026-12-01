@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-c",
+    "import numpy; print('monitor-preflight-ok')"
+  ],
+  "detail": "child exit code 0",
+  "exit_code": 0,
+  "max_wall_seconds": 60.0,
+  "max_working_set_bytes": 536870912,
+  "peak_process_tree_working_set_bytes": 25645056,
+  "sample_interval_seconds": 0.05,
+  "samples": 5,
+  "status": "completed",
+  "wall_seconds": 0.2839029000024311
+}
