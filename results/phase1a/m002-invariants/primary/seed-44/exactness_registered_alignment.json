@@ -1,0 +1,72 @@
+{
+  "auxiliary_mismatches": 0,
+  "corrected_mismatches": 0,
+  "derived_frontier_mismatches": 0,
+  "excluded_tail_positions": 233,
+  "monotonicity_interventions": 0,
+  "per_graph": [
+    {
+      "auxiliary_mismatches": 0,
+      "corrected_mismatches": 0,
+      "derived_frontier_mismatches": 0,
+      "graph_id": "s001-path-032-s000",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 0,
+      "valid_positions": 1024
+    },
+    {
+      "auxiliary_mismatches": 0,
+      "corrected_mismatches": 0,
+      "derived_frontier_mismatches": 0,
+      "graph_id": "s001-path-032-s015",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 0,
+      "valid_positions": 1024
+    },
+    {
+      "auxiliary_mismatches": 0,
+      "corrected_mismatches": 0,
+      "derived_frontier_mismatches": 0,
+      "graph_id": "s001-path-256-s000",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 0,
+      "valid_positions": 65536
+    },
+    {
+      "auxiliary_mismatches": 0,
+      "corrected_mismatches": 0,
+      "derived_frontier_mismatches": 0,
+      "graph_id": "s001-tree-128-d016-backbone_root",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 0,
+      "valid_positions": 16384
+    },
+    {
+      "auxiliary_mismatches": 0,
+      "corrected_mismatches": 0,
+      "derived_frontier_mismatches": 0,
+      "graph_id": "phase1a-development_diagnostic-0098-directed_dag",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 0,
+      "valid_positions": 256
+    },
+    {
+      "auxiliary_mismatches": 0,
+      "corrected_mismatches": 0,
+      "derived_frontier_mismatches": 0,
+      "graph_id": "phase1a-development_diagnostic-0068-isolated",
+      "monotonicity_interventions": 0,
+      "raw_mismatches": 0,
+      "valid_positions": 625
+    }
+  ],
+  "protocol_sha256": "e087844620210334876015ccfa2db3b1b024cca1daf39de5df0718edb0f6c0c4",
+  "raw_mismatches": 0,
+  "seed": 44,
+  "status": "POST_HOC_OFFLINE_ALIGNMENT_ONLY",
+  "target_alignment": "output round t -> target round t+1 (registered S001 alignment)",
+  "trace_flat_positions": 85082,
+  "trace_sha256": "bcb4156865bcfa2c15966135b14407b270c1a3212ac6c9ca4c801e80993292f4",
+  "valid_positions": 84849,
+  "warning": "Not the frozen production validator; production EXACTNESS_FAILED remains authoritative."
+}

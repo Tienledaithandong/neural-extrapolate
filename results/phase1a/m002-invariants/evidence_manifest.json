@@ -1,0 +1,209 @@
+{
+  "schema": "phase1a.m002.evidence_manifest.v1",
+  "status": "COMPLETE_FOR_M002; NO_NEW_INFERENCE; NO_PUSH",
+  "formal_protocol_disposition": "INCONCLUSIVE",
+  "mechanistic_disposition": "EMPIRICAL_INVARIANT_CANDIDATE",
+  "report": {
+    "path": "results/phase1a/m002-invariants/M002.md",
+    "sections": 18,
+    "bytes": 33576,
+    "sha256": "9E4DBB963DC8D2E6D42BBCE9CD03AE5042D83A7A78EA0DCE618248CD3F8A07AC"
+  },
+  "m001_preserved": {
+    "status": "INCONCLUSIVE",
+    "protocol_sha256": "96e4fda2ca76d28e7261892b624e09afa6bd28435bc1faadad9b761290f529ed",
+    "authorization_sha256": "e1f2ac6a568edc7d19a539a8f42db601861e636191d6672a241ac4d8d8434bda",
+    "source_commit": "8d5f96829c8d39ed4f777a4801c386fbe3c3d9c4",
+    "accepted_base_commit": "51c485d",
+    "charged_autonomous_graph_rollouts": 6,
+    "charged_forward_calls": 1,
+    "valid_traces": 0,
+    "unused_rollouts": 12,
+    "unused_forward_calls": 2,
+    "seed_42_rerun": false
+  },
+  "m002_binding": {
+    "protocol_sha256": "e087844620210334876015ccfa2db3b1b024cca1daf39de5df0718edb0f6c0c4",
+    "authorization_sha256": "3849354680c0b681c4e70664c5c266ff640b19a973fd7e8e55e87c246a7bb4fb",
+    "source_commit_at_execution": "5f7981a82db5464fb9d91bc619953cfffbb19ce6",
+    "seeds": [
+      43,
+      44
+    ],
+    "instances": [
+      "s001-path-032-s000",
+      "s001-path-032-s015",
+      "s001-path-256-s000",
+      "s001-tree-128-d016-backbone_root",
+      "phase1a-development_diagnostic-0098-directed_dag",
+      "phase1a-development_diagnostic-0068-isolated"
+    ],
+    "dataset_hashes": {
+      "s001_manifest": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+      "s001_inputs": "69bdca1efcc1e92896423f2af40f0b29d5c71cc7be78d87a39908389aa81d699",
+      "s001_targets": "a626b81a942dc18ccaa23179526d082648df3866eb67ef2179a77295cd57ac6a",
+      "d2_manifest": "dd81e35d5d86f5c8e7b2da110efb459fb82481d9b781ec117ea4c75e65c6c107",
+      "d2_inputs": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+      "d2_targets": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903",
+      "train_view_manifest": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+      "train_view_content": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c"
+    },
+    "checkpoints": {
+      "43": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "44": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+    }
+  },
+  "execution": {
+    "budget": {
+      "autonomous_graph_rollouts": 12,
+      "batched_rollout_calls": 2,
+      "model_forward_calls": 2,
+      "instances_per_seed": 6,
+      "recurrent_rounds_per_seed": 256,
+      "instance_rounds_per_seed": 1536,
+      "unused_rollouts": 0,
+      "unused_forward_calls": 0
+    },
+    "seeds": {
+      "43": {
+        "trace_path": "results/phase1a/m002-invariants/primary/seed-43/trace.npz",
+        "trace_bytes": 4902667,
+        "trace_sha256": "4941afc6fec686b21b3146d3ef4264600f19f7e9efdda5d13bbbbb6a46c76a15",
+        "trace_meta_status": "RAW_PERSISTED_BEFORE_VALIDATION",
+        "production_status": "EXACTNESS_FAILED",
+        "production_exactness": {
+          "valid_positions": 85082,
+          "raw_mismatches": 478,
+          "corrected_mismatches": 478,
+          "derived_frontier_mismatches": 962,
+          "auxiliary_mismatches": 962,
+          "monotonicity_interventions": 0
+        },
+        "post_hoc_registered_alignment": {
+          "status": "POST_HOC_OFFLINE_ALIGNMENT_ONLY",
+          "valid_positions": 84849,
+          "excluded_tail_positions": 233,
+          "raw_mismatches": 0,
+          "corrected_mismatches": 0,
+          "derived_frontier_mismatches": 0,
+          "auxiliary_mismatches": 0,
+          "monotonicity_interventions": 0
+        },
+        "monitor_path": "results/phase1a/m002-invariants/monitor/seed-43.json",
+        "forward_seconds": 4.796227400016505,
+        "wall_seconds": 8.604843900015112,
+        "peak_process_tree_working_set_bytes": 870858752
+      },
+      "44": {
+        "trace_path": "results/phase1a/m002-invariants/primary/seed-44/trace.npz",
+        "trace_bytes": 4176828,
+        "trace_sha256": "bcb4156865bcfa2c15966135b14407b270c1a3212ac6c9ca4c801e80993292f4",
+        "trace_meta_status": "RAW_PERSISTED_BEFORE_VALIDATION",
+        "production_status": "EXACTNESS_FAILED",
+        "production_exactness": {
+          "valid_positions": 85082,
+          "raw_mismatches": 478,
+          "corrected_mismatches": 478,
+          "derived_frontier_mismatches": 962,
+          "auxiliary_mismatches": 962,
+          "monotonicity_interventions": 0
+        },
+        "post_hoc_registered_alignment": {
+          "status": "POST_HOC_OFFLINE_ALIGNMENT_ONLY",
+          "valid_positions": 84849,
+          "excluded_tail_positions": 233,
+          "raw_mismatches": 0,
+          "corrected_mismatches": 0,
+          "derived_frontier_mismatches": 0,
+          "auxiliary_mismatches": 0,
+          "monotonicity_interventions": 0
+        },
+        "monitor_path": "results/phase1a/m002-invariants/monitor/seed-44.json",
+        "forward_seconds": 4.635080000036396,
+        "wall_seconds": 8.572626100038178,
+        "peak_process_tree_working_set_bytes": 860770304
+      }
+    }
+  },
+  "offline_analysis": {
+    "path": "results/phase1a/m002-invariants/analysis/mechanism.json",
+    "bytes": 749876,
+    "sha256": "7C2FC4DD4815CEABE865D0849574A4945221A712EE0A8BB8262E0E7FF9C03D5B",
+    "status": "OFFLINE_ONLY_NO_INFERENCE",
+    "note": "Uses the registered t+1 target alignment; production failure remains authoritative."
+  },
+  "static_analysis": {
+    "path": "results/phase1a/m002-invariants/static/static_model.json",
+    "bytes": 12830,
+    "sha256": "611419F3B8998DF6E7EBF1679565B78492C0D52F0DAEEAE5A63A9B80F3AE80B8",
+    "trainable_parameters": 42498,
+    "inference_used": false
+  },
+  "preflight": {
+    "path": "results/phase1a/m002-invariants/preflight/summary.json",
+    "bytes": 3303,
+    "sha256": "2DF7C66131475CF8B2B1B0476E1C4EB4BC9327D93D7A165967D143ADEBE9D82F",
+    "status": "PASS",
+    "synthetic_trace_bytes": 54791,
+    "synthetic_valid_positions": 37
+  },
+  "failure_record": {
+    "path": "results/phase1a/m002-invariants/failure.json",
+    "bytes": 2580,
+    "sha256": "F23E6A7C043925B8BCF9E9458D0435FAC2825C16AF3972736630BD14D99D18D9",
+    "root_cause": "production exactness used target t instead of registered target t+1",
+    "model_forward_repeated": false,
+    "retry_authorized": false
+  },
+  "counters_record": {
+    "path": "results/phase1a/m002-invariants/counters_after.json",
+    "bytes": 2088,
+    "sha256": "BD57F75E87454EAE1954588DFF8EE8D174AA617A714E62C17ED4E857F38358D0"
+  },
+  "quality_record": {
+    "path": "results/phase1a/m002-invariants/quality.json",
+    "bytes": 2586,
+    "sha256": "5B5F6FFE28FFE0D262ACD0D5676CBFCE03F19448305F5669C479F4CD077FA644"
+  },
+  "code_and_tests": {
+    "analysis_script": {
+      "path": "experiments/phase1a/m002_analyze.py",
+      "bytes": 26063,
+      "sha256": "061115C26F0E840DCB0F7A111F41926BF56CD2DF5FC86BE08A3C5325C7AB56C8"
+    },
+    "focused_tests": {
+      "path": "tests/test_m002.py",
+      "bytes": 5356,
+      "sha256": "F4D096B943165E495C14FACF57FDA2FC95AB7509BC3C591F6F3F4E8CC3D30E5E",
+      "count": 4,
+      "status": "PASS"
+    },
+    "full_suite": {
+      "status": "PASS",
+      "passed": 144,
+      "failed": 0,
+      "duration_seconds": 57.87
+    },
+    "ruff": "PASS"
+  },
+  "budget_and_prohibitions": {
+    "seed_42_inference": 0,
+    "repeat_inference": 0,
+    "oracle_graph_rollouts": 0,
+    "permutation_rollouts": 0,
+    "optimizer_steps": 0,
+    "predictor_fits": 0,
+    "learned_probe_fits": 0,
+    "new_graphs": 0,
+    "gpu_experiments": 0,
+    "ood_accesses": 0,
+    "three_seed_claim": false,
+    "certified_restricted_invariant_claimed": false
+  },
+  "known_defects": {
+    "production_target_alignment": "Preserved; corrected alignment is post-hoc only.",
+    "gate_instrumentation": "flat_gates/selected_gates misaligned; model forward and hidden states unaffected.",
+    "seed_44_preforward_abort": "One clean-tree abort before forward, no trace or charge; one charged rerun."
+  },
+  "next_boundary": "M002 stops. Any correction requires a new protocol version, fresh authorization, and a fresh budget."
+}

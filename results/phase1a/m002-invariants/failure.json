@@ -1,0 +1,76 @@
+{
+  "status": "VALIDATION_ALIGNMENT_DEFECT_PRESERVED",
+  "formal_protocol_status": "EXACTNESS_FAILED",
+  "affected_seeds": [
+    43,
+    44
+  ],
+  "model_forward_repeated": false,
+  "retry_authorized": false,
+  "trace_persisted_before_validation": true,
+  "production_exactness_per_seed": {
+    "valid_positions": 85082,
+    "raw_mismatches": 478,
+    "corrected_mismatches": 478,
+    "derived_frontier_mismatches": 962,
+    "auxiliary_mismatches": 962,
+    "monotonicity_interventions": 0,
+    "per_graph_raw_mismatches": [
+      31,
+      31,
+      255,
+      127,
+      11,
+      23
+    ],
+    "per_graph_valid_positions": [
+      1056,
+      1056,
+      65536,
+      16512,
+      272,
+      650
+    ]
+  },
+  "corrected_offline_registered_alignment_per_seed": {
+    "valid_positions": 84849,
+    "raw_mismatches": 0,
+    "corrected_mismatches": 0,
+    "derived_frontier_mismatches": 0,
+    "auxiliary_mismatches": 0,
+    "monotonicity_interventions": 0,
+    "per_graph_valid_positions": [
+      1024,
+      1024,
+      65536,
+      16384,
+      256,
+      625
+    ],
+    "status": "EXPLORATORY_POST_HOC_NOT_PROTOCOL_CONFORMANT"
+  },
+  "root_cause": "The production exactness function compares output round t to target round t, while the registered S001 metric compares output t to target t+1 and uses time_mask[:,1:], target_visited[:,1:], target_frontier[:,1:].",
+  "excluded_tail": {
+    "count_per_seed": 233,
+    "explanation": "For the five sub-256 graphs, the last trace round has no t+1 target; graph s001-path-256-s000 has no extra tail."
+  },
+  "secondary_instrumentation_defect": {
+    "affected": "flat_gates and selected_gates",
+    "cause": "M002Tracer passed a 3-D hidden tensor to _manual_gates; the resulting gate array is misaligned.",
+    "model_computation_affected": false,
+    "hidden_states_affected": false,
+    "analysis_handling": "Gates were recomputed offline from persisted features, aggregates, hidden_before and checkpoint weights; saved-gate max absolute discrepancy is reported, not used as model evidence.",
+    "saved_gate_max_abs_error": {
+      "seed_43": 1.999998634194844,
+      "seed_44": 2
+    }
+  },
+  "seed_44_preforward_abort": {
+    "occurred": true,
+    "reason": "working tree not clean before M002 execution",
+    "model_forward_calls_charged": 0,
+    "trace_created": false,
+    "retry_count_after_commit": 1
+  },
+  "disclosure": "The production failure is authoritative. The corrected alignment is a post-forward offline revalidation and cannot be represented as a protocol-conformant pass. No rerun or repair is authorized."
+}

@@ -1,0 +1,60 @@
+{
+  "status": "EMPIRICAL_INVARIANT_CANDIDATE",
+  "formal_protocol_disposition": "INCONCLUSIVE",
+  "formal_protocol_reason": "Frozen v0.1.0 production exactness failed on both seeds because of a target-alignment validator defect; no protocol-conformant pass exists and no rerun budget remains.",
+  "exploratory_mechanistic_finding": "Both seed traces support a post-convergence empirical invariant candidate after the registered t+1 target alignment is applied offline.",
+  "valid_m002_traces": 2,
+  "m002_autonomous_graph_rollouts_executed": 12,
+  "m002_batched_rollout_calls": 2,
+  "m002_model_forward_calls": 2,
+  "m002_repeat_inference": 0,
+  "m002_oracle_graph_rollouts": 0,
+  "m002_permutation_rollouts": 0,
+  "m002_optimizer_steps": 0,
+  "m002_predictor_or_probe_fits": 0,
+  "m002_new_graphs": 0,
+  "m002_gpu_experiments": 0,
+  "m002_ood_accesses": 0,
+  "seed_42_inference": 0,
+  "production_exactness": {
+    "valid_positions_per_seed": 85082,
+    "raw_mismatches_per_seed": 478,
+    "corrected_mismatches_per_seed": 478,
+    "derived_frontier_mismatches_per_seed": 962,
+    "auxiliary_mismatches_per_seed": 962,
+    "monotonicity_interventions_per_seed": 0
+  },
+  "post_hoc_registered_alignment": {
+    "valid_positions_per_seed": 84849,
+    "raw_mismatches_per_seed": 0,
+    "corrected_mismatches_per_seed": 0,
+    "derived_frontier_mismatches_per_seed": 0,
+    "auxiliary_mismatches_per_seed": 0,
+    "monotonicity_interventions_per_seed": 0,
+    "status": "EXPLORATORY_POST_HOC_NOT_PROTOCOL_CONFORMANT"
+  },
+  "candidate_invariant": "Post-convergence corrected visited set, frontier emptiness, hidden-state boundedness, and signed decoder margins persist over the observed horizon under the stated conditional assumptions.",
+  "certified_restricted_invariant": false,
+  "three_seed_claim": false,
+  "m001_preserved": {
+    "status": "INCONCLUSIVE",
+    "protocol_sha256": "96e4fda2ca76d28e7261892b624e09afa6bd28435bc1faadad9b761290f529ed",
+    "authorization_sha256": "e1f2ac6a568edc7d19a539a8f42db601861e636191d6672a241ac4d8d8434bda",
+    "charged_rollouts": 6,
+    "charged_forward_calls": 1,
+    "valid_traces": 0,
+    "unused_rollouts_remaining": 12,
+    "unused_forward_calls_remaining": 2
+  },
+  "historical_context": {
+    "accepted_formal_graphs": 492,
+    "accepted_d3_instances": 0,
+    "historical_optimizer_steps": 12500,
+    "historical_training_launches": 8,
+    "s001_autonomous_graph_rollouts": 144,
+    "s001_model_forward_calls": 6,
+    "iid_compliance": "FAIL",
+    "s001_resource_monitoring": "PASS_WITH_DEVIATION",
+    "phase1a_status": "NOT_PASS"
+  }
+}

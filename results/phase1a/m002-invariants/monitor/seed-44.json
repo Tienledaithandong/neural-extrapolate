@@ -8,13 +8,13 @@
     "--authorization",
     "authorization/phase1a_m002_invariants_v0.1.0.json"
   ],
-  "detail": "child exit code 1",
-  "exit_code": 1,
+  "detail": "child exit code 2",
+  "exit_code": 2,
   "max_wall_seconds": 300.0,
   "max_working_set_bytes": 4294967296,
-  "peak_process_tree_working_set_bytes": 527376384,
+  "peak_process_tree_working_set_bytes": 860770304,
   "sample_interval_seconds": 0.05,
-  "samples": 46,
+  "samples": 148,
   "status": "child_failed",
-  "wall_seconds": 2.654799399955664
+  "wall_seconds": 8.572626100038178
 }
