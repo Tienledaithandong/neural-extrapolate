@@ -1,0 +1,98 @@
+{
+  "authorization_sha256": "16740e355524c459fe9ee4c332c39587b2a8e5d9fe83c2dabf6f622a9e11f828",
+  "checkpoints": {
+    "42": {
+      "path": "results/phase1a/recovery-r001/checkpoint.pt",
+      "sha256": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+      "step": 2500
+    },
+    "43": {
+      "path": "results/phase1a/recovery-r002/checkpoint.pt",
+      "sha256": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "step": 2500
+    },
+    "44": {
+      "path": "results/phase1a/recovery-r003/checkpoint.pt",
+      "sha256": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128",
+      "step": 2500
+    }
+  },
+  "claim_boundary": {
+    "allowed": "descriptive exactness and margin behavior within the frozen S001 domain",
+    "not_allowed": [
+      "Phase 1A PASS",
+      "confirmatory OOD evidence",
+      "exclusive size or depth attribution",
+      "generalization above 256 nodes",
+      "model or algorithm change",
+      "P0-P4 fitting"
+    ]
+  },
+  "dataset": {
+    "content_sha256": "482a4270c0723233b3da08a004408caddb7e68b776aaa40af7404994aa3e010d",
+    "inputs_sha256": "69bdca1efcc1e92896423f2af40f0b29d5c71cc7be78d87a39908389aa81d699",
+    "line_endings": "CRLF preserved; no normalization",
+    "manifest_sha256": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+    "rooted_order_sha256": "f650b38fd3facb93c1c7a4cc0f3ef5a7a1921e402954ac04612bfefe62efaf34",
+    "targets_sha256": "a626b81a942dc18ccaa23179526d082648df3866eb67ef2179a77295cd57ac6a"
+  },
+  "execution_head": "4c25f9a",
+  "experiment": "S001",
+  "files": {
+    "authorization/phase1a_s001_stress_v0.1.0.json": "16740e355524c459fe9ee4c332c39587b2a8e5d9fe83c2dabf6f622a9e11f828",
+    "configs/phase1a/s001_stress_v0.1.0.json": "16091f1a85618f182f820fc12b4edb31b087f2cefe64f3592d32ef8e016530d6",
+    "data/phase1a/s001-stress-v0.1.0/inputs.npz": "69bdca1efcc1e92896423f2af40f0b29d5c71cc7be78d87a39908389aa81d699",
+    "data/phase1a/s001-stress-v0.1.0/manifest.json": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+    "data/phase1a/s001-stress-v0.1.0/targets.npz": "a626b81a942dc18ccaa23179526d082648df3866eb67ef2179a77295cd57ac6a",
+    "results/phase1a/s001-stress/primary/S001.md": "c7da8a0b5580db37458ffca351a16fc4230184312774835c9bebf169af933036",
+    "results/phase1a/s001-stress/primary/assembly.json": "ead4bbbfccba6a2fb6169d398c2d64b4c7c3621dd75bd8e4e0deb7043ba7f4b1",
+    "results/phase1a/s001-stress/primary/comparisons.json": "cd5875638bbd9c2596132d35bfe046d67c0c96aa3f3224c4752b6c3e090ee950",
+    "results/phase1a/s001-stress/primary/contract.json": "e6a3be2cc3bd617cd71f70f3dffc12e775497f701084c1f1d1b4c796897dd83b",
+    "results/phase1a/s001-stress/primary/counters_after.json": "65a61ae9ba771dd73def281b2922b95f2a2b1a1267e0acf7158730d586586153",
+    "results/phase1a/s001-stress/primary/environment.json": "5a2e0b17ab0f61f12b55f30252df954b088ee6b386717c9beebb7364a814b581",
+    "results/phase1a/s001-stress/primary/execution.jsonl": "5be4976186771b4ac1acd5b44e31f25cd48e6b36bd3a3e128351ad8ed93710d4",
+    "results/phase1a/s001-stress/primary/failure_taxonomy.json": "2bb2fc63136a7e0ac6309eb4711b3142135497eaee873cecd4a99d95fb4a4817",
+    "results/phase1a/s001-stress/primary/graphs.npz": "b3451e25bde1dd9a71a2bf6a57d07ad8e33adba3fc7d4c0f8a6045fac41708ad",
+    "results/phase1a/s001-stress/primary/independent_check.json": "c2449a5bc584467810a1440efc34121b92320562c091bd4575bab269d8725330",
+    "results/phase1a/s001-stress/primary/inference_summary.json": "7434806fc4fa181dc95bcf40187ca63d26bc28675e2bcbeab1d498980cc8cf90",
+    "results/phase1a/s001-stress/primary/margins_seed42.json": "49fb0231a7a4b1ad1c06bfbd227fffa5fb9b7cd231e80d217622a345184e56a3",
+    "results/phase1a/s001-stress/primary/margins_seed43.json": "3f1c986102e5629f8e6c151b3dc671b1d9421f44f30d905bb3214eef3e0752a9",
+    "results/phase1a/s001-stress/primary/margins_seed44.json": "3a0eda4f642953ad3b6263a98f8b068f7ec1941695d3526700d3b10b01b0e1c0",
+    "results/phase1a/s001-stress/primary/metrics_seed42.json": "fede49322fabf1b7ca7ec00a0ec86e9003b0cedad2cc12f519d836872cf86699",
+    "results/phase1a/s001-stress/primary/metrics_seed43.json": "fd922fe212622e8c0eefa9a8e2b2b1ab2aa9b77ae8b270743884952572b2b39a",
+    "results/phase1a/s001-stress/primary/metrics_seed44.json": "04548506e8c8456b51775c3d3611d6d3aeff675d0894a5b5a1e768ab62c7cf9b",
+    "results/phase1a/s001-stress/primary/preflight.json": "4081e66ef437dd47c843383c996fbcdf99e2127cea5a757d3d92276106cda2c2",
+    "results/phase1a/s001-stress/primary/quality.json": "a60f91dc9138210f3db796593198db44ee831806a7ae01b6f416081f5ee8eb13",
+    "results/phase1a/s001-stress/primary/seed42_autonomous.npz": "f4e17403365484bad978da9c171074d5ca90198435c9cc7622bda3e9eacc56ef",
+    "results/phase1a/s001-stress/primary/seed42_oracle.npz": "3bdced57c1aa43b9a3e8dddf458a9a0cdb8abfa909ad29f1e83563667763271d",
+    "results/phase1a/s001-stress/primary/seed43_autonomous.npz": "146ff3d4ea31d770e9e0a77e1b8d35f67e832dd8e417e59224bde3cdf0a9690f",
+    "results/phase1a/s001-stress/primary/seed43_oracle.npz": "d3628a2f60a3cadf8be1338e6859d75994debd2c13156883e3e4588acd656bf9",
+    "results/phase1a/s001-stress/primary/seed44_autonomous.npz": "01d37a630f7bb0439135f3d39fd1b99177ea019bb5ce79eef136a4c066c454a0",
+    "results/phase1a/s001-stress/primary/seed44_oracle.npz": "74957f7f5e1d2a3cf22ca0779211418a4a3103f76e16befa3e9ce936b2c6c6c4",
+    "results/phase1a/s001-stress/primary/summary.json": "32004b8b9105003f9dda8ed0594a08953782c032fe2afcc6597896ee084e2995",
+    "results/phase1a/s001-stress/symbolic.json": "c7a0267f2eab40e4e15a9c1cb73e4af137163b00a1434fee06624c35834c07bd"
+  },
+  "protocol_sha256": "16091f1a85618f182f820fc12b4edb31b087f2cefe64f3592d32ef8e016530d6",
+  "resource_monitor": null,
+  "runtime": {
+    "command_wall_seconds_from_harness": 23.184,
+    "deviation": "s001_run.py duplicated the evaluator and did not sample the child process; no resource_monitor.json exists.",
+    "forward_seconds": [
+      2.455825,
+      2.499572,
+      2.448162,
+      2.456633,
+      2.886174,
+      2.446307
+    ],
+    "forward_seconds_sum": 15.192673,
+    "memory_limit_bytes": 4294967296,
+    "memory_limit_enforced_or_demonstrated": false,
+    "peak_working_set_bytes": null,
+    "resource_monitor_present": false,
+    "wall_limit_satisfied": true,
+    "wall_limit_seconds": 600
+  },
+  "source_commit": "ab08b66e6de9ed2980ffca157e0f6852718b5808",
+  "status": "COMPLETE_WITH_RESOURCE_MONITORING_DEVIATION"
+}

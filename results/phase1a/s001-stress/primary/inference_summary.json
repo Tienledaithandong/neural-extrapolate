@@ -1,0 +1,24 @@
+{
+  "autonomous_graph_rollouts": 144,
+  "batches": 6,
+  "completed": {
+    "model_forward_calls": 6,
+    "primary_autonomous_rollouts": 144,
+    "primary_oracle_rollouts": 144,
+    "primary_pairs": 144
+  },
+  "extra_permutation_rollouts": 0,
+  "model_forward_calls": 6,
+  "optimizer_steps": 0,
+  "oracle_graph_rollouts": 144,
+  "primary_checkpoint_instance_pairs": 144,
+  "repeat_inference": 0,
+  "rooted_instances_per_checkpoint": 48,
+  "started": {
+    "model_forward_calls": 6,
+    "primary_autonomous_rollouts": 144,
+    "primary_oracle_rollouts": 144,
+    "primary_pairs": 144
+  },
+  "status": "COMPLETE"
+}

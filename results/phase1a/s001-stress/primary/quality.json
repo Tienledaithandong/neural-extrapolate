@@ -1,0 +1,82 @@
+{
+  "assembly": {
+    "post_inference_assembly": true,
+    "prediction_files": [
+      "seed42_oracle.npz",
+      "seed42_autonomous.npz",
+      "seed43_oracle.npz",
+      "seed43_autonomous.npz",
+      "seed44_oracle.npz",
+      "seed44_autonomous.npz"
+    ],
+    "status": "COMPLETE"
+  },
+  "authorization": {
+    "assembly_recorded_authorization_sha256": null,
+    "authorization_sha256": "16740e355524c459fe9ee4c332c39587b2a8e5d9fe83c2dabf6f622a9e11f828",
+    "execution_head": "4c25f9a",
+    "frozen_source_guard_passed": true,
+    "source_commit": "ab08b66e6de9ed2980ffca157e0f6852718b5808",
+    "validated": true
+  },
+  "checked_at_utc": "2026-12-01T09:58:51Z",
+  "exactness": {
+    "autonomous_exact": 144,
+    "autonomous_total": 144,
+    "corrected_state_errors": 0,
+    "failure_count": 0,
+    "failure_taxonomy_status": "NO_OBSERVED_FAILURE",
+    "independent_intervention_check": true,
+    "independent_masked_prediction_check": true,
+    "independent_raw_and_frontier_check": true,
+    "oracle_exact": 144,
+    "oracle_total": 144
+  },
+  "inference": {
+    "autonomous_graph_rollouts": 144,
+    "extra_permutation_rollouts": 0,
+    "max_bfs_depth": 255,
+    "max_nodes": 256,
+    "max_recurrent_rounds": 256,
+    "model_forward_calls": 6,
+    "optimizer_steps": 0,
+    "oracle_graph_rollouts": 144,
+    "primary_checkpoint_instance_pairs": 144,
+    "repeat_inference": 0,
+    "status": "COMPLETE"
+  },
+  "line_endings": {
+    "manifest_preserved_verbatim": true,
+    "manifest_raw_bytes_sha256": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+    "normalization_applied": false
+  },
+  "preflight": {
+    "checkpoint_step": 2500,
+    "checkpoints": 3,
+    "cpu_math_threads": 8,
+    "device": "cpu",
+    "output_absent_before_start": true,
+    "precision": "FP32",
+    "status": "PASS"
+  },
+  "runtime": {
+    "command_wall_seconds_from_harness": 23.184,
+    "deviation": "s001_run.py duplicated the evaluator and did not sample the child process; no resource_monitor.json exists.",
+    "forward_seconds": [
+      2.455825,
+      2.499572,
+      2.448162,
+      2.456633,
+      2.886174,
+      2.446307
+    ],
+    "forward_seconds_sum": 15.192673,
+    "memory_limit_bytes": 4294967296,
+    "memory_limit_enforced_or_demonstrated": false,
+    "peak_working_set_bytes": null,
+    "resource_monitor_present": false,
+    "wall_limit_satisfied": true,
+    "wall_limit_seconds": 600
+  },
+  "status": "PASS_WITH_RESOURCE_MONITORING_DEVIATION"
+}

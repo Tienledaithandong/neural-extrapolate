@@ -1,0 +1,42 @@
+{
+  "corrected_mismatches": 0,
+  "frontier_mismatches": 0,
+  "method": "Direct comparison of persisted prediction arrays to graphs.npz targets under node_mask & time_mask; no assembly code.",
+  "monotonicity_interventions": 0,
+  "per_seed": {
+    "42": {
+      "autonomous_corrected_mismatches": 0,
+      "autonomous_frontier_mismatches": 0,
+      "autonomous_interventions": 0,
+      "autonomous_raw_mismatches": 0,
+      "oracle_corrected_mismatches": 0,
+      "oracle_frontier_mismatches": 0,
+      "oracle_interventions": 0,
+      "oracle_raw_mismatches": 0
+    },
+    "43": {
+      "autonomous_corrected_mismatches": 0,
+      "autonomous_frontier_mismatches": 0,
+      "autonomous_interventions": 0,
+      "autonomous_raw_mismatches": 0,
+      "oracle_corrected_mismatches": 0,
+      "oracle_frontier_mismatches": 0,
+      "oracle_interventions": 0,
+      "oracle_raw_mismatches": 0
+    },
+    "44": {
+      "autonomous_corrected_mismatches": 0,
+      "autonomous_frontier_mismatches": 0,
+      "autonomous_interventions": 0,
+      "autonomous_raw_mismatches": 0,
+      "oracle_corrected_mismatches": 0,
+      "oracle_frontier_mismatches": 0,
+      "oracle_interventions": 0,
+      "oracle_raw_mismatches": 0
+    }
+  },
+  "positive_positions_per_seed": 1011508,
+  "raw_mismatches": 0,
+  "status": "PASS",
+  "valid_positions_per_seed": 1250304
+}

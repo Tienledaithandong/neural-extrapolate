@@ -1,0 +1,790 @@
+{
+  "per_graph_count": 144,
+  "pooled": {
+    "autonomous": {
+      "balanced_accuracy": 1.0,
+      "exact": 144,
+      "exact_rate": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "state_errors": 0,
+      "tn": 716388,
+      "tnr": 1.0,
+      "tp": 3034524,
+      "tpr": 1.0
+    },
+    "oracle": {
+      "balanced_accuracy": 1.0,
+      "exact": 144,
+      "exact_rate": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "state_errors": 0,
+      "tn": 716388,
+      "tnr": 1.0,
+      "tp": 3034524,
+      "tpr": 1.0
+    }
+  },
+  "primary_pairs": 144,
+  "seeds": {
+    "42": {
+      "autonomous": {
+        "corrected_balanced_accuracy": 1.0,
+        "corrected_state_errors": 0,
+        "frontier_auxiliary": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "frontier_derived": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "monotonicity_interventions": {
+          "denominator": 1250304,
+          "errors_corrected": 0,
+          "errors_introduced": 0,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "predicted_convergence": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_balanced_accuracy": 1.0,
+        "raw_graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_state_errors": 0,
+        "reach_errors": {
+          "absolute_step_error_histogram": {
+            "0": 6496
+          },
+          "delayed": 0,
+          "exact": 6496,
+          "mean_signed_step_error": 0.0,
+          "missed": 0,
+          "premature": 0,
+          "rates": {
+            "delayed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "exact": {
+              "denominator": 6496,
+              "numerator": 6496,
+              "rate": 1.0
+            },
+            "missed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "premature": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            }
+          },
+          "reachable_nodes": 6496,
+          "signed_step_error_count": 6496,
+          "signed_step_error_sum": 0
+        }
+      },
+      "oracle": {
+        "corrected_balanced_accuracy": 1.0,
+        "corrected_state_errors": 0,
+        "frontier_auxiliary": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "frontier_derived": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "monotonicity_interventions": {
+          "denominator": 1250304,
+          "errors_corrected": 0,
+          "errors_introduced": 0,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "predicted_convergence": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_balanced_accuracy": 1.0,
+        "raw_graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_state_errors": 0,
+        "reach_errors": {
+          "absolute_step_error_histogram": {
+            "0": 6496
+          },
+          "delayed": 0,
+          "exact": 6496,
+          "mean_signed_step_error": 0.0,
+          "missed": 0,
+          "premature": 0,
+          "rates": {
+            "delayed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "exact": {
+              "denominator": 6496,
+              "numerator": 6496,
+              "rate": 1.0
+            },
+            "missed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "premature": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            }
+          },
+          "reachable_nodes": 6496,
+          "signed_step_error_count": 6496,
+          "signed_step_error_sum": 0
+        }
+      }
+    },
+    "43": {
+      "autonomous": {
+        "corrected_balanced_accuracy": 1.0,
+        "corrected_state_errors": 0,
+        "frontier_auxiliary": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "frontier_derived": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "monotonicity_interventions": {
+          "denominator": 1250304,
+          "errors_corrected": 0,
+          "errors_introduced": 0,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "predicted_convergence": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_balanced_accuracy": 1.0,
+        "raw_graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_state_errors": 0,
+        "reach_errors": {
+          "absolute_step_error_histogram": {
+            "0": 6496
+          },
+          "delayed": 0,
+          "exact": 6496,
+          "mean_signed_step_error": 0.0,
+          "missed": 0,
+          "premature": 0,
+          "rates": {
+            "delayed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "exact": {
+              "denominator": 6496,
+              "numerator": 6496,
+              "rate": 1.0
+            },
+            "missed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "premature": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            }
+          },
+          "reachable_nodes": 6496,
+          "signed_step_error_count": 6496,
+          "signed_step_error_sum": 0
+        }
+      },
+      "oracle": {
+        "corrected_balanced_accuracy": 1.0,
+        "corrected_state_errors": 0,
+        "frontier_auxiliary": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "frontier_derived": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "monotonicity_interventions": {
+          "denominator": 1250304,
+          "errors_corrected": 0,
+          "errors_introduced": 0,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "predicted_convergence": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_balanced_accuracy": 1.0,
+        "raw_graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_state_errors": 0,
+        "reach_errors": {
+          "absolute_step_error_histogram": {
+            "0": 6496
+          },
+          "delayed": 0,
+          "exact": 6496,
+          "mean_signed_step_error": 0.0,
+          "missed": 0,
+          "premature": 0,
+          "rates": {
+            "delayed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "exact": {
+              "denominator": 6496,
+              "numerator": 6496,
+              "rate": 1.0
+            },
+            "missed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "premature": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            }
+          },
+          "reachable_nodes": 6496,
+          "signed_step_error_count": 6496,
+          "signed_step_error_sum": 0
+        }
+      }
+    },
+    "44": {
+      "autonomous": {
+        "corrected_balanced_accuracy": 1.0,
+        "corrected_state_errors": 0,
+        "frontier_auxiliary": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "frontier_derived": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "monotonicity_interventions": {
+          "denominator": 1250304,
+          "errors_corrected": 0,
+          "errors_introduced": 0,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "predicted_convergence": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_balanced_accuracy": 1.0,
+        "raw_graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_state_errors": 0,
+        "reach_errors": {
+          "absolute_step_error_histogram": {
+            "0": 6496
+          },
+          "delayed": 0,
+          "exact": 6496,
+          "mean_signed_step_error": 0.0,
+          "missed": 0,
+          "premature": 0,
+          "rates": {
+            "delayed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "exact": {
+              "denominator": 6496,
+              "numerator": 6496,
+              "rate": 1.0
+            },
+            "missed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "premature": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            }
+          },
+          "reachable_nodes": 6496,
+          "signed_step_error_count": 6496,
+          "signed_step_error_sum": 0
+        }
+      },
+      "oracle": {
+        "corrected_balanced_accuracy": 1.0,
+        "corrected_state_errors": 0,
+        "frontier_auxiliary": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "frontier_derived": {
+          "eligible_graph_rounds": 6496,
+          "empty_frontier_accuracy": {
+            "denominator": 3867,
+            "numerator": 3867,
+            "rate": 1.0
+          },
+          "f1": 1.0,
+          "f1_confusion_denominator": 12896,
+          "f1_confusion_numerator": 12896,
+          "false_negative": 0,
+          "false_positive": 0,
+          "nonempty_predicted_rounds": 2629,
+          "nonempty_target_rounds": 2629,
+          "precision": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "recall": {
+            "denominator": 6448,
+            "numerator": 6448,
+            "rate": 1.0
+          },
+          "terminal_empty_accuracy": {
+            "denominator": 48,
+            "numerator": 48,
+            "rate": 1.0
+          },
+          "true_positive": 6448
+        },
+        "graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "monotonicity_interventions": {
+          "denominator": 1250304,
+          "errors_corrected": 0,
+          "errors_introduced": 0,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "predicted_convergence": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_balanced_accuracy": 1.0,
+        "raw_graph_exact": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "raw_state_errors": 0,
+        "reach_errors": {
+          "absolute_step_error_histogram": {
+            "0": 6496
+          },
+          "delayed": 0,
+          "exact": 6496,
+          "mean_signed_step_error": 0.0,
+          "missed": 0,
+          "premature": 0,
+          "rates": {
+            "delayed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "exact": {
+              "denominator": 6496,
+              "numerator": 6496,
+              "rate": 1.0
+            },
+            "missed": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            },
+            "premature": {
+              "denominator": 6496,
+              "numerator": 0,
+              "rate": 0.0
+            }
+          },
+          "reachable_nodes": 6496,
+          "signed_step_error_count": 6496,
+          "signed_step_error_sum": 0
+        }
+      }
+    }
+  },
+  "split": "development_stress_s001",
+  "status": "ASSEMBLED"
+}

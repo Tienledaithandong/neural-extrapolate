@@ -1,0 +1,36 @@
+{
+  "authorization_sha256": null,
+  "comparisons_sha256": "cd5875638bbd9c2596132d35bfe046d67c0c96aa3f3224c4752b6c3e090ee950",
+  "failure_taxonomy_sha256": "2bb2fc63136a7e0ac6309eb4711b3142135497eaee873cecd4a99d95fb4a4817",
+  "graphs_sha256": "b3451e25bde1dd9a71a2bf6a57d07ad8e33adba3fc7d4c0f8a6045fac41708ad",
+  "margins_sha256": {
+    "seed42": "49fb0231a7a4b1ad1c06bfbd227fffa5fb9b7cd231e80d217622a345184e56a3",
+    "seed43": "3f1c986102e5629f8e6c151b3dc671b1d9421f44f30d905bb3214eef3e0752a9",
+    "seed44": "3a0eda4f642953ad3b6263a98f8b068f7ec1941695d3526700d3b10b01b0e1c0"
+  },
+  "metrics_sha256": {
+    "seed42": "fede49322fabf1b7ca7ec00a0ec86e9003b0cedad2cc12f519d836872cf86699",
+    "seed43": "fd922fe212622e8c0eefa9a8e2b2b1ab2aa9b77ae8b270743884952572b2b39a",
+    "seed44": "04548506e8c8456b51775c3d3611d6d3aeff675d0894a5b5a1e768ab62c7cf9b"
+  },
+  "post_inference_assembly": true,
+  "prediction_files": [
+    "seed42_oracle.npz",
+    "seed42_autonomous.npz",
+    "seed43_oracle.npz",
+    "seed43_autonomous.npz",
+    "seed44_oracle.npz",
+    "seed44_autonomous.npz"
+  ],
+  "prediction_sha256": {
+    "seed42_autonomous.npz": "f4e17403365484bad978da9c171074d5ca90198435c9cc7622bda3e9eacc56ef",
+    "seed42_oracle.npz": "3bdced57c1aa43b9a3e8dddf458a9a0cdb8abfa909ad29f1e83563667763271d",
+    "seed43_autonomous.npz": "146ff3d4ea31d770e9e0a77e1b8d35f67e832dd8e417e59224bde3cdf0a9690f",
+    "seed43_oracle.npz": "d3628a2f60a3cadf8be1338e6859d75994debd2c13156883e3e4588acd656bf9",
+    "seed44_autonomous.npz": "01d37a630f7bb0439135f3d39fd1b99177ea019bb5ce79eef136a4c066c454a0",
+    "seed44_oracle.npz": "74957f7f5e1d2a3cf22ca0779211418a4a3103f76e16befa3e9ce936b2c6c6c4"
+  },
+  "protocol_sha256": "16091f1a85618f182f820fc12b4edb31b087f2cefe64f3592d32ef8e016530d6",
+  "status": "COMPLETE",
+  "summary_sha256": "32004b8b9105003f9dda8ed0594a08953782c032fe2afcc6597896ee084e2995"
+}

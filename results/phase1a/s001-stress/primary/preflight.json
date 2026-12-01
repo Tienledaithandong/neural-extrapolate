@@ -1,0 +1,39 @@
+{
+  "authorization_budget": {
+    "extra_permutation_rollouts": 0,
+    "model_forward_calls": 6,
+    "optimizer_steps": 0,
+    "primary_autonomous_rollouts": 144,
+    "primary_oracle_rollouts": 144,
+    "primary_pairs": 144,
+    "repeat_inference": 0
+  },
+  "budget_semantics": "Each batch is charged before its model call; a failed batch remains charged.",
+  "checked_at_utc": "2026-12-01T09:49:24+00:00",
+  "checkpoint_sha256_by_seed": {
+    "42": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+    "43": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+    "44": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+  },
+  "checkpoint_step": 2500,
+  "checkpoints": 3,
+  "cpu_math_threads": 8,
+  "dataset": {
+    "content_sha256": "482a4270c0723233b3da08a004408caddb7e68b776aaa40af7404994aa3e010d",
+    "inputs_sha256": "69bdca1efcc1e92896423f2af40f0b29d5c71cc7be78d87a39908389aa81d699",
+    "manifest_sha256": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+    "rooted_order_sha256": "f650b38fd3facb93c1c7a4cc0f3ef5a7a1921e402954ac04612bfefe62efaf34",
+    "targets_sha256": "a626b81a942dc18ccaa23179526d082648df3866eb67ef2179a77295cd57ac6a"
+  },
+  "device": "cpu",
+  "precision": "FP32",
+  "protocol_sha256": "16091f1a85618f182f820fc12b4edb31b087f2cefe64f3592d32ef8e016530d6",
+  "resource_limits": {
+    "max_inference_command_seconds": 600,
+    "max_monitored_process_working_set_bytes": 4294967296,
+    "monitor_interval_milliseconds": 50
+  },
+  "rooted_instances": 48,
+  "source_commit": "ab08b66e6de9ed2980ffca157e0f6852718b5808",
+  "status": "PASS"
+}
