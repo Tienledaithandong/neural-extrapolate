@@ -5,7 +5,7 @@ details live in docs/AGENT_WORKFLOW.md, docs/RESEARCH_GOVERNANCE.md,
 docs/SKILL_REGISTRY.md, and .dsh/skills/. Do not duplicate conflicting rules
 in CLAUDE.md. Claude Code is not the active harness for this project.
 
-## Current status: Phase 0 mechanical GO; D0/D1 accepted; G5 PASS; E004 blocked
+## Current status: Phase 0 mechanical GO; D0/D1 accepted; G5 PASS; original main campaign INCOMPLETE
 
 The CPU-only Phase 0 pilot passed all seven frozen gates on 38 instances. The
 runner's decision is a GO recommendation for Phase 1 planning, not a
@@ -34,18 +34,25 @@ The v0.4.0 D0 failure remains preserved as negative evidence at
 `results/phase1a/v0.4.0_d0_decision.json`. PA-004 replaced NetworkX
 assignment selection with ordered Kuhn matching.
 
-E004 main training is blocked. The original loader materialized every D1
-target array, including the 120 IID graphs, before role selection. The
-split-isolated correction is the derived view
-`data/phase1a/v0.4.1-d1-train-view` (240 graphs; 192 optimization, 48
-internal_tune; no IID, diagnostic, or OOD graphs). Main training may open only
-that view and must authorize its content and manifest hashes plus the accepted
-D1 parent identity. The view is a projection, not a new dataset: it adds zero
-generated graph instances. The generic eager loader remains valid for D0 tiny
-data and fails closed when pointed at full D1 for main training; it must not be
-used for main training. See `docs/phase1a/D1_TRAIN_VIEW.md` and
-`results/phase1a/v0.4.1_d1_train_view/evidence.json`. No E004 authorization has
-been created and no E004 run has executed.
+The original v0.4.1 main-training campaign is closed **INCOMPLETE**. E004 was
+interrupted externally; E005 reached the registered 1,800-second wall limit;
+E006 was never launched and its authorization remains unused. Their evidence is
+preserved without rerun, resume, overwrite, or retroactive acceptance. Historical
+confirmed optimizer steps are 12,500 (supported upper bound 13,500); E004/E005
+checkpoints remain descriptive development evidence, not normally completed runs.
+E006 closure is recorded in
+`authorization/phase1a_training_v0.4.1_e006.closure.json` as a sidecar because no
+authorization-revocation mechanism exists. The split-isolated view
+`data/phase1a/v0.4.1-d1-train-view` (240 graphs) remains the only permitted main
+training source; it adds zero generated graph instances.
+
+A separately authorized fixed-budget recovery candidate is prepared as
+`configs/phase1a/proposed_protocol_v0.5.0.json` (SHA-256
+`d81113769bc98f8e8bc3762bcce14b9230c1c46345ab50afc8e186e8c8b7e254`), with
+three 2,500-step runs (seeds 42/43/44), final step-2,500 checkpoints, and a
+7,500-step / 5,400-second budget request. It is **not approved**; no recovery
+training, formal held-out evaluation, D2/D3 generation, GPU work, or OOD access
+is authorized. See `docs/phase1a/PHASE1A_RECOVERY_AMENDMENT.md`.
 
 D2/D3 generation, formal D1 main training, GPU workloads, predictor fitting,
 neural IID/diagnostic evaluation, and OOD access remain unauthorized. The
@@ -54,10 +61,10 @@ passing test, commit, or view extraction is not execution authorization.
 
 Current Phase 1A counters: accepted D0 milestones 1; accepted D1 milestones 1;
 accepted formal instances 372; new generated graph instances for the training
-view 0; training runs 3; optimizer steps 1500; GPU experiments 0; formal neural
+view 0; historical training runs 5; confirmed historical optimizer steps 12,500
+(supported upper bound 13,500); recovery runs 0; GPU experiments 0; formal neural
 IID evaluations 0; formal neural diagnostic evaluations 0; OOD accesses 0;
-D2/D3 generations 0; E004 runs 0. Synthetic capacity probes are recorded
-separately in
+D2/D3 generations 0. Synthetic capacity probes are recorded separately in
 `results/phase1a/pa002_synthetic_probe.json`,
 `results/phase1a/pa003_synthetic_feasibility.json`, and
 `results/phase1a/v0.4.1_matching_reproducibility/summary.json` and are not

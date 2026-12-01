@@ -236,6 +236,37 @@ def test_training_view_loads_only_its_archives_and_separates_roles(
     assert set(dataset.inputs).isdisjoint(dataset.targets)
 
 
+def test_recovery_protocol_binds_historical_generation_hash_separately(
+    parent: SyntheticD1, view: Path
+) -> None:
+    protocol = json.loads(CONFIG.read_text(encoding="utf-8"))
+    protocol["version"] = "0.5.0"
+    protocol["dataset"]["generation_protocol_sha256"] = parent.protocol_hash
+    recovery_hash = "a" * 64
+    auth = _authorization(parent, view)
+    auth["protocol_sha256"] = recovery_hash
+    auth["dataset_generation_protocol_sha256"] = parent.protocol_hash
+    dataset = Phase1ADataset.load_training_view(
+        view,
+        protocol=protocol,
+        protocol_sha256=recovery_hash,
+        authorization=auth,
+        seed=42,
+    )
+    assert dataset.manifest["protocol_sha256"] == parent.protocol_hash
+
+    bad = dict(auth)
+    bad["dataset_generation_protocol_sha256"] = "b" * 64
+    with pytest.raises(TrainingAuthorizationError, match="dataset-generation"):
+        Phase1ADataset.load_training_view(
+            view,
+            protocol=protocol,
+            protocol_sha256=recovery_hash,
+            authorization=bad,
+            seed=42,
+        )
+
+
 def _main_command(dataset: Path, authorization: Path, output: Path) -> list[str]:
     return [
         str(REPO / "experiments/phase1a/run_training.py"),

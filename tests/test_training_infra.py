@@ -111,6 +111,92 @@ def test_dataset_load_and_batch_alignment(tmp_path: Path) -> None:
         Phase1ADataset.load(tmp_path, protocol_sha256="wrong")
 
 
+def test_fixed_budget_ignores_early_ranking_and_preserves_final_checkpoint(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    protocol = _protocol()
+    protocol["training"]["fixed_budget"] = True
+    protocol["training"]["tiny_steps"] = 6
+    protocol["training"]["required_completion_steps"] = 6
+    protocol["training"]["eval_every"] = 1
+    protocol["training"]["evaluation_points"] = list(range(1, 7))
+    protocol["training"]["checkpoint_policy"] = "final_fixed_budget"
+    protocol["training"]["early_stop_patience_evals"] = 0
+    bundle = generate_dataset(
+        protocol, tmp_path, protocol_hash="fixture-hash", fixture=True, write=True
+    )
+    dataset = Phase1ADataset.load(tmp_path, protocol_sha256="fixture-hash")
+    values = iter(
+        [
+            (1.0, 1.0, 0.1),
+            (0.0, 0.0, 0.9),
+            (0.0, 0.0, 0.9),
+            (0.0, 0.0, 0.9),
+            (0.0, 0.0, 0.9),
+            (0.0, 0.0, 0.9),
+        ]
+    )
+    monkeypatch.setattr(
+        "training.phase1a._checkpoint_metric", lambda *args, **kwargs: next(values)
+    )
+    output = tmp_path / "fixed-run"
+    result = train(
+        protocol,
+        "fixture-hash",
+        dataset,
+        _authorization(bundle.manifest["content_sha256"]),
+        stage="tiny-overfit",
+        seed=42,
+        device_name="cpu",
+        output_dir=output,
+    )
+    assert bundle.manifest["content_sha256"]
+    assert result.steps == 6
+    assert result.checkpoint_step == 6
+    manifest = json.loads((output / "run_manifest.json").read_text(encoding="utf-8"))
+    assert manifest["status"] == "completed"
+    assert manifest["fixed_budget"] is True
+    assert manifest["early_stopped"] is False
+    assert manifest["checkpoint_step"] == 6
+    assert manifest["ranking_best_step"] == 1
+    assert manifest["evaluation_points"] == list(range(1, 7))
+    payload = torch.load(output / "checkpoint.pt", map_location="cpu", weights_only=True)
+    assert payload["step"] == 6
+    selection = json.loads(
+        (output / "checkpoint_selection.json").read_text(encoding="utf-8")
+    )
+    assert selection["selected_checkpoint_step"] == 6
+    assert selection["ranking_best_step"] == 1
+    assert selection["validation_targets_used"] is False
+
+
+def test_fixed_budget_refuses_a_lower_step_cap(tmp_path: Path) -> None:
+    protocol = _protocol()
+    protocol["training"]["fixed_budget"] = True
+    protocol["training"]["tiny_steps"] = 6
+    protocol["training"]["required_completion_steps"] = 6
+    protocol["training"]["eval_every"] = 1
+    protocol["training"]["evaluation_points"] = list(range(1, 7))
+    bundle = generate_dataset(
+        protocol, tmp_path, protocol_hash="fixture-hash", fixture=True, write=True
+    )
+    dataset = Phase1ADataset.load(tmp_path, protocol_sha256="fixture-hash")
+    output = tmp_path / "short-run"
+    with pytest.raises(ValueError, match="cannot lower"):
+        train(
+            protocol,
+            "fixture-hash",
+            dataset,
+            _authorization(bundle.manifest["content_sha256"]),
+            stage="tiny-overfit",
+            seed=42,
+            device_name="cpu",
+            output_dir=output,
+            maximum_steps=5,
+        )
+    assert not output.exists()
+
+
 def test_train_refuses_before_creating_an_output_or_optimizer(tmp_path: Path) -> None:
     protocol = _protocol()
     bundle = generate_dataset(

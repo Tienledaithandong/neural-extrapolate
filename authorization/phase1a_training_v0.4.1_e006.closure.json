@@ -1,0 +1,14 @@
+{
+  "authorization_id": "phase1a-training-20261201-pa004-v041-e006",
+  "authorization_path": "authorization/phase1a_training_v0.4.1_e006.json",
+  "authorization_sha256": "66369d86d51bd29d24882cf61a74cd3a6039886a0f4a4be776dd9185ad53c43d",
+  "closed_at_utc": "2026-12-01T04:25:33.121487+00:00",
+  "closure_id": "phase1a-v041-e006-closed-unused-20261202",
+  "historical_record_preserved": true,
+  "mechanism": "sidecar closure record; the historical authorization file is not deleted, rewritten, or moved",
+  "optimizer_steps": 0,
+  "output_directory_created": false,
+  "reason": "Original v0.4.1 main-training campaign closed INCOMPLETE; E006 was never launched; authorization remains unused.",
+  "runs_started": 0,
+  "status": "closed_unused"
+}

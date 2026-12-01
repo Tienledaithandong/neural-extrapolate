@@ -85,13 +85,22 @@ class Phase1ADataset:
             protocol, protocol_sha256, authorization, stage="main", seed=seed
         )
         assert authorization is not None
+        generation_protocol_sha256 = _dataset_generation_protocol_sha256(
+            protocol, protocol_sha256
+        )
+        if generation_protocol_sha256 != protocol_sha256 and authorization.get(
+            "dataset_generation_protocol_sha256"
+        ) != generation_protocol_sha256:
+            raise TrainingAuthorizationError(
+                "authorization dataset-generation protocol hash does not match"
+            )
         directory = Path(dataset_dir).resolve()
         manifest_bytes = _read_view_file(directory, "manifest.json")
         manifest_sha256 = sha256(manifest_bytes).hexdigest()
         if manifest_sha256 != authorization["training_view_manifest_sha256"]:
             raise TrainingAuthorizationError("authorization training-view manifest hash does not match")
         manifest = json.loads(manifest_bytes)
-        _validate_view_manifest(manifest, protocol_sha256, authorization)
+        _validate_view_manifest(manifest, generation_protocol_sha256, authorization)
 
         inputs = _load_view_archive(
             directory, "inputs.npz", manifest["files"]["inputs.npz"], TRAIN_VIEW_INPUT_KEYS
@@ -120,6 +129,17 @@ def _is_sha256(value: object) -> bool:
     return isinstance(value, str) and len(value) == 64 and all(
         character in "0123456789abcdef" for character in value
     )
+
+
+def _dataset_generation_protocol_sha256(
+    protocol: dict[str, Any], training_protocol_sha256: str
+) -> str:
+    generation = protocol.get("dataset", {}).get("generation_protocol_sha256")
+    if generation is None:
+        return training_protocol_sha256
+    if not _is_sha256(generation):
+        raise ValueError("dataset generation protocol hash is invalid")
+    return str(generation)
 
 
 def _read_view_file(directory: Path, name: str) -> bytes:
@@ -327,6 +347,29 @@ def validate_training_authorization(
         raise TrainingAuthorizationError("dataset access is not authorized")
     if not str(authorization.get("dataset_manifest_sha256", "")).strip():
         raise TrainingAuthorizationError("authorization is missing the dataset hash")
+    generation_protocol_sha256 = _dataset_generation_protocol_sha256(
+        protocol, protocol_sha256
+    )
+    if generation_protocol_sha256 != protocol_sha256 and authorization.get(
+        "dataset_generation_protocol_sha256"
+    ) != generation_protocol_sha256:
+        raise TrainingAuthorizationError(
+            "authorization dataset-generation protocol hash does not match"
+        )
+    if stage == "main" and bool(protocol["training"].get("fixed_budget", False)):
+        required_steps = int(protocol["training"].get("required_completion_steps", 0))
+        if authorization.get("max_optimizer_steps") != required_steps:
+            raise TrainingAuthorizationError(
+                "authorization optimizer-step budget does not match the fixed budget"
+            )
+        if authorization.get("cpu_math_threads") != protocol["training"].get("cpu_math_threads"):
+            raise TrainingAuthorizationError("authorization CPU thread count does not match")
+        if authorization.get("device") != "cpu" or authorization.get("precision") != "FP32":
+            raise TrainingAuthorizationError("authorization is not CPU FP32")
+        if authorization.get("max_training_command_seconds") != protocol["resources"].get(
+            "wall_clock_seconds_per_run_max"
+        ):
+            raise TrainingAuthorizationError("authorization wall-time budget does not match")
     if (
         authorization.get("ood_generation") is not False
         or authorization.get("ood_evaluation") is not False
@@ -447,6 +490,7 @@ def train(
     device_name: str,
     output_dir: str | Path,
     maximum_steps: int | None = None,
+    execution_environment: dict[str, Any] | None = None,
 ) -> TrainingResult:
     dataset_identity = {"dataset_manifest_sha256": str(dataset.manifest.get("content_sha256", ""))}
     validate_training_authorization(
@@ -461,7 +505,11 @@ def train(
     if stage == "main":
         if dataset.training_view_manifest_sha256 != authorization["training_view_manifest_sha256"]:
             raise TrainingAuthorizationError("main training requires a verified training-only view")
-        _validate_view_manifest(dataset.manifest, protocol_sha256, authorization)
+        _validate_view_manifest(
+            dataset.manifest,
+            _dataset_generation_protocol_sha256(protocol, protocol_sha256),
+            authorization,
+        )
         _validate_view_inputs(dataset.inputs, dataset.manifest)
         _validate_view_targets(dataset.inputs, dataset.targets, dataset.manifest)
         dataset_identity = {
@@ -475,6 +523,34 @@ def train(
         if stage == "tiny-overfit"
         else protocol["training"]["main_steps"]
     )
+    fixed_budget = bool(protocol["training"].get("fixed_budget", False))
+    expected_evaluation_points: list[int] = []
+    if fixed_budget:
+        required_steps = int(protocol["training"].get("required_completion_steps", stage_budget))
+        if required_steps != stage_budget:
+            raise ValueError("fixed-budget required steps do not match the stage budget")
+        if maximum_steps is not None and maximum_steps != required_steps:
+            raise ValueError("fixed-budget runs cannot lower or raise the required step count")
+        eval_every = int(protocol["training"]["eval_every"])
+        if eval_every <= 0 or required_steps % eval_every:
+            raise ValueError("fixed-budget evaluation interval must divide the budget exactly")
+        expected_evaluation_points = list(range(eval_every, required_steps + 1, eval_every))
+        declared_points = protocol["training"].get("evaluation_points")
+        if (
+            declared_points is not None
+            and [int(value) for value in declared_points] != expected_evaluation_points
+        ):
+            raise ValueError("fixed-budget evaluation points do not match the protocol")
+        if stage == "main":
+            if execution_environment is None:
+                raise ValueError("fixed-budget main training must record its execution environment")
+            for name in ("OMP_NUM_THREADS", "MKL_NUM_THREADS"):
+                if execution_environment.get(name) != str(
+                    protocol["training"].get("cpu_math_threads")
+                ):
+                    raise ValueError(f"fixed-budget main training requires {name} to match")
+            if execution_environment.get("CUDA_VISIBLE_DEVICES") != "-1":
+                raise ValueError("fixed-budget main training requires CUDA to be hidden")
     if maximum_steps is not None and maximum_steps > stage_budget:
         raise ValueError("requested steps exceed the frozen stage budget")
     if maximum_steps is not None and maximum_steps <= 0:
@@ -523,7 +599,7 @@ def train(
         torch.as_tensor(dataset.inputs["time_mask"][train_indices, 1:], dtype=torch.bool),
     )
     steps = int(protocol["training"]["tiny_steps"] if stage == "tiny-overfit" else protocol["training"]["main_steps"])
-    if maximum_steps is not None:
+    if maximum_steps is not None and not fixed_budget:
         steps = min(steps, maximum_steps)
     batch_size = int(protocol["training"]["batch_graphs"])
     logger = (output / "events.jsonl").open("a", encoding="utf-8")
@@ -532,12 +608,14 @@ def train(
     best_balanced = -1.0
     best_loss = float("inf")
     best_step = 0
+    checkpoint_step = 0
     checkpoint_path = output / "checkpoint.pt"
     completed = 0
     max_cuda = 0
     stale_evaluations = 0
-    patience = int(protocol["training"].get("early_stop_patience_evals", 10))
+    patience = 0 if fixed_budget else int(protocol["training"].get("early_stop_patience_evals", 10))
     early_stopped = False
+    evaluation_history: list[dict[str, Any]] = []
     try:
         order = np.random.default_rng(seed).permutation(train_indices)
         cursor = 0
@@ -597,6 +675,7 @@ def train(
                 }
                 logger.write(json.dumps(record, sort_keys=True) + "\n")
                 logger.flush()
+                evaluation_history.append(record)
                 balanced = raw_balanced if not math.isnan(raw_balanced) else -1.0
                 improved = (metric, balanced, -eval_loss) > (
                     best_metric,
@@ -609,6 +688,25 @@ def train(
                     best_loss = eval_loss
                     best_step = step
                     stale_evaluations = 0
+                    if not fixed_budget:
+                        torch.save(
+                            {
+                                "protocol_sha256": protocol_sha256,
+                                **dataset_identity,
+                                "stage": stage,
+                                "seed": seed,
+                                "step": step,
+                                "model": model.state_dict(),
+                                "optimizer": optimizer.state_dict(),
+                                "internal_tune_graph_exact_first_reach": metric,
+                                "raw_balanced_visited_accuracy": raw_balanced,
+                                "internal_tune_loss": eval_loss,
+                            },
+                            checkpoint_path,
+                        )
+                else:
+                    stale_evaluations += 1
+                if fixed_budget and step == steps:
                     torch.save(
                         {
                             "protocol_sha256": protocol_sha256,
@@ -624,20 +722,42 @@ def train(
                         },
                         checkpoint_path,
                     )
-                else:
-                    stale_evaluations += 1
-                if stage == "tiny-overfit" and metric >= 1.0:
+                if stage == "tiny-overfit" and metric >= 1.0 and not fixed_budget:
                     early_stopped = True
                     break
-                if stage == "main" and stale_evaluations >= patience:
+                if stage == "main" and not fixed_budget and stale_evaluations >= patience:
                     early_stopped = True
                     break
         elapsed = time.perf_counter() - started
+        if fixed_budget:
+            if completed != steps:
+                raise RuntimeError("fixed-budget run did not complete the required optimizer steps")
+            if [int(record["step"]) for record in evaluation_history] != expected_evaluation_points:
+                raise RuntimeError("fixed-budget run did not preserve all registered evaluation points")
+            if not checkpoint_path.is_file():
+                raise RuntimeError("fixed-budget run did not preserve its final checkpoint")
+            checkpoint_step = steps
+            selection = {
+                "policy": str(protocol["training"].get("checkpoint_policy", "final_fixed_budget")),
+                "selected_checkpoint": "checkpoint.pt",
+                "selected_checkpoint_step": steps,
+                "required_completion_steps": steps,
+                "ranking_best_step": best_step,
+                "ranking_best_internal_tune_graph_exact_first_reach": best_metric,
+                "evaluation_points": evaluation_history,
+                "validation_targets_used": False,
+                "note": "Ranking is descriptive only; the final fixed-budget checkpoint was defined before training.",
+            }
+            (output / "checkpoint_selection.json").write_text(
+                json.dumps(selection, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+            )
+        else:
+            checkpoint_step = best_step
         result = TrainingResult(
             stage=stage,
             seed=seed,
             steps=completed,
-            checkpoint_step=best_step,
+            checkpoint_step=checkpoint_step,
             best_internal_tune_first_reach=best_metric,
             checkpoint=str(checkpoint_path),
             elapsed_seconds=elapsed,
@@ -652,14 +772,22 @@ def train(
                     "stage": stage,
                     "seed": seed,
                     "steps": completed,
-                    "checkpoint_step": best_step,
+                    "required_completion_steps": steps if fixed_budget else None,
+                    "checkpoint_step": checkpoint_step,
                     "parameter_count": parameters,
                     "device": str(device),
                     "best_internal_tune_first_reach": best_metric,
+                    "ranking_best_step": best_step,
                     "checkpoint": str(checkpoint_path),
                     "elapsed_seconds": elapsed,
                     "max_cuda_allocated_bytes": max_cuda,
                     "early_stopped": early_stopped,
+                    "fixed_budget": fixed_budget,
+                    "checkpoint_policy": str(protocol["training"].get("checkpoint_policy", ""))
+                    if fixed_budget
+                    else "internal_tune_ranked_best",
+                    "evaluation_points": [int(record["step"]) for record in evaluation_history],
+                    "execution_environment": execution_environment or {},
                     "ood_accessed": False,
                 },
                 indent=2,
