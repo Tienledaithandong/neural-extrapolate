@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "experiments/phase1a/evaluate_checkpoint.py",
+    "--config",
+    "configs/phase1a/proposed_protocol_v0.5.0.json",
+    "--split",
+    "development_diagnostic",
+    "--dataset",
+    "data/phase1a/v0.4.1-d2",
+    "--device",
+    "cpu",
+    "--output",
+    "results/phase1a/d2-neural-evaluation",
+    "--authorization",
+    "authorization/phase1a_diagnostic_evaluation_v0.5.0.json",
+    "--seed",
+    "42",
+    "--checkpoint",
+    "results/phase1a/recovery-r001/checkpoint.pt",
+    "--seed",
+    "43",
+    "--checkpoint",
+    "results/phase1a/recovery-r002/checkpoint.pt",
+    "--seed",
+    "44",
+    "--checkpoint",
+    "results/phase1a/recovery-r003/checkpoint.pt"
+  ],
+  "thread_environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8"
+  },
+  "registered_at_utc": "2026-12-01T08:58:28.440+00:00",
+  "authorization_sha256": "abe784b5fd3d8d95c62c3731fa434675f919f230920aeaae1df233b5973b340b",
+  "source_commit": "9886ce7072a46872e135cef60f428dbf28c516a9"
+}

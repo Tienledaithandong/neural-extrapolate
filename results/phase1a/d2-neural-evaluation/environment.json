@@ -1,0 +1,26 @@
+{
+  "cpu_name": "AMD Ryzen 7 7840H",
+  "formal_cpu_time_seconds": null,
+  "formal_cpu_time_status": "The process monitor captured wall time and peak working set. Cumulative CPU time was not recorded.",
+  "logical_cpus": 16,
+  "observation": "Post-execution inventory from the same Python executable and host.",
+  "observed_at_utc": "2026-12-01T09:06:06.125+00:00",
+  "packages": {
+    "mypy": "2.4.1",
+    "networkx": "3.6.1",
+    "numpy": "2.5.2",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "ruff": "0.17.3",
+    "torch": "2.11.0+cu128"
+  },
+  "physical_cpu_cores": 8,
+  "platform": "Windows-11-10.0.22621-SP0",
+  "python_version": "3.13.15",
+  "recorded_formal_thread_environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_NUM_THREADS": "8",
+    "OMP_NUM_THREADS": "8"
+  },
+  "total_ram_bytes": 16309932032
+}

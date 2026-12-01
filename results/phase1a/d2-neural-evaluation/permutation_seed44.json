@@ -1,0 +1,150 @@
+{
+  "graphs": 20,
+  "hard_state_mismatches": 0,
+  "max_abs_visited_logit_error": 0.0,
+  "mode": "oracle_conditioned",
+  "pass": true,
+  "per_graph": [
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0009-cycle",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 5826075755539127446
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0010-cycle",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 6992125263385868794
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0014-tree",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 3269924900787895439
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0021-tree",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 8953109014434126404
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0044-grid",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 8237588375927540126
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0053-disconnected",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 7179320580859366616
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0057-disconnected",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 1795225215291384456
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0059-disconnected",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 4304741454788720907
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0063-disconnected",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 404018428470862364
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0067-disconnected",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 1423069386716347728
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0074-isolated",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 6300014615139381525
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0082-tie",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 6869218442907837546
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0086-tie",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 8923702211518539141
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0090-tie",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 3005208497149623953
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0099-directed_dag",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 3416887693423450257
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0100-directed_dag",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 4330887939463945487
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0104-directed_dag",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 1747564835162871656
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0109-directed_dag",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 1198314379297268475
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0114-directed_dag",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 4387603514346341532
+    },
+    {
+      "affected_rounds": [],
+      "graph_id": "phase1a-development_diagnostic-0115-directed_dag",
+      "hard_state_mismatches": 0,
+      "max_abs_visited_logit_error": 0.0,
+      "permutation_seed": 2092869344936845210
+    }
+  ],
+  "primary_reference_reused": true
+}

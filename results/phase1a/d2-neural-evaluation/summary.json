@@ -1,0 +1,41 @@
+{
+  "attempted": {
+    "model_forward_calls": 15,
+    "permutation_oracle_rollouts": 60,
+    "permutation_pairs": 60,
+    "permutation_reference_rollouts": 0,
+    "primary_autonomous_rollouts": 360,
+    "primary_oracle_rollouts": 360,
+    "primary_pairs": 360
+  },
+  "completed": {
+    "model_forward_calls": 15,
+    "permutation_oracle_rollouts": 60,
+    "permutation_pairs": 60,
+    "permutation_reference_rollouts": 0,
+    "primary_autonomous_rollouts": 360,
+    "primary_oracle_rollouts": 360,
+    "primary_pairs": 360
+  },
+  "completed_recurrent_rounds_across_model_calls": 471,
+  "registered_permutation_reference_reuse": 60,
+  "seeds": {
+    "42": {
+      "g4_d2": true,
+      "permutation": true,
+      "primary": "COMPLETE"
+    },
+    "43": {
+      "g4_d2": true,
+      "permutation": true,
+      "primary": "COMPLETE"
+    },
+    "44": {
+      "g4_d2": true,
+      "permutation": true,
+      "primary": "COMPLETE"
+    }
+  },
+  "status": "COMPLETE",
+  "unpersisted_forward_attempts": []
+}

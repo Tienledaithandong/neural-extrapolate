@@ -1,0 +1,842 @@
+[
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0000-path",
+    "node_denominator": 21,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0001-path",
+    "node_denominator": 20,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0002-path",
+    "node_denominator": 19,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0003-path",
+    "node_denominator": 18,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0004-path",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0005-path",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0006-path",
+    "node_denominator": 11,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0007-path",
+    "node_denominator": 10,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0008-cycle",
+    "node_denominator": 23,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0009-cycle",
+    "node_denominator": 22,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0010-cycle",
+    "node_denominator": 21,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0011-cycle",
+    "node_denominator": 20,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0012-cycle",
+    "node_denominator": 19,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0013-cycle",
+    "node_denominator": 18,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0014-tree",
+    "node_denominator": 31,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0015-tree",
+    "node_denominator": 18,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0016-tree",
+    "node_denominator": 19,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0017-tree",
+    "node_denominator": 31,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0018-tree",
+    "node_denominator": 19,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0019-tree",
+    "node_denominator": 22,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0020-tree",
+    "node_denominator": 24,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0021-tree",
+    "node_denominator": 30,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0022-tree",
+    "node_denominator": 22,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0023-tree",
+    "node_denominator": 28,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0024-tree",
+    "node_denominator": 23,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0025-tree",
+    "node_denominator": 27,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0026-tree",
+    "node_denominator": 29,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0027-tree",
+    "node_denominator": 22,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0028-tree",
+    "node_denominator": 24,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0029-tree",
+    "node_denominator": 19,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0030-tree",
+    "node_denominator": 20,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0031-tree",
+    "node_denominator": 20,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0032-tree",
+    "node_denominator": 28,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0033-tree",
+    "node_denominator": 30,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0034-tree",
+    "node_denominator": 23,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0035-tree",
+    "node_denominator": 29,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0036-tree",
+    "node_denominator": 20,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0037-tree",
+    "node_denominator": 28,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0038-grid",
+    "node_denominator": 22,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0039-grid",
+    "node_denominator": 20,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0040-grid",
+    "node_denominator": 30,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0041-grid",
+    "node_denominator": 24,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0042-grid",
+    "node_denominator": 26,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0043-grid",
+    "node_denominator": 28,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0044-grid",
+    "node_denominator": 30,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0045-grid",
+    "node_denominator": 32,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0046-disconnected",
+    "node_denominator": 18,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0047-disconnected",
+    "node_denominator": 17,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0048-disconnected",
+    "node_denominator": 17,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0049-disconnected",
+    "node_denominator": 17,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0050-disconnected",
+    "node_denominator": 17,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0051-disconnected",
+    "node_denominator": 17,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0052-disconnected",
+    "node_denominator": 17,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0053-disconnected",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0054-disconnected",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0055-disconnected",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0056-disconnected",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0057-disconnected",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0058-disconnected",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0059-disconnected",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0060-disconnected",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0061-disconnected",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0062-disconnected",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0063-disconnected",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0064-disconnected",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0065-disconnected",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0066-disconnected",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0067-disconnected",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0068-isolated",
+    "node_denominator": 25,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0069-isolated",
+    "node_denominator": 24,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0070-isolated",
+    "node_denominator": 23,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0071-isolated",
+    "node_denominator": 22,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0072-isolated",
+    "node_denominator": 21,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0073-isolated",
+    "node_denominator": 20,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0074-isolated",
+    "node_denominator": 19,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0075-isolated",
+    "node_denominator": 11,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0076-tie",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0077-tie",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0078-tie",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0079-tie",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0080-tie",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0081-tie",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0082-tie",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0083-tie",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0084-tie",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0085-tie",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0086-tie",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0087-tie",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0088-tie",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0089-tie",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0090-tie",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0091-tie",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0092-tie",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0093-tie",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0094-tie",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0095-tie",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0096-tie",
+    "node_denominator": 11,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0097-tie",
+    "node_denominator": 11,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0098-directed_dag",
+    "node_denominator": 16,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0099-directed_dag",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0100-directed_dag",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0101-directed_dag",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0102-directed_dag",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0103-directed_dag",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0104-directed_dag",
+    "node_denominator": 15,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0105-directed_dag",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0106-directed_dag",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0107-directed_dag",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0108-directed_dag",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0109-directed_dag",
+    "node_denominator": 14,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0110-directed_dag",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0111-directed_dag",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0112-directed_dag",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0113-directed_dag",
+    "node_denominator": 13,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0114-directed_dag",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0115-directed_dag",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0116-directed_dag",
+    "node_denominator": 12,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0117-directed_dag",
+    "node_denominator": 11,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0118-directed_dag",
+    "node_denominator": 11,
+    "normalized_first_reach_error": 0.0
+  },
+  {
+    "failure": 0,
+    "first_reach_error_nodes": 0,
+    "graph_id": "phase1a-development_diagnostic-0119-directed_dag",
+    "node_denominator": 10,
+    "normalized_first_reach_error": 0.0
+  }
+]

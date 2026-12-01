@@ -1,0 +1,26 @@
+{
+  "accepted_complete_d3_datasets": 0,
+  "accepted_d2_evidence_sha256": "3823ec667b58f58971203ae3de6e0fb6f3c35ad93bdd746386d3e586e84a388f",
+  "canonical_d2_content_sha256": "b75f4f07f163cd3e8304fb294702c6ef2529eb0519cf7d026431b91eb58a5e1f",
+  "canonical_d2_file_sha256": {
+    "inputs.npz": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+    "manifest.json": "dd81e35d5d86f5c8e7b2da110efb459fb82481d9b781ec117ea4c75e65c6c107",
+    "targets.npz": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903"
+  },
+  "checkpoint_sha256": {
+    "42": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+    "43": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+    "44": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+  },
+  "checkpoint_step": 2500,
+  "historical_iid_compliance": "FAIL",
+  "historical_iid_physical_passes": 480,
+  "historical_inventory_entry_count": 205,
+  "historical_manifest_encoding_note": "Approved canonical bytes in this worktree use CRLF. The inherited Git blob uses LF. The evaluation used and reverified the approved canonical byte hash. Neither file nor Git attributes changed.",
+  "historical_manifest_git_blob_sha256": "6e779bbc3ae0699c486f33f5b0868cab0aa17257b439618c127ec7cca5062b01",
+  "original_v0.4.1_g6_g7": "UNEVALUATED",
+  "pre_and_post_inventory_identical": true,
+  "preflight_sha256": "05b566c77d8cbf05c5f5eb9ef2b883778d654cd8ebf42ce15793a1f9187af593",
+  "reserved_ood_accesses": 0,
+  "status": "PASS"
+}

@@ -1,0 +1,293 @@
+{
+  "authorization": {
+    "approval_recorded_at": "2026-12-01T08:58:18.925+00:00",
+    "approval_reference": "NeuralExtrapolate \u2014 D2 Neural Extrapolation Evaluation",
+    "approved_by": "Human researcher (D2 conditional authorization in session)",
+    "approved_modes": [
+      "oracle_conditioned",
+      "autonomous"
+    ],
+    "approved_seeds": [
+      42,
+      43,
+      44
+    ],
+    "approved_splits": [
+      "development_diagnostic"
+    ],
+    "approved_stages": [
+      "diagnostic_evaluation"
+    ],
+    "authorization_id": "phase1a-diagnostic-v050-d2-20261201",
+    "budget": {
+      "model_forward_calls": 15,
+      "permutation_oracle_rollouts": 60,
+      "permutation_pairs": 60,
+      "permutation_reference_rollouts": 0,
+      "primary_autonomous_rollouts": 360,
+      "primary_oracle_rollouts": 360,
+      "primary_pairs": 360
+    },
+    "checkpoint_parent_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "checkpoint_sha256_by_seed": {
+      "42": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+      "43": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "44": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+    },
+    "counting": {
+      "batches": "Selected 20 plus remaining 100, each in both primary modes. One additional oracle-conditioned permutation batch of 20 per seed; identical selected primary batch reused as reference.",
+      "failed_attempts": "Started counts remain charged even when forward or serialization fails. The frozen output directory cannot be reused for inference.",
+      "observed_model_forwards": "One call for each started batch; completed recurrent rounds equal the returned batch horizon.",
+      "physical_counts": "Charged durably before each model invocation. The primary pair is charged once at its oracle branch; both branch rollouts are charged individually."
+    },
+    "cpu_math_threads": 8,
+    "dataset_access": true,
+    "dataset_content_sha256": "b75f4f07f163cd3e8304fb294702c6ef2529eb0519cf7d026431b91eb58a5e1f",
+    "dataset_generation_protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "dataset_inputs_sha256": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+    "dataset_manifest_sha256": "dd81e35d5d86f5c8e7b2da110efb459fb82481d9b781ec117ea4c75e65c6c107",
+    "dataset_targets_sha256": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903",
+    "device": "cpu",
+    "evaluation": true,
+    "execution_approval_recorded": true,
+    "gpu_authorized": false,
+    "graph_ids": [
+      "phase1a-development_diagnostic-0000-path",
+      "phase1a-development_diagnostic-0001-path",
+      "phase1a-development_diagnostic-0002-path",
+      "phase1a-development_diagnostic-0003-path",
+      "phase1a-development_diagnostic-0004-path",
+      "phase1a-development_diagnostic-0005-path",
+      "phase1a-development_diagnostic-0006-path",
+      "phase1a-development_diagnostic-0007-path",
+      "phase1a-development_diagnostic-0008-cycle",
+      "phase1a-development_diagnostic-0009-cycle",
+      "phase1a-development_diagnostic-0010-cycle",
+      "phase1a-development_diagnostic-0011-cycle",
+      "phase1a-development_diagnostic-0012-cycle",
+      "phase1a-development_diagnostic-0013-cycle",
+      "phase1a-development_diagnostic-0014-tree",
+      "phase1a-development_diagnostic-0015-tree",
+      "phase1a-development_diagnostic-0016-tree",
+      "phase1a-development_diagnostic-0017-tree",
+      "phase1a-development_diagnostic-0018-tree",
+      "phase1a-development_diagnostic-0019-tree",
+      "phase1a-development_diagnostic-0020-tree",
+      "phase1a-development_diagnostic-0021-tree",
+      "phase1a-development_diagnostic-0022-tree",
+      "phase1a-development_diagnostic-0023-tree",
+      "phase1a-development_diagnostic-0024-tree",
+      "phase1a-development_diagnostic-0025-tree",
+      "phase1a-development_diagnostic-0026-tree",
+      "phase1a-development_diagnostic-0027-tree",
+      "phase1a-development_diagnostic-0028-tree",
+      "phase1a-development_diagnostic-0029-tree",
+      "phase1a-development_diagnostic-0030-tree",
+      "phase1a-development_diagnostic-0031-tree",
+      "phase1a-development_diagnostic-0032-tree",
+      "phase1a-development_diagnostic-0033-tree",
+      "phase1a-development_diagnostic-0034-tree",
+      "phase1a-development_diagnostic-0035-tree",
+      "phase1a-development_diagnostic-0036-tree",
+      "phase1a-development_diagnostic-0037-tree",
+      "phase1a-development_diagnostic-0038-grid",
+      "phase1a-development_diagnostic-0039-grid",
+      "phase1a-development_diagnostic-0040-grid",
+      "phase1a-development_diagnostic-0041-grid",
+      "phase1a-development_diagnostic-0042-grid",
+      "phase1a-development_diagnostic-0043-grid",
+      "phase1a-development_diagnostic-0044-grid",
+      "phase1a-development_diagnostic-0045-grid",
+      "phase1a-development_diagnostic-0046-disconnected",
+      "phase1a-development_diagnostic-0047-disconnected",
+      "phase1a-development_diagnostic-0048-disconnected",
+      "phase1a-development_diagnostic-0049-disconnected",
+      "phase1a-development_diagnostic-0050-disconnected",
+      "phase1a-development_diagnostic-0051-disconnected",
+      "phase1a-development_diagnostic-0052-disconnected",
+      "phase1a-development_diagnostic-0053-disconnected",
+      "phase1a-development_diagnostic-0054-disconnected",
+      "phase1a-development_diagnostic-0055-disconnected",
+      "phase1a-development_diagnostic-0056-disconnected",
+      "phase1a-development_diagnostic-0057-disconnected",
+      "phase1a-development_diagnostic-0058-disconnected",
+      "phase1a-development_diagnostic-0059-disconnected",
+      "phase1a-development_diagnostic-0060-disconnected",
+      "phase1a-development_diagnostic-0061-disconnected",
+      "phase1a-development_diagnostic-0062-disconnected",
+      "phase1a-development_diagnostic-0063-disconnected",
+      "phase1a-development_diagnostic-0064-disconnected",
+      "phase1a-development_diagnostic-0065-disconnected",
+      "phase1a-development_diagnostic-0066-disconnected",
+      "phase1a-development_diagnostic-0067-disconnected",
+      "phase1a-development_diagnostic-0068-isolated",
+      "phase1a-development_diagnostic-0069-isolated",
+      "phase1a-development_diagnostic-0070-isolated",
+      "phase1a-development_diagnostic-0071-isolated",
+      "phase1a-development_diagnostic-0072-isolated",
+      "phase1a-development_diagnostic-0073-isolated",
+      "phase1a-development_diagnostic-0074-isolated",
+      "phase1a-development_diagnostic-0075-isolated",
+      "phase1a-development_diagnostic-0076-tie",
+      "phase1a-development_diagnostic-0077-tie",
+      "phase1a-development_diagnostic-0078-tie",
+      "phase1a-development_diagnostic-0079-tie",
+      "phase1a-development_diagnostic-0080-tie",
+      "phase1a-development_diagnostic-0081-tie",
+      "phase1a-development_diagnostic-0082-tie",
+      "phase1a-development_diagnostic-0083-tie",
+      "phase1a-development_diagnostic-0084-tie",
+      "phase1a-development_diagnostic-0085-tie",
+      "phase1a-development_diagnostic-0086-tie",
+      "phase1a-development_diagnostic-0087-tie",
+      "phase1a-development_diagnostic-0088-tie",
+      "phase1a-development_diagnostic-0089-tie",
+      "phase1a-development_diagnostic-0090-tie",
+      "phase1a-development_diagnostic-0091-tie",
+      "phase1a-development_diagnostic-0092-tie",
+      "phase1a-development_diagnostic-0093-tie",
+      "phase1a-development_diagnostic-0094-tie",
+      "phase1a-development_diagnostic-0095-tie",
+      "phase1a-development_diagnostic-0096-tie",
+      "phase1a-development_diagnostic-0097-tie",
+      "phase1a-development_diagnostic-0098-directed_dag",
+      "phase1a-development_diagnostic-0099-directed_dag",
+      "phase1a-development_diagnostic-0100-directed_dag",
+      "phase1a-development_diagnostic-0101-directed_dag",
+      "phase1a-development_diagnostic-0102-directed_dag",
+      "phase1a-development_diagnostic-0103-directed_dag",
+      "phase1a-development_diagnostic-0104-directed_dag",
+      "phase1a-development_diagnostic-0105-directed_dag",
+      "phase1a-development_diagnostic-0106-directed_dag",
+      "phase1a-development_diagnostic-0107-directed_dag",
+      "phase1a-development_diagnostic-0108-directed_dag",
+      "phase1a-development_diagnostic-0109-directed_dag",
+      "phase1a-development_diagnostic-0110-directed_dag",
+      "phase1a-development_diagnostic-0111-directed_dag",
+      "phase1a-development_diagnostic-0112-directed_dag",
+      "phase1a-development_diagnostic-0113-directed_dag",
+      "phase1a-development_diagnostic-0114-directed_dag",
+      "phase1a-development_diagnostic-0115-directed_dag",
+      "phase1a-development_diagnostic-0116-directed_dag",
+      "phase1a-development_diagnostic-0117-directed_dag",
+      "phase1a-development_diagnostic-0118-directed_dag",
+      "phase1a-development_diagnostic-0119-directed_dag"
+    ],
+    "human_approved": true,
+    "metric_definitions": {
+      "balanced_accuracy": "pooled TP/P and TN/N mean; undefined if either class is absent",
+      "evaluator_file_sha256": "06d1d86a7b5108936b9380a6e114975e737affc4624f8e0301f82ba60f4c564a",
+      "first_reach": "corrected autonomous first reached round, -1 for never; graph exact requires every node",
+      "oracle": "frozen visited/frontier inputs and latent carryover",
+      "permutation": "oracle-conditioned corrected visited and derived-frontier mismatching node-round union; maximum FP32 raw visited-logit error, 1e-5 tolerance",
+      "rounds": "1 through n_g with graph/node padding masked; source present at round 0",
+      "source": "docs/phase1a/EVALUATION_PROTOCOL.md",
+      "source_file_sha256": "1194524780595818308be92a5b09f08a808e6d73e4b3a8745927359bd1cb2ad2",
+      "threshold": "raw visited logit > 0; monotonicity-corrected hard state separately recorded",
+      "undefined": "JSON null when a required denominator is zero; no substitution with zero"
+    },
+    "ood_evaluation": false,
+    "ood_generation": false,
+    "ordered_graph_ids_sha256": "90a21239f39c7b93a26797b220d4a58a3440c114075c4e8504c834ecded0df0a",
+    "output_dir": "results/phase1a/d2-neural-evaluation",
+    "permutation_mode": "oracle_conditioned",
+    "permutation_selection_master_seed": 42,
+    "permutation_selection_rule": "Select one directed and one disconnected graph, sample 18 others without replacement; canonical graph order. One fixed per-graph seed reused for all checkpoints.",
+    "permutations": [
+      {
+        "graph_id": "phase1a-development_diagnostic-0009-cycle",
+        "seed": 5826075755539127446
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0010-cycle",
+        "seed": 6992125263385868794
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0014-tree",
+        "seed": 3269924900787895439
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0021-tree",
+        "seed": 8953109014434126404
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0044-grid",
+        "seed": 8237588375927540126
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0053-disconnected",
+        "seed": 7179320580859366616
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0057-disconnected",
+        "seed": 1795225215291384456
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0059-disconnected",
+        "seed": 4304741454788720907
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0063-disconnected",
+        "seed": 404018428470862364
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0067-disconnected",
+        "seed": 1423069386716347728
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0074-isolated",
+        "seed": 6300014615139381525
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0082-tie",
+        "seed": 6869218442907837546
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0086-tie",
+        "seed": 8923702211518539141
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0090-tie",
+        "seed": 3005208497149623953
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0099-directed_dag",
+        "seed": 3416887693423450257
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0100-directed_dag",
+        "seed": 4330887939463945487
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0104-directed_dag",
+        "seed": 1747564835162871656
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0109-directed_dag",
+        "seed": 1198314379297268475
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0114-directed_dag",
+        "seed": 4387603514346341532
+      },
+      {
+        "graph_id": "phase1a-development_diagnostic-0115-directed_dag",
+        "seed": 2092869344936845210
+      }
+    ],
+    "precision": "FP32",
+    "protocol_sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+    "required_checkpoint_step": 2500,
+    "source_commit": "9886ce7072a46872e135cef60f428dbf28c516a9",
+    "training": false,
+    "weights": {
+      "frontier": 23.155244225672092,
+      "visited": 1.0
+    }
+  },
+  "loss_weights": [
+    1.0,
+    23.155244225672092,
+    1.0
+  ]
+}

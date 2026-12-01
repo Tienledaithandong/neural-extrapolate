@@ -1,0 +1,66 @@
+{
+  "after_execution": {
+    "mypy": {
+      "command": "python -m mypy src experiments tests --explicit-package-bases",
+      "files": 51,
+      "status": "PASS"
+    },
+    "pytest": {
+      "command": "python -m pytest -q",
+      "passed": 132,
+      "scope": "Established fixture suite with 17 diagnostic cases; synthetic neural inputs only.",
+      "seconds": 46.06,
+      "status": "PASS"
+    },
+    "ruff_repository_wide": {
+      "count": 7,
+      "output": [
+        "results\\phase1a\\recovery_preparation\\launch\\analyze_recovery.py:28:5: F401 [*] `evaluation.phase1a.unreachable_false_positive_rate` imported but unused",
+        "results\\phase1a\\recovery_preparation\\launch\\analyze_recovery.py:172:19: RUF046 [*] Value being cast to `int` is already an integer",
+        "results\\phase1a\\recovery_preparation\\launch\\analyze_recovery.py:208:9: F841 Local variable `deriv` is assigned to but never used",
+        "results\\phase1a\\recovery_preparation\\launch\\analyze_recovery.py:209:9: F841 Local variable `aux` is assigned to but never used",
+        "results\\phase1a\\recovery_preparation\\launch\\finalize_recovery.py:53:5: F841 Local variable `protocol` is assigned to but never used",
+        "results\\phase1a\\recovery_preparation\\launch\\finalize_recovery.py:73:9: F841 Local variable `selection` is assigned to but never used",
+        "results\\phase1a\\recovery_preparation\\launch\\finalize_recovery.py:76:9: F841 Local variable `authorization` is assigned to but never used",
+        "Found 7 errors.",
+        "[*] 2 fixable with `--fix` (5 unsafe fixes available with `--fix --unsafe-fixes`)."
+      ],
+      "paths": [
+        "results/phase1a/recovery_preparation/launch/analyze_recovery.py",
+        "results/phase1a/recovery_preparation/launch/finalize_recovery.py"
+      ],
+      "status": "SEVEN_HISTORICAL_FINDINGS"
+    },
+    "ruff_scope": {
+      "command": "python -m ruff check src experiments tests",
+      "status": "PASS"
+    }
+  },
+  "before_execution": {
+    "mypy": {
+      "command": "python -m mypy src experiments tests --explicit-package-bases",
+      "files": 51,
+      "status": "PASS"
+    },
+    "pytest": {
+      "command": "python -m pytest -q",
+      "passed": 132,
+      "scope": "Established fixture suite with 17 diagnostic cases; synthetic neural inputs only.",
+      "seconds": 46.01,
+      "status": "PASS"
+    },
+    "ruff_repository_wide": {
+      "count": 7,
+      "paths": [
+        "results/phase1a/recovery_preparation/launch/analyze_recovery.py",
+        "results/phase1a/recovery_preparation/launch/finalize_recovery.py"
+      ],
+      "status": "SEVEN_HISTORICAL_FINDINGS"
+    },
+    "ruff_scope": {
+      "command": "python -m ruff check src experiments tests",
+      "status": "PASS"
+    }
+  },
+  "post_execution_recovery": "17 reports and consolidated arrays rebuilt byte-identically from 18 persisted files; no model forward"
+}
