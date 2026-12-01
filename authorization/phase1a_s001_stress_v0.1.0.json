@@ -128,7 +128,7 @@
     "monitor_interval_milliseconds": 50
   },
   "rooted_order_sha256": "f650b38fd3facb93c1c7a4cc0f3ef5a7a1921e402954ac04612bfefe62efaf34",
-  "source_commit": "8fc6c4d499457180423df2d32a50d14c54286e78",
+  "source_commit": "ab08b66e6de9ed2980ffca157e0f6852718b5808",
   "status": "APPROVED_FOR_SINGLE_EXECUTION",
   "training": false
 }
