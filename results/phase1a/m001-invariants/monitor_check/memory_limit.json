@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-c",
+    "import time\npayload = bytearray(256 * 1024 * 1024)\nfor index in range(0, len(payload), 4096):\n    payload[index] = 1\nprint(len(payload), flush=True)\ntime.sleep(1.2)\n"
+  ],
+  "detail": "working set 278724608 exceeded 134217728",
+  "exit_code": 15,
+  "max_wall_seconds": 10.0,
+  "max_working_set_bytes": 134217728,
+  "peak_process_tree_working_set_bytes": 278724608,
+  "sample_interval_seconds": 0.05,
+  "samples": 2,
+  "status": "memory_limit_exceeded",
+  "wall_seconds": 0.13769319996936247
+}

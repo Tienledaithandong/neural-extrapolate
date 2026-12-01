@@ -1,0 +1,110 @@
+{
+  "audit": "S001 existing artifacts only; no inference performed",
+  "independent_check_matches_recomputation": true,
+  "per_seed": {
+    "42": {
+      "aux_mismatches": 0,
+      "corrected_mismatches": 0,
+      "frontier_mismatches": 0,
+      "graph_exact": true,
+      "graphs": 48,
+      "interventions": 0,
+      "margins_match_artifact": true,
+      "max_depth": 255,
+      "max_nodes": 256,
+      "raw_logit_sign_mismatches": 0,
+      "raw_mismatches": 0,
+      "recurrent_rounds": 256,
+      "valid_positions": 1250304,
+      "visited_margin_median": 11.326508522033691,
+      "visited_margin_min": 9.276616096496582
+    },
+    "43": {
+      "aux_mismatches": 0,
+      "corrected_mismatches": 0,
+      "frontier_mismatches": 0,
+      "graph_exact": true,
+      "graphs": 48,
+      "interventions": 0,
+      "margins_match_artifact": true,
+      "max_depth": 255,
+      "max_nodes": 256,
+      "raw_logit_sign_mismatches": 0,
+      "raw_mismatches": 0,
+      "recurrent_rounds": 256,
+      "valid_positions": 1250304,
+      "visited_margin_median": 11.09891128540039,
+      "visited_margin_min": 9.471365928649902
+    },
+    "44": {
+      "aux_mismatches": 0,
+      "corrected_mismatches": 0,
+      "frontier_mismatches": 0,
+      "graph_exact": true,
+      "graphs": 48,
+      "interventions": 0,
+      "margins_match_artifact": true,
+      "max_depth": 255,
+      "max_nodes": 256,
+      "raw_logit_sign_mismatches": 0,
+      "raw_mismatches": 0,
+      "recurrent_rounds": 256,
+      "valid_positions": 1250304,
+      "visited_margin_median": 10.735750198364258,
+      "visited_margin_min": 7.794092655181885
+    }
+  },
+  "quality_claims": {
+    "exactness": {
+      "autonomous_exact": 144,
+      "autonomous_total": 144,
+      "corrected_state_errors": 0,
+      "failure_count": 0,
+      "failure_taxonomy_status": "NO_OBSERVED_FAILURE",
+      "independent_intervention_check": true,
+      "independent_masked_prediction_check": true,
+      "independent_raw_and_frontier_check": true,
+      "oracle_exact": 144,
+      "oracle_total": 144
+    },
+    "inference": {
+      "autonomous_graph_rollouts": 144,
+      "extra_permutation_rollouts": 0,
+      "max_bfs_depth": 255,
+      "max_nodes": 256,
+      "max_recurrent_rounds": 256,
+      "model_forward_calls": 6,
+      "optimizer_steps": 0,
+      "oracle_graph_rollouts": 144,
+      "primary_checkpoint_instance_pairs": 144,
+      "repeat_inference": 0,
+      "status": "COMPLETE"
+    },
+    "line_endings": {
+      "manifest_preserved_verbatim": true,
+      "manifest_raw_bytes_sha256": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+      "normalization_applied": false
+    }
+  },
+  "resource_deviation_preserved": {
+    "command_wall_seconds_from_harness": 23.184,
+    "memory_limit_enforced_or_demonstrated": false,
+    "peak_working_set_bytes": null,
+    "resource_monitor_present": false,
+    "status": "PASS_WITH_RESOURCE_MONITORING_DEVIATION",
+    "wall_limit_satisfied": true
+  },
+  "s001_source": "results\\phase1a\\s001-stress\\primary",
+  "status": "PASS",
+  "summary_graph_exact": 144,
+  "summary_pairs": 144,
+  "totals": {
+    "aux_mismatches": 0,
+    "corrected_mismatches": 0,
+    "frontier_mismatches": 0,
+    "graphs": 144,
+    "interventions": 0,
+    "raw_mismatches": 0,
+    "valid_positions": 3750912
+  }
+}
