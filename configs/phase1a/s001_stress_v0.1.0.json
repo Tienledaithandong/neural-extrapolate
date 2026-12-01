@@ -1,0 +1,278 @@
+{
+  "id": "phase1a-s001-stress-v0.1.0",
+  "version": "0.1.0",
+  "created_at_utc": "2026-12-01T09:25:15Z",
+  "status": "FROZEN_PENDING_EXECUTION",
+  "approved_base_commit": "dffbaf102d9881da458d2e0a8855d04f06f8e8dd",
+  "purpose": "Prospective development-only computational stress test of the three frozen neural BFS executors at graph sizes 32-256 and BFS depths up to 255.",
+  "relationship_to_phase1a": {
+    "not_a_phase1a_split": true,
+    "not_reserved_confirmatory_ood": true,
+    "not_a_confirmatory_test_of_project_hypotheses": true,
+    "does_not_modify_v040_v041_or_v050": true,
+    "historical_d2_evidence_manifest_sha256": "10345b3fd14427b4d53329904266debc464fefede9ff1e00729deaaf58e85656",
+    "historical_iid_execution_compliance": "FAIL",
+    "original_v041_g6_g7": "UNEVALUATED",
+    "phase1a_campaign_pass_declared": false
+  },
+  "frozen_inputs": {
+    "recovery_protocol_sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+    "dataset_generation_protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "checkpoint_parent_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "checkpoint_step": 2500,
+    "checkpoints": {
+      "42": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+      "43": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "44": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+    }
+  },
+  "seeds": {
+    "model": [
+      42,
+      43,
+      44
+    ]
+  },
+  "design": {
+    "experiment_a_matched_source_paths": {
+      "family": "path",
+      "undirected": true,
+      "unweighted": true,
+      "node_counts": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "sources": "0, floor((n-1)/4), floor((n-1)/2)",
+      "expected_true_depth": "max(s, n-1-s)",
+      "graph_constructions": 4,
+      "rooted_instances": 12,
+      "common_structure_identity_required": true
+    },
+    "experiment_b_controlled_size_depth_trees": {
+      "family": "tree",
+      "undirected": true,
+      "unweighted": true,
+      "node_counts": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "backbone_depths": [
+        8,
+        16,
+        24,
+        48,
+        96,
+        192
+      ],
+      "inclusion_rule": "d <= n-2",
+      "construction": [
+        "Create a backbone path with d+1 vertices and d edges.",
+        "Let k = n-d-1.",
+        "Construct a complete binary tree on k vertices using deterministic breadth-first heap indexing.",
+        "Attach its root to backbone vertex 0 through one undirected edge.",
+        "Verify that the distance from backbone vertex 0 to every padding vertex is at most d."
+      ],
+      "sources": [
+        "backbone root (0)",
+        "opposite backbone endpoint (d)"
+      ],
+      "required_properties": {
+        "vertices": "exactly n",
+        "undirected_edges": "exactly n-1",
+        "connected_components": 1,
+        "maximum_degree": 3,
+        "backbone_root_bfs_depth": "exactly d"
+      },
+      "graph_constructions": 18,
+      "rooted_instances": 36
+    },
+    "combined": {
+      "graph_constructions": 22,
+      "rooted_instances": 48,
+      "maximum_graph_size": 256,
+      "maximum_bfs_depth": 255,
+      "random_variants": 0,
+      "post_neural_grid_changes": 0
+    },
+    "overlap_policy": "Audit exact structure and rooted-instance overlap against accepted D0, D1, and D2. Disclose every overlap; do not remove it and do not count repeated structures as independent evidence."
+  },
+  "symbolic_verification": {
+    "required_before_neural_inference": true,
+    "references": [
+      "NetworkX breadth-first search",
+      "independent deque symbolic BFS",
+      "MAX-REACH control",
+      "MIN-PLUS control",
+      "registered first-reach and frontier semantics"
+    ],
+    "requirements": [
+      "exact graph sizes",
+      "exact edge counts and connectivity",
+      "exact source assignments",
+      "exact depth and convergence",
+      "exact first-reach and frontier trajectories",
+      "exact masks and terminal semantics",
+      "analytical path and tree construction properties",
+      "no mismatch across any reference"
+    ],
+    "freeze_before_inference": [
+      "inputs.npz",
+      "targets.npz",
+      "manifest.json"
+    ]
+  },
+  "evaluation": {
+    "primary_split": "development_stress_s001",
+    "failure_split": "development_stress_s001",
+    "modes": [
+      "oracle_conditioned",
+      "autonomous"
+    ],
+    "primary_transition_mode": "oracle_conditioned",
+    "rollout_gate_mode": "autonomous",
+    "hard_threshold_logit": 0,
+    "probability_threshold": 0.5,
+    "float_tolerance": 0.00001,
+    "rollout_horizon": "maximum num_nodes in the frozen S001 batch (256 recurrent rounds after the source state)",
+    "true_depth_as_model_input": false,
+    "true_depth_as_autonomous_stopping_condition": false,
+    "loss_weights": {
+      "visited_positive": 1,
+      "frontier_positive": 23.155244225672092,
+      "frontier_auxiliary_scale": 1,
+      "provenance": "frozen D2 optimization-derived positive weights; not tuned on S001"
+    },
+    "prediction_thresholds": "existing raw logit > 0 and auxiliary frontier logit > 0",
+    "state_semantics": "existing raw and monotonicity-corrected visited state; existing derived and auxiliary frontier",
+    "oracle_latent_carryover": true,
+    "gradient_computation": false,
+    "evaluation_mode": true
+  },
+  "symbolic_targets": {
+    "first_reach": "BFS distance, with -1 for unreachable nodes",
+    "depth": "maximum finite BFS distance",
+    "convergence_step": "BFS num_steps, including the terminal no-change round (depth + 1)",
+    "visited_round_t": "shortest-path distance <= t",
+    "frontier_round_t": "nodes whose first reach occurs at round t"
+  },
+  "execution": {
+    "device": "cpu",
+    "precision": "FP32",
+    "cpu_math_threads": 8,
+    "cuda_visible_devices": "-1",
+    "hard_limits": {
+      "rooted_instances_per_checkpoint": 48,
+      "checkpoints": 3,
+      "primary_checkpoint_instance_pairs": 144,
+      "oracle_graph_rollouts": 144,
+      "autonomous_graph_rollouts": 144,
+      "model_forward_calls": 6,
+      "extra_permutation_rollouts": 0,
+      "repeat_inference": 0,
+      "optimizer_steps": 0
+    },
+    "resource_limits": {
+      "max_inference_command_seconds": 600,
+      "max_monitored_process_working_set_bytes": 4294967296,
+      "monitor_interval_milliseconds": 50,
+      "peak_measurement": "Windows process working set sampled every 50 ms by a monitored parent process",
+      "wall_measurement": "monotonic wall clock around the complete inference subprocess",
+      "enforcement": "The monitor terminates the inference child and writes a resource violation before any report assembly if either limit is exceeded."
+    },
+    "batch_plan": {
+      "ordering": [
+        "seed 42 oracle",
+        "seed 42 autonomous",
+        "seed 43 oracle",
+        "seed 43 autonomous",
+        "seed 44 oracle",
+        "seed 44 autonomous"
+      ],
+      "graphs_per_batch": 48,
+      "rooted_instance_order": "frozen manifest order",
+      "rounds_per_batch": 256,
+      "batches": 6,
+      "separate_counts": [
+        "started batches",
+        "individual graph rollouts",
+        "recurrent rounds",
+        "actual recurrent forward counts"
+      ]
+    },
+    "accounting": {
+      "reservation": "Each batch is charged and appended to the execution ledger before its model call.",
+      "failure": "Started counts remain charged after any forward, serialization, or assembly failure.",
+      "recovery": "Report assembly reads only persisted prediction files and never invokes the model."
+    },
+    "inference_command": "python -B experiments/phase1a/s001_evaluate.py --config configs/phase1a/s001_stress_v0.1.0.json --dataset data/phase1a/s001-stress-v0.1.0 --output results/phase1a/s001-stress/predictions --authorization authorization/phase1a_s001_stress_v0.1.0.json --device cpu"
+  },
+  "metrics": {
+    "per_checkpoint_and_rooted_instance": [
+      "oracle-conditioned raw balanced visited accuracy",
+      "autonomous raw and corrected graph-exact first reach",
+      "raw and corrected state errors",
+      "derived and auxiliary frontier metrics",
+      "monotonicity interventions",
+      "premature, delayed, and missed reaches",
+      "unreachable false positives",
+      "predicted convergence agreement",
+      "first erroneous computation round",
+      "errors before, at, and after symbolic convergence"
+    ],
+    "margins": {
+      "definition": "margin = (2 * target - 1) * raw_visited_logit",
+      "reported": [
+        "minimum margin per rooted instance",
+        "median margin per rooted instance",
+        "fifth-percentile margin per rooted instance",
+        "positive versus negative visited-state margins",
+        "per-round minimum and median margins",
+        "margin near symbolic convergence",
+        "margin after symbolic convergence"
+      ],
+      "near_convergence_definition": "symbolic convergence rounds terminal-1, terminal, and terminal+1, clipped to eligible rounds",
+      "after_convergence_definition": "eligible rounds strictly greater than the symbolic terminal round",
+      "threshold_tuning": false,
+      "calibration": false
+    },
+    "comparisons": [
+      "matched path sources at fixed structure",
+      "fixed tree root depth with varying size",
+      "fixed tree size with varying root depth",
+      "backbone root versus opposite endpoint on the same structure"
+    ],
+    "independence_warning": "Repeated checkpoint evaluations and repeated structures within matched-source groups are not independent graph samples."
+  },
+  "claim_boundary": {
+    "allowed": [
+      "descriptive exactness or failure within the frozen S001 domain",
+      "descriptive margin behavior",
+      "recommendation for a later mathematical-invariant or mechanism experiment"
+    ],
+    "not_allowed": [
+      "Phase 1A campaign PASS",
+      "confirmatory OOD evidence",
+      "exclusive causal attribution to graph size or BFS depth",
+      "architecture selection or hyperparameter tuning",
+      "P0-P4 predictor fitting",
+      "automatic expansion to larger graphs"
+    ]
+  },
+  "prohibitions": [
+    "additional training or model selection",
+    "optimizer steps",
+    "neural IID or D2 reruns",
+    "extra seeds or repeat inference",
+    "GPU execution",
+    "reserved OOD generation, access, or evaluation",
+    "D3 generation or acceptance",
+    "predictor fitting",
+    "protocol amendment after observing neural results",
+    "random variants or post-hoc grid changes",
+    "remote push"
+  ]
+}
