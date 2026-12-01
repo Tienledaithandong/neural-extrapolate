@@ -6,5 +6,7 @@ data/phase1a/v0.4.1-d1/manifest.json -text
 data/phase1a/v0.4.1-d1-train-view/manifest.json -text
 data/phase1a/s001-stress-v0.1.0/manifest.json -text
 results/phase1a/s001-stress/*.json -text
+results/phase1a/s001-stress/**/*.json -text
+results/phase1a/s001-stress/**/*.jsonl -text
 results/phase1a/v0.4.1_d1/symbolic.json -text
 results/phase1a/v0.4.1_d1/symbolic_run.json -text
