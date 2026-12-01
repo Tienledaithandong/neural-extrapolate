@@ -1,0 +1,88 @@
+{
+  "checkpoint_sha256": "0d8e738059fedfffbb4aeb3068acb8716801112f310756c241121cc377dab926",
+  "early_stop_patience_evals": 10,
+  "final_executed_optimizer_steps": null,
+  "last_logged_step": 2500,
+  "minimum_completed_steps": 2500,
+  "optimizer_steps_verified_in_saved_checkpoint": 2500,
+  "registered_history": [
+    {
+      "best_step_after_evaluation": 500,
+      "consecutive_non_improving_evaluations": 0,
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "improved": true,
+      "internal_tune_loss": 0.003946044482290745,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 500,
+      "train_loss": 0.0014140665298327804
+    },
+    {
+      "best_step_after_evaluation": 1000,
+      "consecutive_non_improving_evaluations": 0,
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "improved": true,
+      "internal_tune_loss": 0.0021165430080145597,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 1000,
+      "train_loss": 0.0011806031689047813
+    },
+    {
+      "best_step_after_evaluation": 1500,
+      "consecutive_non_improving_evaluations": 0,
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "improved": true,
+      "internal_tune_loss": 0.001356018241494894,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 1500,
+      "train_loss": 0.0006625312962569296
+    },
+    {
+      "best_step_after_evaluation": 2000,
+      "consecutive_non_improving_evaluations": 0,
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "improved": true,
+      "internal_tune_loss": 0.0009193990845233202,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 2000,
+      "train_loss": 0.00016573707398492843
+    },
+    {
+      "best_step_after_evaluation": 2500,
+      "consecutive_non_improving_evaluations": 0,
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "improved": true,
+      "internal_tune_loss": 0.000623866100795567,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 2500,
+      "train_loss": 0.00046440126607194543
+    }
+  ],
+  "registered_points_preserved": 5,
+  "rule": [
+    "higher internal-tune graph-exact first reach",
+    "higher internal-tune raw balanced visited accuracy",
+    "lower internal-tune loss"
+  ],
+  "scheduled_step_max": 20000,
+  "scope": "Ranking replay of all preserved, flushed intervals. The last saved best checkpoint is analyzed.",
+  "selected_step": 2500,
+  "source_supported_final_optimizer_step_range_inclusive": [
+    2500,
+    3000
+  ],
+  "stopping_reason": "Original harness thread.stop interrupted the training command",
+  "unavailable_at_historical_evaluations": [
+    "corrected balanced accuracy",
+    "frontier metrics",
+    "monotonicity intervention",
+    "unreachable or temporal reach errors",
+    "per-point runtime and peak observed working set",
+    "component training losses",
+    "gradient norms"
+  ]
+}

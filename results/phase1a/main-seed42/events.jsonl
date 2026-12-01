@@ -1,0 +1,5 @@
+{"event": "internal_tune", "graph_exact_first_reach": 1.0, "internal_tune_loss": 0.003946044482290745, "raw_balanced_visited_accuracy": 1.0, "step": 500, "train_loss": 0.0014140665298327804}
+{"event": "internal_tune", "graph_exact_first_reach": 1.0, "internal_tune_loss": 0.0021165430080145597, "raw_balanced_visited_accuracy": 1.0, "step": 1000, "train_loss": 0.0011806031689047813}
+{"event": "internal_tune", "graph_exact_first_reach": 1.0, "internal_tune_loss": 0.001356018241494894, "raw_balanced_visited_accuracy": 1.0, "step": 1500, "train_loss": 0.0006625312962569296}
+{"event": "internal_tune", "graph_exact_first_reach": 1.0, "internal_tune_loss": 0.0009193990845233202, "raw_balanced_visited_accuracy": 1.0, "step": 2000, "train_loss": 0.00016573707398492843}
+{"event": "internal_tune", "graph_exact_first_reach": 1.0, "internal_tune_loss": 0.000623866100795567, "raw_balanced_visited_accuracy": 1.0, "step": 2500, "train_loss": 0.00046440126607194543}

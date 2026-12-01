@@ -1,0 +1,21 @@
+{
+  "execution_status": "INCOMPLETE",
+  "experiment": "E004",
+  "file_sha256": {
+    "authorization/phase1a_training_v0.4.1_e004.json": "ebeabde43ad41d38cb76862083970bd9f308a8f237f14f0031a80e4a0cfd090e",
+    "results/phase1a/e004_preflight.json": "ac7a566e4a4a4b3c405c3bec07985220be358b2fba577fb095ad13f6bf19c869",
+    "results/phase1a/e004_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/phase1a/e004_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/phase1a/main-seed42/.gitattributes": "74c3971bc364b8fac9538d01d77985b1a3969fe5aa450974fc2ba2b4838d5172",
+    "results/phase1a/main-seed42/E004.md": "0f48d11a5b5702c5f2d2bc13f2efccf363e9bee642838cdc3887eebf0d35702e",
+    "results/phase1a/main-seed42/checkpoint.pt": "0d8e738059fedfffbb4aeb3068acb8716801112f310756c241121cc377dab926",
+    "results/phase1a/main-seed42/checkpoint_selection.json": "a9c686ada828b733aeeaa38ff3a8965901e95e79f37f2216705f6f6e1881289d",
+    "results/phase1a/main-seed42/decision.json": "975f30011fc13cc87889b2136300e0078944a4537bf2ddae318942fbe0943ded",
+    "results/phase1a/main-seed42/events.jsonl": "eee72369835f6b560b58fdc6d697a5a58d8933722a1fed5adee4f7634ec5ac23",
+    "results/phase1a/main-seed42/harness_trace.json": "ab9ee71342f22f2b04a9616dc9a0da769c00ef1e05cefceb21d3d2f881b9d502",
+    "results/phase1a/main-seed42/integrity.json": "3beb73d2686488ea11b88559f979b933b3cf1f6e8c577bbb51c0670002f7ae6e",
+    "results/phase1a/main-seed42/per_graph_arrays.npz": "08faef01d5f7a8681984cd15339d60bd3e6d5282a3e71d4278dc4637c7d9d7be",
+    "results/phase1a/main-seed42/selected_analysis.json": "be436dee80b322c6e5cb987407fd45d556814604c91e4bc64780cdc05d7aaf96"
+  },
+  "source_commit": "e98338dd902c3309aa9634a564eef76d8e3667b5"
+}

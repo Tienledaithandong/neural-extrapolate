@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-30T16:23:00Z",
+  "experiment_id": "E004",
+  "source_commit": "e98338dd902c3309aa9634a564eef76d8e3667b5",
+  "worktree_clean_before_run": true,
+  "protocol": {
+    "path": "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "version": "0.4.1"
+  },
+  "accepted_artifacts": {
+    "d0_decision": "GO",
+    "d0_content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+    "d1_decision": "GO",
+    "d1_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "d1_manifest_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "accepted_formal_instances": 372,
+    "g5": "PASS",
+    "g5_passed_seeds": 3,
+    "g5_checkpoint_sha256": {
+      "42": "ba0c1bf3f47472a5c08aecd19ed40f4bb19a444fcfee287fd79b36f0295c567a",
+      "43": "2b469c2f9b07da695d84e810142312e9609f25131d9096ec3cfe5d2bcde8757f",
+      "44": "40e9c3afcf0fda75b8e91900d2dc1f575003aacf394d865a619b0d284adbd82d"
+    }
+  },
+  "training_view": {
+    "path": "data/phase1a/v0.4.1-d1-train-view",
+    "content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+    "inputs_sha256": "687b24b560a0e844bd854baea434cfd52e77113dd1146a5436d20b5a336e4fe9",
+    "targets_sha256": "f4cb8090a64b197a7df5def433574816b34e8ae3e484707f5a1f268646698521",
+    "graphs": 240,
+    "optimization": 192,
+    "internal_tune": 48,
+    "iid": 0,
+    "diagnostic": 0,
+    "ood": 0,
+    "parent_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "parent_manifest_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "parent_train_content_sha256": "b41651195e014a689d0dfb58e0b6ba895a673a01dd515a3defd8529356512653",
+    "forbidden_label_hits": 0,
+    "target_depth_present": false
+  },
+  "model": {
+    "name": "BFS-MPNN-GRU-64",
+    "trainable_parameters": 42498,
+    "parameter_cap": 1000000,
+    "initialization": "fresh BFSMPNNGru instance; runner has no checkpoint input",
+    "fresh_parameter_sha256_seed42": "c2928076e3323c53392e28a903e116fa7ffe971a7cdf96d59d7222e4ec0368c3",
+    "device": "cpu",
+    "precision": "FP32",
+    "default_dtype": "torch.float32",
+    "cuda_available": true,
+    "cuda_used": false,
+    "torch_threads": 8,
+    "thread_policy": "same runtime default observed for E001-E003; no thread override"
+  },
+  "depth_audit": {
+    "input_target_depth_excluded": true,
+    "retained_target_depth_name": "targets[\"depth\"]",
+    "retained_target_depth_shape": [
+      240
+    ],
+    "retained_target_depth_dtype": "int64",
+    "depth_equals_max_first_reach_graphs": 240,
+    "convergence_equals_depth_plus_one_graphs": 240,
+    "depth_in_graph_batch": false,
+    "depth_in_model_features": false,
+    "depth_in_autonomous_forward": false,
+    "oracle_depth_stopping_condition": false,
+    "autonomous_horizon": "batch maximum n; per-graph first reach truncated at n_g by first_reach_from_rollout",
+    "conclusion": "targets[\"depth\"] is ground-truth only; target_depth is excluded"
+  },
+  "internal_tune_isolation": {
+    "optimizer_indices_role": "optimization",
+    "checkpoint_selection_indices_role": "internal_tune",
+    "evaluation_uses_no_grad": true,
+    "optimizer_steps_on_internal_tune": 0
+  },
+  "training_budget": {
+    "protocol_total_optimizer_steps_max": 75000,
+    "previously_completed_training_runs": 3,
+    "previously_completed_optimizer_steps": 1500,
+    "remaining_before_e004": 73500,
+    "e004_max_optimizer_steps": 20000,
+    "remaining_after_e004_if_max": 53500,
+    "protocol_runs_proposed": 6,
+    "prior_runs": 3,
+    "e004_authorized_runs": 1
+  },
+  "authorization": {
+    "path": "authorization/phase1a_training_v0.4.1_e004.json",
+    "sha256": "ebeabde43ad41d38cb76862083970bd9f308a8f237f14f0031a80e4a0cfd090e",
+    "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "dataset_manifest_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "dataset_manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "training_view_content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "training_view_manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+    "approved_seed": 42,
+    "authorized_runs": 1,
+    "gpu_authorized": false,
+    "ood_generation": false,
+    "ood_evaluation": false
+  },
+  "checks": {
+    "source_commit": true,
+    "clean_worktree": true,
+    "protocol": true,
+    "d0_accepted": true,
+    "d1_accepted": true,
+    "g5_and_checkpoints": true,
+    "view_hashes": true,
+    "parent_bindings": true,
+    "byte_integrity": true,
+    "role_counts": true,
+    "zero_forbidden_instances": true,
+    "parameter_count": true,
+    "fresh_initialization": true,
+    "cpu_only_fp32": true,
+    "ood_isolation": true,
+    "training_budget": true
+  }
+}
