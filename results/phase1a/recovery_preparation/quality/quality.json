@@ -1,0 +1,20 @@
+[
+    {
+        "command":  "python -m pytest -q",
+        "exit_code":  0,
+        "elapsed_seconds":  47.386,
+        "log":  "results/phase1a/recovery_preparation/quality/pytest.log"
+    },
+    {
+        "command":  "python -m ruff check src tests experiments",
+        "exit_code":  0,
+        "elapsed_seconds":  0.071,
+        "log":  "results/phase1a/recovery_preparation/quality/ruff.log"
+    },
+    {
+        "command":  "python -m mypy src",
+        "exit_code":  0,
+        "elapsed_seconds":  0.684,
+        "log":  "results/phase1a/recovery_preparation/quality/mypy.log"
+    }
+]

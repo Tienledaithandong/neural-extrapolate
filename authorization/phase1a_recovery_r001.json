@@ -1,0 +1,44 @@
+{
+  "approval_granted_at_utc": "2026-12-01T05:05:45.175940+00:00",
+  "approved_seeds": [
+    42
+  ],
+  "approved_stages": [
+    "main"
+  ],
+  "authorization_id": "phase1a-recovery-r001-seed42",
+  "authorized_runs": 1,
+  "candidate_status": "APPROVED_FOR_EXECUTION",
+  "checkpoint_policy": "final_fixed_budget",
+  "cpu_math_threads": 8,
+  "dataset_access": true,
+  "dataset_generation_protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "dataset_manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+  "dataset_manifest_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+  "device": "cpu",
+  "evaluation": false,
+  "evaluation_authorized": false,
+  "execution_approval_recorded": true,
+  "experiment": "R001",
+  "gpu_authorized": false,
+  "human_approval_reference": "Phase 1A-R Execution Authorization, 2026-12-01",
+  "human_approved": true,
+  "implementation_commit": "331e87b81377d873f21a5e93b3b91f7f67115072",
+  "max_optimizer_steps": 2500,
+  "max_training_command_seconds": 1800,
+  "ood_evaluation": false,
+  "ood_generation": false,
+  "output": "results/phase1a/recovery-r001",
+  "precision": "FP32",
+  "protocol_sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+  "protocol_version": "0.5.0",
+  "required_completion_steps": 2500,
+  "seed": 42,
+  "source_commit": "74391667a752f08b8a54cc645f46f77d4db05009",
+  "stages": [
+    "training"
+  ],
+  "training": true,
+  "training_view_content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+  "training_view_manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa"
+}

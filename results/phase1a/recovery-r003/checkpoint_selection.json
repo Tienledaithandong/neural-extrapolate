@@ -1,0 +1,52 @@
+{
+  "evaluation_points": [
+    {
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "internal_tune_loss": 0.004095618147403002,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 500,
+      "train_loss": 0.001458355225622654
+    },
+    {
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "internal_tune_loss": 0.0021992456167936325,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 1000,
+      "train_loss": 0.0007663271389901638
+    },
+    {
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "internal_tune_loss": 0.0014182147569954395,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 1500,
+      "train_loss": 0.0018109057564288378
+    },
+    {
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "internal_tune_loss": 0.0009634451707825065,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 2000,
+      "train_loss": 0.00043718941742554307
+    },
+    {
+      "event": "internal_tune",
+      "graph_exact_first_reach": 1.0,
+      "internal_tune_loss": 0.0006518642185255885,
+      "raw_balanced_visited_accuracy": 1.0,
+      "step": 2500,
+      "train_loss": 0.00022043556964490563
+    }
+  ],
+  "note": "Ranking is descriptive only; the final fixed-budget checkpoint was defined before training.",
+  "policy": "final_fixed_budget",
+  "ranking_best_internal_tune_graph_exact_first_reach": 1.0,
+  "ranking_best_step": 2500,
+  "required_completion_steps": 2500,
+  "selected_checkpoint": "checkpoint.pt",
+  "selected_checkpoint_step": 2500,
+  "validation_targets_used": false
+}

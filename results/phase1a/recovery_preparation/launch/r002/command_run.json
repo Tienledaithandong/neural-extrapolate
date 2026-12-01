@@ -1,0 +1,41 @@
+{
+    "experiment":  "R002",
+    "seed":  43,
+    "task_name":  "NeuralExtrapolate-R002-recovery-20261201",
+    "launcher":  "native_scheduler_wrapper",
+    "supervisor_command":  [
+                               "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+                               "-c",
+                               "import subprocess, sys; sys.exit(subprocess.run([sys.executable, *sys.argv[1:]], timeout=1800).returncode)",
+                               "experiments/phase1a/run_training.py",
+                               "--config",
+                               "configs/phase1a/proposed_protocol_v0.5.0.json",
+                               "--stage",
+                               "main",
+                               "--seed",
+                               "43",
+                               "--device",
+                               "cpu",
+                               "--dataset",
+                               "data/phase1a/v0.4.1-d1-train-view",
+                               "--output",
+                               "results/phase1a/recovery-r002",
+                               "--authorization",
+                               "authorization/phase1a_recovery_r002.json"
+                           ],
+    "thread_env":  {
+                       "MKL_NUM_THREADS":  "8",
+                       "OMP_NUM_THREADS":  "8",
+                       "CUDA_VISIBLE_DEVICES":  "-1"
+                   },
+    "started_at":  "2026-12-01T05:17:18.0363521Z",
+    "finished_at":  "2026-12-01T05:23:42.2788879Z",
+    "command_wall_seconds":  384.243,
+    "exit_code":  0,
+    "supervisor_pid":  20276,
+    "trainer_pid":  23492,
+    "observed_peak_working_set_bytes":  836505600,
+    "peak_method":  "Sampled Windows PeakWorkingSet64 of the immediate trainer child every 500 ms",
+    "stdout":  "C:\\LENAMTIEN\\research\\Computational AI foundation\\neural-extrapolate\\results\\phase1a\\recovery_preparation\\launch\\r002\\stdout.log",
+    "stderr":  "C:\\LENAMTIEN\\research\\Computational AI foundation\\neural-extrapolate\\results\\phase1a\\recovery_preparation\\launch\\r002\\stderr.log"
+}

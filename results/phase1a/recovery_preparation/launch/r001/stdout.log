@@ -1,0 +1,18 @@
+{
+  "best_internal_tune_first_reach": 1.0,
+  "checkpoint_step": 2500,
+  "elapsed_seconds": 418.19691130000865,
+  "execution_environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_NUM_THREADS": "8",
+    "OMP_NUM_THREADS": "8",
+    "python_version": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "torch_inter_op_threads": 8,
+    "torch_intra_op_threads": 8,
+    "torch_version": "2.11.0+cu128"
+  },
+  "max_cuda_allocated_bytes": 0,
+  "seed": 42,
+  "stage": "main",
+  "steps": 2500
+}

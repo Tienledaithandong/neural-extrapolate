@@ -1,0 +1,38 @@
+[
+    {
+        "task_name":  "NeuralExtrapolate-R001-recovery-20261201",
+        "state":  "Ready",
+        "last_task_result":  0,
+        "last_run_time":  "2026-12-01T12:07:07.0000000+07:00",
+        "trigger_count":  0,
+        "trigger_details":  [
+
+                            ],
+        "action_count":  1,
+        "execution_time_limit":  "PT31M"
+    },
+    {
+        "task_name":  "NeuralExtrapolate-R002-recovery-20261201",
+        "state":  "Ready",
+        "last_task_result":  0,
+        "last_run_time":  "2026-12-01T12:17:17.0000000+07:00",
+        "trigger_count":  0,
+        "trigger_details":  [
+
+                            ],
+        "action_count":  1,
+        "execution_time_limit":  "PT31M"
+    },
+    {
+        "task_name":  "NeuralExtrapolate-R003-recovery-20261201",
+        "state":  "Ready",
+        "last_task_result":  0,
+        "last_run_time":  "2026-12-01T12:24:24.0000000+07:00",
+        "trigger_count":  0,
+        "trigger_details":  [
+
+                            ],
+        "action_count":  1,
+        "execution_time_limit":  "PT31M"
+    }
+]
