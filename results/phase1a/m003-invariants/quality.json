@@ -1,0 +1,36 @@
+{
+  "artifact_hashes": {
+    "M003.md": "abf5e4d543f29c40fc7cbcef6a8dcb895ed897890baa36b7f3a96270522a03eb",
+    "analysis.json": "ac4cdfbc9c6f4d439aa9ccb8ead2be881fa304395b84de2ef92d5d082982097e",
+    "m003_verify.py": "d7555be298a04de076b979fc7b796a1a98879a4bda831a5c0344552b8d6ea895",
+    "test_m003_verify.py": "0abe25fc8d45c4b5441e17bd4d04030b71863c9f23e1294b9642989d7705a76b"
+  },
+  "commands": {
+    "analysis": "python -B experiments/phase1a/m003_verify.py",
+    "focused_tests": "python -m pytest tests/test_m003_verify.py -q",
+    "full_tests": "python -m pytest -q",
+    "ruff_m003": "python -m ruff check experiments/phase1a/m003_verify.py tests/test_m003_verify.py"
+  },
+  "exploratory_disposition": "EMPIRICAL_INVARIANT_CANDIDATE",
+  "formal_disposition": "INCONCLUSIVE",
+  "pre_existing_ruff_failures": {
+    "disposition": "not modified by M003; unrelated historical recovery preparation script",
+    "file": "results/phase1a/recovery_preparation/launch/analyze_recovery.py",
+    "rules": [
+      "F401",
+      "RUF046",
+      "F841"
+    ]
+  },
+  "results": {
+    "analysis_exit_code": 0,
+    "focused_tests_failed": 0,
+    "focused_tests_passed": 3,
+    "full_tests_failed": 0,
+    "full_tests_passed": 147,
+    "ruff_m003": "PASS",
+    "ruff_repository_wide": "PREEXISTING_FAILURES_OUTSIDE_M003"
+  },
+  "scope": "offline only; no model forward, rollout, repeat inference, optimizer step, probe fit, GPU experiment, or OOD access",
+  "status": "PASS"
+}

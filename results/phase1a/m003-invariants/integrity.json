@@ -1,0 +1,55 @@
+{
+  "analysis_sha256": "ac4cdfbc9c6f4d439aa9ccb8ead2be881fa304395b84de2ef92d5d082982097e",
+  "base_commit": "62dd2c075d1afef0391900b7c0da7ae438a66acf",
+  "checkpoint_hashes": {
+    "43": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+    "44": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+  },
+  "counters_sha256": "29db03bce0ed8acfd2ba2a34101bfbec165c068cb8c313333a9d0ce325e340b5",
+  "head_at_analysis": "62dd2c075d1afef0391900b7c0da7ae438a66acf",
+  "input_hashes": {
+    "d2_inputs_file": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+    "d2_manifest_file": "dd81e35d5d86f5c8e7b2da110efb459fb82481d9b781ec117ea4c75e65c6c107",
+    "d2_targets_file": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903",
+    "m001_authorization": "e1f2ac6a568edc7d19a539a8f42db601861e636191d6672a241ac4d8d8434bda",
+    "m001_counters": "aaa557abc25cb428e2fa0603bf2f253181472e6f7edfbf14e47b7d4cb65c3ab3",
+    "m001_failure": "f660b7f6cfb868292f1ad7d80d8a3e70350c1e9be16fd586addfb31461aa2190",
+    "m001_manifest": "1e504526b4f58675726e3a3c02f10428764b0803d65b6410abc296ae9d75175d",
+    "m001_monitor": "a384c38fa514671799ed1af8d600b3203a1c96b3922b0c8ad577281fd68a2851",
+    "m001_protocol": "96e4fda2ca76d28e7261892b624e09afa6bd28435bc1faadad9b761290f529ed",
+    "m001_quality": "37546b039db5ced5badf7384f28b6a97ebd1a227cb0499a5cd35a886d41f414c",
+    "m001_report": "7d4ec82da26a35467b432788459e8b680c3e1d5ec3c70365e140b11c20209f73",
+    "m002_authorization": "3849354680c0b681c4e70664c5c266ff640b19a973fd7e8e55e87c246a7bb4fb",
+    "m002_counters": "bd57f75e87454eae1954588dff8ee8d174aa617a714e62c17ed4e857f38358d0",
+    "m002_failure": "f23e6a7c043925b8bcf9e9458d0435fac2825c16af3972736630bd14d99d18d9",
+    "m002_manifest": "2db5a0d0b868ab977ada95e79e32ad6072d9679f64e6fb63b71e4e68b9d253b9",
+    "m002_mechanism": "7c2fc4dd4815ceabe865d0849574a4945221a712ee0a8bb8262e0e7ff9c03d5b",
+    "m002_protocol": "e087844620210334876015ccfa2db3b1b024cca1daf39de5df0718edb0f6c0c4",
+    "m002_quality": "5b5f6ffe28ffe0d262acd0d5676cbfce03f19448305f5669c479f4cd077fa644",
+    "m002_report": "9e4dbb963dc8d2e6d42bbce9cd03ae5042d83a7a78ea0dce618248cd3f8a07ac",
+    "m002_static": "611419f3b8998df6e7ebf1679565b78492c0d52f0daeeae5a63a9b80f3ae80b8",
+    "s001_inputs_file": "69bdca1efcc1e92896423f2af40f0b29d5c71cc7be78d87a39908389aa81d699",
+    "s001_manifest_file": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+    "s001_targets_file": "a626b81a942dc18ccaa23179526d082648df3866eb67ef2179a77295cd57ac6a",
+    "training_view_manifest_file": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa"
+  },
+  "inputs_unchanged_during_analysis": true,
+  "milestone": "M003",
+  "notes": [
+    "The analysis reads only persisted M002 traces, frozen checkpoint tensors, frozen protocol/authorization, and preserved datasets.",
+    "No checkpoint, trace, dataset, M001 artifact, or M002 artifact was modified.",
+    "The integrity file deliberately omits its own hash; the evidence manifest records it."
+  ],
+  "preservation_counts": {
+    "m001": "INCONCLUSIVE; see analysis.preservation.m001",
+    "m002": "INCONCLUSIVE formal; EMPIRICAL_INVARIANT_CANDIDATE exploratory"
+  },
+  "quality_sha256": "72b6b9e0cc67064131ae0090547181780ff51572db44faf19f05cbf0e611a30a",
+  "report_sha256": "abf5e4d543f29c40fc7cbcef6a8dcb895ed897890baa36b7f3a96270522a03eb",
+  "script_sha256": "d7555be298a04de076b979fc7b796a1a98879a4bda831a5c0344552b8d6ea895",
+  "test_sha256": "0abe25fc8d45c4b5441e17bd4d04030b71863c9f23e1294b9642989d7705a76b",
+  "trace_hashes": {
+    "43": "4941afc6fec686b21b3146d3ef4264600f19f7e9efdda5d13bbbbb6a46c76a15",
+    "44": "bcb4156865bcfa2c15966135b14407b270c1a3212ac6c9ca4c801e80993292f4"
+  }
+}

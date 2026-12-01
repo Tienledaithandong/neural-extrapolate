@@ -14,5 +14,9 @@ results/phase1a/m002-invariants/**/*.json -text
 results/phase1a/m002-invariants/**/*.jsonl -text
 results/phase1a/m001-invariants/**/*.json -text
 results/phase1a/m001-invariants/**/*.jsonl -text
+results/phase1a/m003-invariants/**/*.json -text
+results/phase1a/m003-invariants/**/*.md -text
+results/phase1a/m003-invariants/*.json -text
+results/phase1a/m003-invariants/*.md -text
 results/phase1a/v0.4.1_d1/symbolic.json -text
 results/phase1a/v0.4.1_d1/symbolic_run.json -text

@@ -1,0 +1,23 @@
+{
+  "artifacts": {
+    "M003.md": "abf5e4d543f29c40fc7cbcef6a8dcb895ed897890baa36b7f3a96270522a03eb",
+    "analysis.json": "ac4cdfbc9c6f4d439aa9ccb8ead2be881fa304395b84de2ef92d5d082982097e",
+    "counters.json": "29db03bce0ed8acfd2ba2a34101bfbec165c068cb8c313333a9d0ce325e340b5",
+    "integrity.json": "58f067617ac3f3e07c9c92c1811c6100254fb155286733232ad4b58db1de090c",
+    "m003_verify.py": "d7555be298a04de076b979fc7b796a1a98879a4bda831a5c0344552b8d6ea895",
+    "quality.json": "72b6b9e0cc67064131ae0090547181780ff51572db44faf19f05cbf0e611a30a",
+    "test_m003_verify.py": "0abe25fc8d45c4b5441e17bd4d04030b71863c9f23e1294b9642989d7705a76b"
+  },
+  "base_commit": "62dd2c075d1afef0391900b7c0da7ae438a66acf",
+  "checkpoint_hashes": {
+    "results/phase1a/recovery-r002/checkpoint.pt": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+    "results/phase1a/recovery-r003/checkpoint.pt": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+  },
+  "exploratory_disposition": "EMPIRICAL_INVARIANT_CANDIDATE",
+  "formal_disposition": "INCONCLUSIVE",
+  "milestone": "M003",
+  "trace_hashes": {
+    "results/phase1a/m002-invariants/primary/seed-43/trace.npz": "4941afc6fec686b21b3146d3ef4264600f19f7e9efdda5d13bbbbb6a46c76a15",
+    "results/phase1a/m002-invariants/primary/seed-44/trace.npz": "bcb4156865bcfa2c15966135b14407b270c1a3212ac6c9ca4c801e80993292f4"
+  }
+}
