@@ -1,0 +1,280 @@
+{
+  "artifacts": [
+    {
+      "bytes": 9014,
+      "kind": "authorization",
+      "path": "authorization/phase1a_recovery_heldout_v0.5.0.json",
+      "sha256": "c2501d13303c451fbbe5c4a2f266f03a4e2fd5eb33e45ebfc4bd1ce48cab9583"
+    },
+    {
+      "bytes": 31760,
+      "kind": "protocol",
+      "path": "configs/phase1a/proposed_protocol_v0.5.0.json",
+      "sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc"
+    },
+    {
+      "bytes": 31448,
+      "kind": "dataset_inputs",
+      "path": "data/phase1a/v0.4.1-d1/inputs.npz",
+      "sha256": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6"
+    },
+    {
+      "bytes": 284095,
+      "kind": "dataset_manifest",
+      "path": "data/phase1a/v0.4.1-d1/manifest.json",
+      "sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84"
+    },
+    {
+      "bytes": 24304,
+      "kind": "dataset_targets",
+      "path": "data/phase1a/v0.4.1-d1/targets.npz",
+      "sha256": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+    },
+    {
+      "bytes": 16255,
+      "kind": "metric_protocol",
+      "path": "docs/phase1a/EVALUATION_PROTOCOL.md",
+      "sha256": "1194524780595818308be92a5b09f08a808e6d73e4b3a8745927359bd1cb2ad2"
+    },
+    {
+      "bytes": 9316,
+      "kind": "recovery_contract",
+      "path": "docs/phase1a/PHASE1A_RECOVERY_AMENDMENT.md",
+      "sha256": "08b06f26ed5e0c8f3b508372b63f1a26c99c80fc156af7171cfd5e33d3318452"
+    },
+    {
+      "bytes": 529525,
+      "kind": "checkpoint_seed42",
+      "path": "results/phase1a/recovery-r001/checkpoint.pt",
+      "sha256": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6"
+    },
+    {
+      "bytes": 1608,
+      "kind": "checkpoint_selection_seed42",
+      "path": "results/phase1a/recovery-r001/checkpoint_selection.json",
+      "sha256": "54cad4802861b8933dead98e54ccb889d0e7cd4a3698db865f14d1e759acbfba"
+    },
+    {
+      "bytes": 1322,
+      "kind": "training_manifest_seed42",
+      "path": "results/phase1a/recovery-r001/run_manifest.json",
+      "sha256": "5d39aead211bd762e8f83693455e58467a4d6cfba0addb9fd5008e0b26721191"
+    },
+    {
+      "bytes": 529525,
+      "kind": "checkpoint_seed43",
+      "path": "results/phase1a/recovery-r002/checkpoint.pt",
+      "sha256": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5"
+    },
+    {
+      "bytes": 1611,
+      "kind": "checkpoint_selection_seed43",
+      "path": "results/phase1a/recovery-r002/checkpoint_selection.json",
+      "sha256": "3be2ebcaf6c458b5c154e5fc309374ea9310965b597bd94777fe8660b78a2757"
+    },
+    {
+      "bytes": 1321,
+      "kind": "training_manifest_seed43",
+      "path": "results/phase1a/recovery-r002/run_manifest.json",
+      "sha256": "9d54c6c4ebf50a0fe5542124798705c49f06f29e52b9aa75f21b297a32d6cef8"
+    },
+    {
+      "bytes": 529525,
+      "kind": "checkpoint_seed44",
+      "path": "results/phase1a/recovery-r003/checkpoint.pt",
+      "sha256": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+    },
+    {
+      "bytes": 1611,
+      "kind": "checkpoint_selection_seed44",
+      "path": "results/phase1a/recovery-r003/checkpoint_selection.json",
+      "sha256": "0a17863dd53f62553b3df7be5f8c6d241efb027e5aa8076d60436bc42b0b94f4"
+    },
+    {
+      "bytes": 1322,
+      "kind": "training_manifest_seed44",
+      "path": "results/phase1a/recovery-r003/run_manifest.json",
+      "sha256": "00a1769f5e0b57331023fb6a090bcf6eab1b8f0da97b4823e68963acc7fd0336"
+    },
+    {
+      "bytes": 8854,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/HELDOUT_REPORT.md",
+      "sha256": "7fa5149559e52b040dfdbab037912a74c554cbb4b068619ee2ef0735672bb004"
+    },
+    {
+      "bytes": 8444,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/evaluation_definitions.json",
+      "sha256": "50aa786f6da64de26a28de332841fa0bd356c377bfa70d629dd01860f15853cb"
+    },
+    {
+      "bytes": 321378,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/evaluation_r001.json",
+      "sha256": "473e045444c739a860fab154531f1f883ea9a4c6e8ca13b22fd14e341096d3d2"
+    },
+    {
+      "bytes": 321376,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/evaluation_r002.json",
+      "sha256": "9e9b6731c9053cdbfcec38f6a11615a6fffd983b96761ef75296996c82b1b278"
+    },
+    {
+      "bytes": 321379,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/evaluation_r003.json",
+      "sha256": "cfed0c93486cc0c0519aa784053164437680dff71cc360582ce00ea2f5294ed8"
+    },
+    {
+      "bytes": 1148,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/failed_attempts.json",
+      "sha256": "0883251ca19d09514a4f67053c819495ca1b561bcd689d7d0587251d3ac24a1b"
+    },
+    {
+      "bytes": 151456,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/failure_analysis.json",
+      "sha256": "c0aec198f92d5c9f20f977ca093727fe75b809231f2324481353e3759a23762f"
+    },
+    {
+      "bytes": 65841,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/heldout_summary.json",
+      "sha256": "b01444d1dd0ab114236626ee02c06ba6f4547da15bb263e64711be61d0dae950"
+    },
+    {
+      "bytes": 5477,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/launch/build_manifest.py",
+      "sha256": "5ee85ebe300ede9d398a324152fb68f5bc5995598fc8dfd816fba203981fc726"
+    },
+    {
+      "bytes": 5723,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/launch/create_authorization.py",
+      "sha256": "ebfd8d6625f4f4a62f69754444c613e658c4028152276d869851c5e033e3b1df"
+    },
+    {
+      "bytes": 54428,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/launch/evaluate_heldout.py",
+      "sha256": "b76f3d6ad33dde9ea0c96944bc7da4ab838b4adc35d81c90efb7b119be1c2563"
+    },
+    {
+      "bytes": 16065,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/launch/finalize.py",
+      "sha256": "ca7b31ba31f97c33397513bba3526daafaf17f45ce320914a280b76f48e0d8fe"
+    },
+    {
+      "bytes": 19500,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/launch/preflight.py",
+      "sha256": "007846fff3e8a258ce6c7583e7b7fbb7425344827e4b2c4fb736e6d3dd9bcebd"
+    },
+    {
+      "bytes": 96197,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/per_graph_r001.npz",
+      "sha256": "470789aefa923d0ec3be100341d5151ade4837a14dc066cc7067277aaeaa8ebb"
+    },
+    {
+      "bytes": 104147,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/per_graph_r002.npz",
+      "sha256": "6d5f74d3df8bc4f1fe22b359e177cf75960ec19a695b3c1ab2d86dac51fd1e3b"
+    },
+    {
+      "bytes": 92841,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/per_graph_r003.npz",
+      "sha256": "716a086c348590f001231727f96bbe92018cb2c81cfdb44aba8fd90dd186553f"
+    },
+    {
+      "bytes": 7494,
+      "kind": "heldout_evaluation_evidence",
+      "path": "results/phase1a/recovery_evaluation/preflight.json",
+      "sha256": "532d216014c0ada877dc4e2fa1c37ba38c9d3f5d506d679994674e79e3a66b6a"
+    },
+    {
+      "bytes": 11632,
+      "kind": "metric_primitives",
+      "path": "src/evaluation/phase1a.py",
+      "sha256": "694c0f4d0b593c3c30cf1491b877494cf2e1930ee38f99b690497facf11b2adc"
+    },
+    {
+      "bytes": 10500,
+      "kind": "evaluator",
+      "path": "src/evaluation/phase1a_checkpoint.py",
+      "sha256": "ef1979e72c2a2eda4a9ce7870a306de279fb8064bdab02e15946b4cdab89ebbd"
+    },
+    {
+      "bytes": 10254,
+      "kind": "model_semantics",
+      "path": "src/models/bfs_mpnn_gru.py",
+      "sha256": "89a026fc93b239cb0474f89c609cc075189de0e90390ee509b30a05000d1c846"
+    },
+    {
+      "bytes": 36899,
+      "kind": "dataset_and_batch_semantics",
+      "path": "src/training/phase1a.py",
+      "sha256": "21e1cbe699680f581fd5c84a534322888064fc9c00944b626ff8423d8dbab578"
+    }
+  ],
+  "authorization_sha256": "c2501d13303c451fbbe5c4a2f266f03a4e2fd5eb33e45ebfc4bd1ce48cab9583",
+  "counters": {
+    "accepted_formal_graphs": 372,
+    "cumulative_training_launches": 8,
+    "d2_d3_generations": 0,
+    "diagnostic_evaluations": 0,
+    "failed_attempt_checkpoint_graph_passes": 120,
+    "gpu_experiments": 0,
+    "new_optimizer_steps": 0,
+    "new_training_launches": 0,
+    "ood_accesses": 0,
+    "primary_checkpoint_graph_evaluations": 360,
+    "recovery_checkpoints_evaluated": 3,
+    "total_checkpoint_graph_forward_passes_including_failed_attempt": 480,
+    "unique_heldout_graphs": 120
+  },
+  "counts": {
+    "artifacts": 37,
+    "evaluation_results": 3,
+    "heldout_graphs_per_seed": 120,
+    "per_graph_array_files": 3,
+    "seeds": 3,
+    "total_bytes": 3674595
+  },
+  "decision": {
+    "G6": "PASS 3/3 seeds; each seed 1.000000 balanced accuracy >= 0.98 with both classes present.",
+    "G7": "PASS 3/3 seeds; each seed 120/120 graph-exact >= 0.90 (108/120 required).",
+    "campaign_completion": "NOT_DECLARED; other gates/milestones remain and this report covers only recovery G6/G7.",
+    "original_v0.4.1_G6_G7": "UNEVALUATED",
+    "recovery_G6_G7": "PASS"
+  },
+  "definitions_sha256": "50aa786f6da64de26a28de332841fa0bd356c377bfa70d629dd01860f15853cb",
+  "failed_attempt": "results/phase1a/recovery_evaluation/failed_attempts.json",
+  "manifest_version": 1,
+  "notes": [
+    "The three result files are the single successful primary evaluation for each registered seed.",
+    "R001 attempt 1 failed after its forward pass and before metrics or arrays were written; it is preserved and not used for selection.",
+    "The 360 primary checkpoint-graph evaluations exclude the 120 forward passes of the failed attempt; total physical passes were 480.",
+    "G6/G7 pass for recovery v0.5.0 only. Original v0.4.1 remains UNEVALUATED and campaign completion is not declared."
+  ],
+  "protocol_sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+  "source_commit": "7d26c19aef4c7ecb3e854595a71764cca89bbf51",
+  "verification": {
+    "checkpoint_bytes_unchanged": true,
+    "gpu_experiments": 0,
+    "mypy_new_evaluation_scripts": "5 files; success",
+    "mypy_src_experiments_tests": "49 files; success",
+    "new_optimizer_steps": 0,
+    "optimizer_state_unchanged": true,
+    "parameter_state_unchanged": true,
+    "pytest": "115 passed",
+    "ruff_new_evaluation_scripts": "pass",
+    "ruff_repository_wide": "7 pre-existing findings in results/phase1a/recovery_preparation/launch; not modified"
+  }
+}

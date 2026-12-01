@@ -1,0 +1,2063 @@
+{
+  "aggregate_metrics": {
+    "G6_raw_balanced_visited_accuracy": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "G7_graph_exact_first_reach": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "G7_graphs_exact": {
+      "max": 120.0,
+      "mean": 120.0,
+      "min": 120.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        120,
+        120,
+        120
+      ]
+    },
+    "autonomous_auxiliary_frontier_f1": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "autonomous_corrected_balanced_visited_accuracy": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "autonomous_derived_frontier_f1": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "autonomous_graphs_with_error": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "autonomous_loss_total": {
+      "max": 0.0006838603876531124,
+      "mean": 0.0006719692028127611,
+      "min": 0.0006524706841446459,
+      "n": 3,
+      "std": 1.7021516312086823e-05,
+      "values": [
+        0.0006524706841446459,
+        0.0006838603876531124,
+        0.0006795765366405249
+      ]
+    },
+    "autonomous_monotonicity_intervention_rate": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "autonomous_monotonicity_interventions": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "autonomous_raw_balanced_visited_accuracy": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "autonomous_rollout_graph_mean_error_auc": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "autonomous_rollout_graph_mean_final_hamming_error": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "autonomous_rollout_graph_mean_hamming_error": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "convergence_exact": {
+      "max": 120.0,
+      "mean": 120.0,
+      "min": 120.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        120,
+        120,
+        120
+      ]
+    },
+    "delayed_reach_errors": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "forward_seconds": {
+      "max": 0.30757040000753477,
+      "mean": 0.2969841666636057,
+      "min": 0.2881531000020914,
+      "n": 3,
+      "std": 0.009826919275014017,
+      "values": [
+        0.295228999981191,
+        0.2881531000020914,
+        0.30757040000753477
+      ]
+    },
+    "missed_reach_errors": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "oracle_auxiliary_frontier_f1": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "oracle_corrected_balanced_visited_accuracy": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "oracle_derived_frontier_f1": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "oracle_loss_total": {
+      "max": 0.0006838603876531124,
+      "mean": 0.0006719692028127611,
+      "min": 0.0006524706841446459,
+      "n": 3,
+      "std": 1.7021516312086823e-05,
+      "values": [
+        0.0006524706841446459,
+        0.0006838603876531124,
+        0.0006795765366405249
+      ]
+    },
+    "oracle_raw_balanced_visited_accuracy": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "oracle_transition_mean_balanced_error": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "oracle_transition_mean_hamming_error": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "peak_observed_rss_bytes": {
+      "max": 567234560.0,
+      "mean": 567072085.3333334,
+      "min": 566751232.0,
+      "n": 3,
+      "std": 277874.6847723508,
+      "values": [
+        567230464,
+        566751232,
+        567234560
+      ]
+    },
+    "premature_reach_errors": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "reachable_nodes_exact": {
+      "max": 1760.0,
+      "mean": 1760.0,
+      "min": 1760.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1760,
+        1760,
+        1760
+      ]
+    },
+    "reachable_nodes_total": {
+      "max": 1760.0,
+      "mean": 1760.0,
+      "min": 1760.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        1760,
+        1760,
+        1760
+      ]
+    },
+    "total_elapsed_seconds": {
+      "max": 0.659152299980633,
+      "mean": 0.6456239999776395,
+      "min": 0.6308216999750584,
+      "n": 3,
+      "std": 0.014208202953511644,
+      "values": [
+        0.6308216999750584,
+        0.6468979999772273,
+        0.659152299980633
+      ]
+    },
+    "unreachable_ever_false_positive_rate": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "unreachable_final_false_positive_rate": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "n": 3,
+      "std": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "authorization": "authorization\\phase1a_recovery_heldout_v0.5.0.json",
+  "authorization_sha256": "c2501d13303c451fbbe5c4a2f266f03a4e2fd5eb33e45ebfc4bd1ce48cab9583",
+  "claim_boundary": {
+    "independence": "The split is nominally IID with global structural-disjointness constraints, not strict independent sampling.",
+    "no_causal_claims": true,
+    "nominal_split": "validation_iid"
+  },
+  "counters": {
+    "accepted_formal_graphs": 372,
+    "cumulative_training_launches": 8,
+    "d2_d3_generations": 0,
+    "diagnostic_evaluations": 0,
+    "failed_attempt_checkpoint_graph_passes": 120,
+    "gpu_experiments": 0,
+    "new_optimizer_steps": 0,
+    "new_training_launches": 0,
+    "ood_accesses": 0,
+    "primary_checkpoint_graph_evaluations": 360,
+    "recovery_checkpoints_evaluated": 3,
+    "total_checkpoint_graph_forward_passes_including_failed_attempt": 480,
+    "unique_heldout_graphs": 120
+  },
+  "dataset_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+  "decision": {
+    "G6": "PASS 3/3 seeds; each seed 1.000000 balanced accuracy >= 0.98 with both classes present.",
+    "G7": "PASS 3/3 seeds; each seed 120/120 graph-exact >= 0.90 (108/120 required).",
+    "campaign_completion": "NOT_DECLARED; other gates/milestones remain and this report covers only recovery G6/G7.",
+    "original_v0.4.1_G6_G7": "UNEVALUATED",
+    "recovery_G6_G7": "PASS"
+  },
+  "definitions_sha256": "50aa786f6da64de26a28de332841fa0bd356c377bfa70d629dd01860f15853cb",
+  "failed_attempts": {
+    "attempts": [
+      {
+        "arrays_written": false,
+        "attempt": 1,
+        "cause": "implementation bug in the intervention-count mask expansion",
+        "checkpoint_graph_inference_passes": 120,
+        "checkpoint_sha256": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+        "disposition": "preserved; corrected mask implementation before retry; attempt not included as primary evidence",
+        "error_message": "expand(CPUBoolType{[1, 1, 14]}, size=[14, 14]): the number of sizes provided (2) must be greater or equal to the number of dimensions in the tensor (3)",
+        "error_type": "RuntimeError",
+        "experiment": "R001",
+        "graphs": 120,
+        "metrics_observed": false,
+        "result_written": false,
+        "seed": 42,
+        "split": "validation_iid",
+        "stage": "after the single evaluate_split forward pass; during per-graph evidence assembly",
+        "used_for_selection": false
+      }
+    ],
+    "note": "Attempt 1 failed after model forward but before any metric was inspected or serialized. Attempt 2 is the sole primary result for R001. No checkpoint, threshold, or split selection used attempt 1."
+  },
+  "failure_analysis_file": "results\\phase1a\\recovery_evaluation\\failure_analysis.json",
+  "graph_ids_sha256": "bcb236d2f4df94ed5b72e876f10981a752504540584dd30ffb63ddcc4bb179e9",
+  "graphs": 120,
+  "per_seed": {
+    "42": {
+      "checkpoint_sha256": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+      "experiment": "R001",
+      "gates": {
+        "G6": {
+          "both_classes_present": true,
+          "metric_name": "raw thresholded visited balanced accuracy under oracle_conditioned inputs",
+          "pass": true,
+          "threshold": 0.98,
+          "undefined": false,
+          "value": 1.0
+        },
+        "G7": {
+          "denominator": 120,
+          "graphs_exact": 120,
+          "metric_name": "monotonicity-corrected autonomous graph-exact first-reach accuracy",
+          "pass": true,
+          "required_exact_graphs": 108,
+          "threshold": 0.9,
+          "undefined": false,
+          "value": 1.0
+        }
+      },
+      "metrics": {
+        "G6_raw_balanced_visited_accuracy": 1.0,
+        "G7_graph_exact_first_reach": 1.0,
+        "G7_graphs_exact": 120,
+        "autonomous_auxiliary_frontier_f1": 1.0,
+        "autonomous_corrected_balanced_visited_accuracy": 1.0,
+        "autonomous_derived_frontier_f1": 1.0,
+        "autonomous_graphs_with_error": 0,
+        "autonomous_loss_total": 0.0006524706841446459,
+        "autonomous_monotonicity_intervention_rate": 0.0,
+        "autonomous_monotonicity_interventions": 0.0,
+        "autonomous_raw_balanced_visited_accuracy": 1.0,
+        "autonomous_rollout_graph_mean_error_auc": 0.0,
+        "autonomous_rollout_graph_mean_final_hamming_error": 0.0,
+        "autonomous_rollout_graph_mean_hamming_error": 0.0,
+        "convergence_exact": 120,
+        "delayed_reach_errors": 0,
+        "forward_seconds": 0.295228999981191,
+        "missed_reach_errors": 0,
+        "oracle_auxiliary_frontier_f1": 1.0,
+        "oracle_corrected_balanced_visited_accuracy": 1.0,
+        "oracle_derived_frontier_f1": 1.0,
+        "oracle_loss_total": 0.0006524706841446459,
+        "oracle_raw_balanced_visited_accuracy": 1.0,
+        "oracle_transition_mean_balanced_error": 0.0,
+        "oracle_transition_mean_hamming_error": 0.0,
+        "peak_observed_rss_bytes": 567230464,
+        "premature_reach_errors": 0,
+        "reachable_nodes_exact": 1760,
+        "reachable_nodes_total": 1760,
+        "total_elapsed_seconds": 0.6308216999750584,
+        "unreachable_ever_false_positive_rate": 0.0,
+        "unreachable_final_false_positive_rate": 0.0
+      }
+    },
+    "43": {
+      "checkpoint_sha256": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "experiment": "R002",
+      "gates": {
+        "G6": {
+          "both_classes_present": true,
+          "metric_name": "raw thresholded visited balanced accuracy under oracle_conditioned inputs",
+          "pass": true,
+          "threshold": 0.98,
+          "undefined": false,
+          "value": 1.0
+        },
+        "G7": {
+          "denominator": 120,
+          "graphs_exact": 120,
+          "metric_name": "monotonicity-corrected autonomous graph-exact first-reach accuracy",
+          "pass": true,
+          "required_exact_graphs": 108,
+          "threshold": 0.9,
+          "undefined": false,
+          "value": 1.0
+        }
+      },
+      "metrics": {
+        "G6_raw_balanced_visited_accuracy": 1.0,
+        "G7_graph_exact_first_reach": 1.0,
+        "G7_graphs_exact": 120,
+        "autonomous_auxiliary_frontier_f1": 1.0,
+        "autonomous_corrected_balanced_visited_accuracy": 1.0,
+        "autonomous_derived_frontier_f1": 1.0,
+        "autonomous_graphs_with_error": 0,
+        "autonomous_loss_total": 0.0006838603876531124,
+        "autonomous_monotonicity_intervention_rate": 0.0,
+        "autonomous_monotonicity_interventions": 0.0,
+        "autonomous_raw_balanced_visited_accuracy": 1.0,
+        "autonomous_rollout_graph_mean_error_auc": 0.0,
+        "autonomous_rollout_graph_mean_final_hamming_error": 0.0,
+        "autonomous_rollout_graph_mean_hamming_error": 0.0,
+        "convergence_exact": 120,
+        "delayed_reach_errors": 0,
+        "forward_seconds": 0.2881531000020914,
+        "missed_reach_errors": 0,
+        "oracle_auxiliary_frontier_f1": 1.0,
+        "oracle_corrected_balanced_visited_accuracy": 1.0,
+        "oracle_derived_frontier_f1": 1.0,
+        "oracle_loss_total": 0.0006838603876531124,
+        "oracle_raw_balanced_visited_accuracy": 1.0,
+        "oracle_transition_mean_balanced_error": 0.0,
+        "oracle_transition_mean_hamming_error": 0.0,
+        "peak_observed_rss_bytes": 566751232,
+        "premature_reach_errors": 0,
+        "reachable_nodes_exact": 1760,
+        "reachable_nodes_total": 1760,
+        "total_elapsed_seconds": 0.6468979999772273,
+        "unreachable_ever_false_positive_rate": 0.0,
+        "unreachable_final_false_positive_rate": 0.0
+      }
+    },
+    "44": {
+      "checkpoint_sha256": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128",
+      "experiment": "R003",
+      "gates": {
+        "G6": {
+          "both_classes_present": true,
+          "metric_name": "raw thresholded visited balanced accuracy under oracle_conditioned inputs",
+          "pass": true,
+          "threshold": 0.98,
+          "undefined": false,
+          "value": 1.0
+        },
+        "G7": {
+          "denominator": 120,
+          "graphs_exact": 120,
+          "metric_name": "monotonicity-corrected autonomous graph-exact first-reach accuracy",
+          "pass": true,
+          "required_exact_graphs": 108,
+          "threshold": 0.9,
+          "undefined": false,
+          "value": 1.0
+        }
+      },
+      "metrics": {
+        "G6_raw_balanced_visited_accuracy": 1.0,
+        "G7_graph_exact_first_reach": 1.0,
+        "G7_graphs_exact": 120,
+        "autonomous_auxiliary_frontier_f1": 1.0,
+        "autonomous_corrected_balanced_visited_accuracy": 1.0,
+        "autonomous_derived_frontier_f1": 1.0,
+        "autonomous_graphs_with_error": 0,
+        "autonomous_loss_total": 0.0006795765366405249,
+        "autonomous_monotonicity_intervention_rate": 0.0,
+        "autonomous_monotonicity_interventions": 0.0,
+        "autonomous_raw_balanced_visited_accuracy": 1.0,
+        "autonomous_rollout_graph_mean_error_auc": 0.0,
+        "autonomous_rollout_graph_mean_final_hamming_error": 0.0,
+        "autonomous_rollout_graph_mean_hamming_error": 0.0,
+        "convergence_exact": 120,
+        "delayed_reach_errors": 0,
+        "forward_seconds": 0.30757040000753477,
+        "missed_reach_errors": 0,
+        "oracle_auxiliary_frontier_f1": 1.0,
+        "oracle_corrected_balanced_visited_accuracy": 1.0,
+        "oracle_derived_frontier_f1": 1.0,
+        "oracle_loss_total": 0.0006795765366405249,
+        "oracle_raw_balanced_visited_accuracy": 1.0,
+        "oracle_transition_mean_balanced_error": 0.0,
+        "oracle_transition_mean_hamming_error": 0.0,
+        "peak_observed_rss_bytes": 567234560,
+        "premature_reach_errors": 0,
+        "reachable_nodes_exact": 1760,
+        "reachable_nodes_total": 1760,
+        "total_elapsed_seconds": 0.659152299980633,
+        "unreachable_ever_false_positive_rate": 0.0,
+        "unreachable_final_false_positive_rate": 0.0
+      }
+    }
+  },
+  "protocol_sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+  "protocol_version": "0.5.0",
+  "source_commit": "7d26c19aef4c7ecb3e854595a71764cca89bbf51",
+  "split": "validation_iid",
+  "status": "COMPLETE_WITH_PRESERVED_FAILED_ATTEMPT",
+  "subgroups": {
+    "bfs_depth_bin": [
+      {
+        "graphs": 18,
+        "label": "1-2",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 18,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 185,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 185
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 18,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 185,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 185
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 18,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 185,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 185
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 48,
+        "label": "3-4",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 48,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 634,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 634
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 48,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 634,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 634
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 48,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 634,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 634
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 37,
+        "label": "5-6",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 37,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 573,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 573
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 37,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 573,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 573
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 37,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 573,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 573
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 17,
+        "label": "7-8",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 17,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 368,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 368
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 17,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 368,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 368
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 17,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 368,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 368
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      }
+    ],
+    "directedness": [
+      {
+        "graphs": 13,
+        "label": "directed",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 95,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 95
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 95,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 95
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 95,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 95
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 107,
+        "label": "undirected",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 107,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 1665,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 1665
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 107,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 1665,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 1665
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 107,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 1665,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 1665
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      }
+    ],
+    "family": [
+      {
+        "graphs": 15,
+        "label": "barabasi_albert",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 15,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 317,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 317
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 15,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 317,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 317
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 15,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 317,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 317
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 2,
+        "label": "cycle",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 17,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 17
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 17,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 17
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 17,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 17
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 13,
+        "label": "directed_dag",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 95,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 95
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 95,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 95
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 95,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 95
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 16,
+        "label": "disconnected",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 98,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 98
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 98,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 98
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 98,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 98
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 16,
+        "label": "erdos_renyi",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 200,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 200
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 200,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 200
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 200,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 200
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 6,
+        "label": "grid",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 93,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 93
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 93,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 93
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 93,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 93
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 2,
+        "label": "isolated",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 17,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 17
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 17,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 17
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 17,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 17
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 2,
+        "label": "path",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 23,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 23
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 23,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 23
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 2,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 23,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 23
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 13,
+        "label": "tie",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 136,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 136
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 136,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 136
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 136,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 136
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 20,
+        "label": "tree",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 20,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 404,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 404
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 20,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 404,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 404
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 20,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 404,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 404
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 15,
+        "label": "watts_strogatz",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 15,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 360,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 360
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 15,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 360,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 360
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 15,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 360,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 360
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      }
+    ],
+    "node_count_bin": [
+      {
+        "graphs": 28,
+        "label": "16-23",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 28,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 468,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 468
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 28,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 468,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 468
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 28,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 468,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 468
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 21,
+        "label": "24-31",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 21,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 561,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 561
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 21,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 561,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 561
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 21,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 561,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 561
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 6,
+        "label": "32",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 192,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 192
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 192,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 192
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 192,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 192
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 65,
+        "label": "8-15",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 65,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 539,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 539
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 65,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 539,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 539
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 65,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 539,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 539
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      }
+    ],
+    "reachability_fraction_bin": [
+      {
+        "graphs": 13,
+        "label": "0.5-<0.75",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 99,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 99
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 99,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 99
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 13,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 99,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 99
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 6,
+        "label": "0.75-<1.0",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 82,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 82
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 82,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 82
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 6,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 82,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 82
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 85,
+        "label": "1.0",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 85,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 1508,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 1508
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 85,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 1508,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 1508
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 85,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 1508,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 1508
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      },
+      {
+        "graphs": 16,
+        "label": "<0.5",
+        "per_seed": {
+          "42": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 71,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 71
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "43": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 71,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 71
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          },
+          "44": {
+            "autonomous_corrected_balanced_accuracy": 1.0,
+            "autonomous_frontier_f1": 1.0,
+            "autonomous_graph_exact": 16,
+            "autonomous_graph_exact_rate": 1.0,
+            "first_error_observed_graphs": 0,
+            "oracle_raw_balanced_accuracy": 1.0,
+            "reach_errors": {
+              "delayed": 0,
+              "exact": 71,
+              "missed": 0,
+              "premature": 0,
+              "reachable_nodes": 71
+            },
+            "unreachable_ever_false_positives": 0,
+            "unreachable_final_false_positives": 0
+          }
+        }
+      }
+    ]
+  }
+}

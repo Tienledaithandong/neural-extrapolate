@@ -1,0 +1,5329 @@
+{
+  "counts": {
+    "graphs_failed_all_three_seeds": 0,
+    "graphs_failed_any_seed": 0,
+    "graphs_failed_exactly_one_seed": 0,
+    "graphs_failed_exactly_two_seeds": 0,
+    "graphs_passed_all_three_seeds": 120,
+    "oracle_corrected_failed_any_seed": 0,
+    "oracle_raw_failed_any_seed": 0
+  },
+  "graphs": [
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "path",
+      "graph_id": "phase1a-validation_iid-0000-path",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "path",
+      "graph_id": "phase1a-validation_iid-0001-path",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "cycle",
+      "graph_id": "phase1a-validation_iid-0002-cycle",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "cycle",
+      "graph_id": "phase1a-validation_iid-0003-cycle",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0004-tree",
+      "num_nodes": 21,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0005-tree",
+      "num_nodes": 20,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0006-tree",
+      "num_nodes": 22,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0007-tree",
+      "num_nodes": 23,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0008-tree",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0009-tree",
+      "num_nodes": 20,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0010-tree",
+      "num_nodes": 32,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0011-tree",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0012-tree",
+      "num_nodes": 26,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0013-tree",
+      "num_nodes": 24,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0014-tree",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0015-tree",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0016-tree",
+      "num_nodes": 28,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0017-tree",
+      "num_nodes": 18,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0018-tree",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0019-tree",
+      "num_nodes": 20,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0020-tree",
+      "num_nodes": 17,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0021-tree",
+      "num_nodes": 25,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0022-tree",
+      "num_nodes": 28,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tree",
+      "graph_id": "phase1a-validation_iid-0023-tree",
+      "num_nodes": 32,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "grid",
+      "graph_id": "phase1a-validation_iid-0024-grid",
+      "num_nodes": 12,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "grid",
+      "graph_id": "phase1a-validation_iid-0025-grid",
+      "num_nodes": 20,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "grid",
+      "graph_id": "phase1a-validation_iid-0026-grid",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "grid",
+      "graph_id": "phase1a-validation_iid-0027-grid",
+      "num_nodes": 18,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "grid",
+      "graph_id": "phase1a-validation_iid-0028-grid",
+      "num_nodes": 18,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "grid",
+      "graph_id": "phase1a-validation_iid-0029-grid",
+      "num_nodes": 16,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0030-erdos_renyi",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.5,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0031-erdos_renyi",
+      "num_nodes": 19,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0032-erdos_renyi",
+      "num_nodes": 17,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.9411764705882353,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0033-erdos_renyi",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.3,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0034-erdos_renyi",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.6,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0035-erdos_renyi",
+      "num_nodes": 30,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0036-erdos_renyi",
+      "num_nodes": 29,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0037-erdos_renyi",
+      "num_nodes": 25,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.56,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0038-erdos_renyi",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.35714285714285715,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0039-erdos_renyi",
+      "num_nodes": 17,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.23529411764705882,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 1,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0040-erdos_renyi",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.14285714285714285,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0041-erdos_renyi",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.375,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0042-erdos_renyi",
+      "num_nodes": 31,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.9032258064516129,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0043-erdos_renyi",
+      "num_nodes": 25,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.6,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0044-erdos_renyi",
+      "num_nodes": 13,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.5384615384615384,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "erdos_renyi",
+      "graph_id": "phase1a-validation_iid-0045-erdos_renyi",
+      "num_nodes": 16,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.9375,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0046-barabasi_albert",
+      "num_nodes": 15,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0047-barabasi_albert",
+      "num_nodes": 21,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0048-barabasi_albert",
+      "num_nodes": 30,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0049-barabasi_albert",
+      "num_nodes": 28,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0050-barabasi_albert",
+      "num_nodes": 18,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0051-barabasi_albert",
+      "num_nodes": 19,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0052-barabasi_albert",
+      "num_nodes": 29,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0053-barabasi_albert",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0054-barabasi_albert",
+      "num_nodes": 13,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0055-barabasi_albert",
+      "num_nodes": 16,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0056-barabasi_albert",
+      "num_nodes": 19,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0057-barabasi_albert",
+      "num_nodes": 28,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0058-barabasi_albert",
+      "num_nodes": 32,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0059-barabasi_albert",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "barabasi_albert",
+      "graph_id": "phase1a-validation_iid-0060-barabasi_albert",
+      "num_nodes": 26,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0061-watts_strogatz",
+      "num_nodes": 18,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0062-watts_strogatz",
+      "num_nodes": 32,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0063-watts_strogatz",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0064-watts_strogatz",
+      "num_nodes": 24,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0065-watts_strogatz",
+      "num_nodes": 17,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0066-watts_strogatz",
+      "num_nodes": 30,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0067-watts_strogatz",
+      "num_nodes": 32,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0068-watts_strogatz",
+      "num_nodes": 32,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0069-watts_strogatz",
+      "num_nodes": 30,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0070-watts_strogatz",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0071-watts_strogatz",
+      "num_nodes": 31,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0072-watts_strogatz",
+      "num_nodes": 21,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0073-watts_strogatz",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0074-watts_strogatz",
+      "num_nodes": 28,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "watts_strogatz",
+      "graph_id": "phase1a-validation_iid-0075-watts_strogatz",
+      "num_nodes": 30,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0076-disconnected",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.42857142857142855,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0077-disconnected",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.7,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0078-disconnected",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.6,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0079-disconnected",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.6666666666666666,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0080-disconnected",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.4444444444444444,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 1,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0081-disconnected",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.2222222222222222,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0082-disconnected",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.5,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0083-disconnected",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.75,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0084-disconnected",
+      "num_nodes": 18,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.3888888888888889,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0085-disconnected",
+      "num_nodes": 17,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.47058823529411764,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0086-disconnected",
+      "num_nodes": 16,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.5625,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0087-disconnected",
+      "num_nodes": 16,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.5,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0088-disconnected",
+      "num_nodes": 15,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.4666666666666667,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0089-disconnected",
+      "num_nodes": 15,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.4,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0090-disconnected",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.5,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "disconnected",
+      "graph_id": "phase1a-validation_iid-0091-disconnected",
+      "num_nodes": 14,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.35714285714285715,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "isolated",
+      "graph_id": "phase1a-validation_iid-0092-isolated",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.9,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "isolated",
+      "graph_id": "phase1a-validation_iid-0093-isolated",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.8888888888888888,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0094-tie",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 8,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0095-tie",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0096-tie",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0097-tie",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0098-tie",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0099-tie",
+      "num_nodes": 11,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0100-tie",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 6,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0101-tie",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0102-tie",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0103-tie",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0104-tie",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0105-tie",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": false,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "tie",
+      "graph_id": "phase1a-validation_iid-0106-tie",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0107-directed_dag",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0108-directed_dag",
+      "num_nodes": 10,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 1,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0109-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 4,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0110-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 7,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0111-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 1,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0112-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.2222222222222222,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0113-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.3333333333333333,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 3,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0114-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.4444444444444444,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0115-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0116-directed_dag",
+      "num_nodes": 9,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 0.6666666666666666,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 1,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0117-directed_dag",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 2,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0118-directed_dag",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    },
+    {
+      "bfs_depth": 5,
+      "directed": true,
+      "exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "family": "directed_dag",
+      "graph_id": "phase1a-validation_iid-0119-directed_dag",
+      "num_nodes": 8,
+      "oracle_raw_exact_by_seed": {
+        "42": true,
+        "43": true,
+        "44": true
+      },
+      "reachability_fraction": 1.0,
+      "selected_seed_error_reasons": {
+        "42": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "43": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        },
+        "44": {
+          "delayed_reach_errors": 0,
+          "first_error_step": null,
+          "missed_reach_errors": 0,
+          "monotonicity_interventions": 0,
+          "premature_reach_errors": 0,
+          "unreachable_ever_false_positives": 0
+        }
+      }
+    }
+  ],
+  "local_vs_rollout": {
+    "graphs_with_oracle_corrected_error": {
+      "42": [],
+      "43": [],
+      "44": []
+    },
+    "graphs_with_oracle_corrected_exact_but_autonomous_failure": {
+      "42": [],
+      "43": [],
+      "44": []
+    },
+    "graphs_with_oracle_raw_error": {
+      "42": [],
+      "43": [],
+      "44": []
+    },
+    "interpretation": "No oracle raw or corrected graph errors and no autonomous graph errors occurred on the 120 held-out graphs for any seed. Therefore this split provides no graph-level evidence for rollout accumulation; this is not evidence that rollout accumulation is impossible."
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "sets": {
+    "failed_all_three_seeds": [],
+    "failed_any_seed": [],
+    "failed_exactly_one_seed": [],
+    "failed_exactly_two_seeds": [],
+    "oracle_corrected_exact_but_autonomous_failed": {
+      "42": [],
+      "43": [],
+      "44": []
+    },
+    "oracle_corrected_failed_any_seed": [],
+    "oracle_raw_failed_any_seed": []
+  }
+}

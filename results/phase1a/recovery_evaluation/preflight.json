@@ -1,0 +1,295 @@
+{
+  "artifacts": {
+    "d0_inputs": "53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64",
+    "d0_manifest": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+    "d0_targets": "3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f",
+    "d1_inputs": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+    "d1_manifest": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "d1_targets": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb",
+    "protocol": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+    "view_inputs": "687b24b560a0e844bd854baea434cfd52e77113dd1146a5436d20b5a336e4fe9",
+    "view_manifest": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+    "view_targets": "f4cb8090a64b197a7df5def433574816b34e8ae3e484707f5a1f268646698521"
+  },
+  "completion_exit_review": {
+    "direct_process_exit_unavailable": false,
+    "eligibility_blocker": false,
+    "r001_interpretation": "The wrapper ExitCode was not captured before the process handle closed; the native Task Scheduler LastTaskResult=0 is the OS task exit status. The completed manifest, step-2500 stdout, and 16-entry optimizer state independently satisfy the frozen completion contract. Historical evidence is not rewritten.",
+    "r001_scheduler_last_task_result": 0,
+    "r001_wrapper_exit_code": null,
+    "requirement": "successful recovery run completes exactly 2500 optimizer steps, saves the step-2500 checkpoint, writes a completed manifest, and exits 0"
+  },
+  "d0_identity": {
+    "content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+    "graphs": 12
+  },
+  "d1_identity": {
+    "content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "graphs": 360,
+    "roles": {
+      "internal_tune": 48,
+      "optimization": 312
+    },
+    "train": 240,
+    "validation_iid": 120
+  },
+  "g5": {
+    "decision": "PASS",
+    "per_seed_graphs_exact": "12/12",
+    "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "git_head": "7d26c19aef4c7ecb3e854595a71764cca89bbf51",
+  "historical_integrity": {
+    "e004_evidence": {
+      "path": "results/phase1a/main-seed42/evidence.json",
+      "sha256": "b293a30fdf95b5d146ee752bfafb822cd61bd3409082d5334a5e0465f45dff52"
+    },
+    "e004_status": "INCOMPLETE",
+    "e005_status": "INCOMPLETE",
+    "e005_validation": {
+      "path": "results/phase1a/main-seed43/run_validation.json",
+      "sha256": "68256b8788030eb59308bba76d421b91803c558fc6e66d40049bcd67a3ac838b"
+    },
+    "e006_closure": {
+      "path": "authorization/phase1a_training_v0.4.1_e006.closure.json",
+      "sha256": "1710ee407c7a1f60f9438e51c75899f4482eeae2fa422fff0f80ebaab72e4758"
+    },
+    "e006_status": "closed_unused"
+  },
+  "iid_ood_isolation": {
+    "d1_splits": {
+      "train": 240,
+      "validation_iid": 120
+    },
+    "development_diagnostic_present": false,
+    "evaluation_role_isolation": "validation_iid only",
+    "ood_directories_present": [],
+    "ood_generated": false
+  },
+  "initial_worktree_clean": true,
+  "preflight_own_untracked_artifacts_ignored": [
+    "?? results/phase1a/recovery_evaluation/"
+  ],
+  "recovery_runs": {
+    "42": {
+      "checkpoint_sha256": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+      "checkpoint_step": 2500,
+      "experiment": "R001",
+      "manifest_status": "completed",
+      "optimizer_state_entries": 16,
+      "optimizer_step_values": [
+        2500
+      ],
+      "scheduler_last_task_result": 0,
+      "scheduler_trigger_count": 0,
+      "stderr_empty": true,
+      "stdout_completed": true,
+      "wrapper_exit_code": 0,
+      "wrapper_exit_code_null_annotated": true
+    },
+    "43": {
+      "checkpoint_sha256": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "checkpoint_step": 2500,
+      "experiment": "R002",
+      "manifest_status": "completed",
+      "optimizer_state_entries": 16,
+      "optimizer_step_values": [
+        2500
+      ],
+      "scheduler_last_task_result": 0,
+      "scheduler_trigger_count": 0,
+      "stderr_empty": true,
+      "stdout_completed": true,
+      "wrapper_exit_code": 0,
+      "wrapper_exit_code_null_annotated": false
+    },
+    "44": {
+      "checkpoint_sha256": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128",
+      "checkpoint_step": 2500,
+      "experiment": "R003",
+      "manifest_status": "completed",
+      "optimizer_state_entries": 16,
+      "optimizer_step_values": [
+        2500
+      ],
+      "scheduler_last_task_result": 0,
+      "scheduler_trigger_count": 0,
+      "stderr_empty": true,
+      "stdout_completed": true,
+      "wrapper_exit_code": 0,
+      "wrapper_exit_code_null_annotated": false
+    }
+  },
+  "runtime_split": {
+    "ordered_graph_ids_sha256": "bcb236d2f4df94ed5b72e876f10981a752504540584dd30ffb63ddcc4bb179e9",
+    "roles": [
+      "optimization"
+    ],
+    "selected_indices": [
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359
+    ],
+    "unique_rows": 120
+  },
+  "status": "PASS_READY_FOR_HELDOUT_AUTHORIZATION",
+  "training_view": {
+    "contains_validation_graphs": false,
+    "content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "exact_d1_train_projection": true,
+    "graphs": 240,
+    "manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+    "roles": {
+      "internal_tune": 48,
+      "optimization": 192
+    }
+  },
+  "validation_split": {
+    "arcs_max": 192,
+    "arcs_min": 2,
+    "directed": 13,
+    "families": {
+      "barabasi_albert": 15,
+      "cycle": 2,
+      "directed_dag": 13,
+      "disconnected": 16,
+      "erdos_renyi": 16,
+      "grid": 6,
+      "isolated": 2,
+      "path": 2,
+      "tie": 13,
+      "tree": 20,
+      "watts_strogatz": 15
+    },
+    "nodes_max": 32,
+    "nodes_min": 8,
+    "ordered_graph_count": 120,
+    "ordered_graph_ids_sha256": "bcb236d2f4df94ed5b72e876f10981a752504540584dd30ffb63ddcc4bb179e9",
+    "split": "validation_iid",
+    "undirected": 107,
+    "unique_graph_ids": 120,
+    "unreachable_graphs": 35
+  }
+}

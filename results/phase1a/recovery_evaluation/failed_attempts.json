@@ -1,0 +1,23 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "seed": 42,
+      "experiment": "R001",
+      "checkpoint_sha256": "12d57434f2cc5d7adb76337899129c67d29c310ed6ee127c6eaf6e18f9bf0fc6",
+      "split": "validation_iid",
+      "graphs": 120,
+      "stage": "after the single evaluate_split forward pass; during per-graph evidence assembly",
+      "error_type": "RuntimeError",
+      "error_message": "expand(CPUBoolType{[1, 1, 14]}, size=[14, 14]): the number of sizes provided (2) must be greater or equal to the number of dimensions in the tensor (3)",
+      "cause": "implementation bug in the intervention-count mask expansion",
+      "metrics_observed": false,
+      "result_written": false,
+      "arrays_written": false,
+      "checkpoint_graph_inference_passes": 120,
+      "used_for_selection": false,
+      "disposition": "preserved; corrected mask implementation before retry; attempt not included as primary evidence"
+    }
+  ],
+  "note": "Attempt 1 failed after model forward but before any metric was inspected or serialized. Attempt 2 is the sole primary result for R001. No checkpoint, threshold, or split selection used attempt 1."
+}
