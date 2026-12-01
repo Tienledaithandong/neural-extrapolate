@@ -44,7 +44,7 @@ def test_recovery_protocol_hash_and_historical_bindings_are_frozen() -> None:
         '4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09'
     )
     assert file_sha256(V050) == (
-        'd81113769bc98f8e8bc3762bcce14b9230c1c46345ab50afc8e186e8c8b7e254'
+        'ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc'
     )
     view = json.loads(VIEW.read_text(encoding='utf-8'))
     assert view['protocol_sha256'] == file_sha256(V041)

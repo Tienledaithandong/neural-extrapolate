@@ -48,7 +48,7 @@ training source; it adds zero generated graph instances.
 
 A separately authorized fixed-budget recovery candidate is prepared as
 `configs/phase1a/proposed_protocol_v0.5.0.json` (SHA-256
-`d81113769bc98f8e8bc3762bcce14b9230c1c46345ab50afc8e186e8c8b7e254`), with
+`ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc`), with
 three 2,500-step runs (seeds 42/43/44), final step-2,500 checkpoints, and a
 7,500-step / 5,400-second budget request. It is **not approved**; no recovery
 training, formal held-out evaluation, D2/D3 generation, GPU work, or OOD access

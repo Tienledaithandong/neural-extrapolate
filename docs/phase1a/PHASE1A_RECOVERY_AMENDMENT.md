@@ -39,7 +39,7 @@ The recovery protocol fixes the primary checkpoint **before any new training**: 
 
 ## 3. Protocol v0.5.0 changes
 
-File: `configs/phase1a/proposed_protocol_v0.5.0.json`; SHA-256 `d81113769bc98f8e8bc3762bcce14b9230c1c46345ab50afc8e186e8c8b7e254`.
+File: `configs/phase1a/proposed_protocol_v0.5.0.json`; SHA-256 `ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc`.
 
 Only these protocol changes are made:
 
