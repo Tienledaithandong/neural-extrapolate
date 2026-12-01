@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-12-01T04:37:03.778603+00:00",
+  "fixed_budget_tests": [
+    "test_fixed_budget_ignores_early_ranking_and_preserves_final_checkpoint",
+    "test_fixed_budget_refuses_a_lower_step_cap"
+  ],
+  "generation_hash_test": "test_recovery_protocol_binds_historical_generation_hash_separately",
+  "historical_integrity": "results/phase1a/recovery_preparation/integrity.json PASS",
+  "mypy": {
+    "command": "python -m mypy src tests experiments/phase1a/probe_matching_determinism.py experiments/phase1a/extract_train_view.py experiments/phase1a/run_training.py",
+    "files": 44,
+    "status": "PASS"
+  },
+  "new_optimizer_steps": 0,
+  "new_training_runs": 0,
+  "protocol_tests": [
+    "test_recovery_protocol_is_fixed_and_separately_bound",
+    "test_recovery_protocol_hash_and_historical_bindings_are_frozen",
+    "test_candidate_authorizations_are_independent_and_not_executable"
+  ],
+  "pytest": {
+    "command": "python -m pytest -q",
+    "failed": 0,
+    "passed": 115,
+    "seconds": 44.66
+  },
+  "ruff": {
+    "command": "python -m ruff check .",
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "tested_source_commit": "331e87b81377d873f21a5e93b3b91f7f67115072",
+  "thread_probe": {
+    "cuda_visible_devices": "-1",
+    "inter_op": 8,
+    "intra_op": 8,
+    "mkl": "8",
+    "omp": "8"
+  }
+}

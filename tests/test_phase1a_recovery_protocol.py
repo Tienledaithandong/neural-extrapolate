@@ -51,3 +51,25 @@ def test_recovery_protocol_hash_and_historical_bindings_are_frozen() -> None:
     assert view['parent']['content_sha256'] == (
         'eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c'
     )
+
+
+def test_candidate_authorizations_are_independent_and_not_executable() -> None:
+    protocol_hash = file_sha256(V050)
+    expected = {'r001': 42, 'r002': 43, 'r003': 44}
+    for name, seed in expected.items():
+        path = REPO / f'authorization/phase1a_recovery_{name}.candidate.json'
+        auth = json.loads(path.read_text(encoding='utf-8'))
+        assert auth['human_approved'] is False
+        assert auth['execution_approval_recorded'] is False
+        assert auth['training'] is False
+        assert auth['dataset_access'] is False
+        assert auth['protocol_sha256'] == protocol_hash
+        assert auth['max_optimizer_steps'] == 2500
+        assert auth['required_completion_steps'] == 2500
+        assert auth['cpu_math_threads'] == 8
+        assert auth['device'] == 'cpu'
+        assert auth['precision'] == 'FP32'
+        assert auth['approved_seeds'] == [seed]
+        assert auth['output'] == f'results/phase1a/recovery-{name}'
+        assert auth['ood_generation'] is False
+        assert auth['ood_evaluation'] is False

@@ -64,6 +64,8 @@ Training may open only `data/phase1a/v0.4.1-d1-train-view`. The v0.5.0 loader bi
 - parent D1 content and manifest hashes above;
 - training-view content and manifest hashes above.
 
+Implementation commit: `331e87b81377d873f21a5e93b3b91f7f67115072`. Candidate templates are `authorization/phase1a_recovery_r001.candidate.json`, `...r002...`, and `...r003...`; all approval flags are false, so they are not executable authorizations. Each independently approved run must be reissued at its final path.
+
 Each recovery run requires its own authorization file. The authorization must set: `protocol_sha256` = v0.5.0 hash; `dataset_generation_protocol_sha256` = `4f0c...`; the four dataset/view hashes; `human_approved=true`; `execution_approval_recorded=true`; `training=true`; `dataset_access=true`; one approved seed; `authorized_runs=1`; `approved_stages=["main"]`; `max_optimizer_steps=2500`; `cpu_math_threads=8`; `device="cpu"`; `precision="FP32"`; `max_training_command_seconds=1800`; `gpu_authorized=false`; `ood_generation=false`; `ood_evaluation=false`; and the recovery source commit.
 
 ## 5. Resource budget
@@ -78,7 +80,7 @@ The recovery campaign requests **separate** approval for:
 | Per-run wall limit | 1,800 s |
 | New checkpoint storage ceiling | 100 MB |
 
-The 100 MB ceiling covers the aggregate final checkpoints for R001–R003 only. Historical checkpoints are preserved outside this new ceiling. These runs are a new Phase 1A-R budget and do **not** consume or reinterpret the original six-run budget.
+The 100 MB ceiling covers the aggregate final checkpoints for R001–R003 only. Historical checkpoints are preserved outside this new ceiling; their aggregate is 2,646,857 bytes. These runs are a new Phase 1A-R budget and do **not** consume or reinterpret the original six-run budget. If all three complete, cumulative confirmed optimizer steps will be **20,000** (supported upper bound 21,000).
 
 ## 6. Held-out evaluation rules (prospective)
 

@@ -1,0 +1,96 @@
+{
+  "authorization_candidates": {
+    "r001": {
+      "human_approved": false,
+      "path": "authorization/phase1a_recovery_r001.candidate.json",
+      "sha256": "b4cf921cc5f9e958c597a6b1433027c53c61d546b70729d3a4fae97d93152ce4",
+      "training": false
+    },
+    "r002": {
+      "human_approved": false,
+      "path": "authorization/phase1a_recovery_r002.candidate.json",
+      "sha256": "e023a46f63bfbd67a857d7d47871a19070dfaef2a41c355c97117a20c20c230a",
+      "training": false
+    },
+    "r003": {
+      "human_approved": false,
+      "path": "authorization/phase1a_recovery_r003.candidate.json",
+      "sha256": "74e5b7f061671406a8b8182d3b7cbda0e19cfd5a958b5bfc1e0f8b65f0b13630",
+      "training": false
+    }
+  },
+  "authorization_candidates_valid_for_execution": false,
+  "blocking_approvals": [
+    "v0.5.0 protocol hash ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+    "3 new launches / 7,500 optimizer steps / 5,400 seconds / 100 MB"
+  ],
+  "checked_at_utc": "2026-12-01T04:35:34.106055+00:00",
+  "d2_d3_ood_directories_present": [],
+  "dataset_directories_present": [
+    "v0.4.0-d0",
+    "v0.4.1-d0",
+    "v0.4.1-d1",
+    "v0.4.1-d1-train-view"
+  ],
+  "deadline_supervisor": {
+    "registered_seconds": 1800,
+    "synthetic_probe_exit_code": 1,
+    "synthetic_probe_timed_out": true,
+    "synthetic_probe_timeout_seconds": 1
+  },
+  "environment": {
+    "cpu": {
+      "logical_processors": 16,
+      "name": "AMD Ryzen 7 7840H w/ Radeon 780M Graphics",
+      "physical_cores": 8
+    },
+    "cpu_math_threads_required": 8,
+    "cuda_initialized": false,
+    "cuda_visible_devices": "-1",
+    "gpu_authorized": false,
+    "mkl_num_threads": "8",
+    "omp_num_threads": "8",
+    "os": {
+      "architecture": "64-bit",
+      "caption": "Microsoft Windows 11 Pro",
+      "version": "10.0.22621"
+    },
+    "platform": "Windows-11-10.0.22621-SP0",
+    "python_version": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "supervisor": {
+      "deadline_seconds": 1800,
+      "synthetic_timeout_exit_code": 1,
+      "task_scheduler_available": true
+    },
+    "task_scheduler_start_type": "Automatic",
+    "task_scheduler_status": "Running",
+    "torch_inter_op_threads": 8,
+    "torch_intra_op_threads": 8,
+    "torch_version": "2.11.0+cu128"
+  },
+  "non_training_python_processes_observed": 1,
+  "not_performed": [
+    "training",
+    "neural evaluation",
+    "GPU work",
+    "OOD access",
+    "dataset generation"
+  ],
+  "output_directories": {
+    "results/phase1a/recovery-r001": false,
+    "results/phase1a/recovery-r002": false,
+    "results/phase1a/recovery-r003": false
+  },
+  "protocol_v041": {
+    "file": "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09"
+  },
+  "protocol_v050": {
+    "file": "configs/phase1a/proposed_protocol_v0.5.0.json",
+    "sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc"
+  },
+  "readiness": "Protocol and budget approval required; no training command may be launched from this candidate state.",
+  "source_commit": "331e87b81377d873f21a5e93b3b91f7f67115072",
+  "status": "READY_FOR_APPROVAL_NOT_EXECUTION",
+  "training_processes": []
+}

@@ -1,0 +1,71 @@
+{
+  "campaign": "phase1a-v0.4.1-main-training",
+  "closed_at_utc": "2026-12-01T04:37:03.770850+00:00",
+  "counters": {
+    "accepted_formal_graphs": 372,
+    "confirmed_optimizer_steps": 12500,
+    "d2_d3_generations": 0,
+    "formal_neural_diagnostic_evaluations": 0,
+    "formal_neural_iid_evaluations": 0,
+    "gpu_experiments": 0,
+    "ood_accesses": 0,
+    "optimizer_steps_upper_bound": 13500,
+    "training_runs_started": 5
+  },
+  "e004_e005_checkpoints": "preserved descriptive development evidence; not normally completed runs; no rerun/resume/overwrite",
+  "e006_closure": "sidecar record; original authorization preserved byte-identical; not executable as an approved run",
+  "experiments": {
+    "E001": {
+      "checkpoint_sha256": "ba0c1bf3f47472a5c08aecd19ed40f4bb19a444fcfee287fd79b36f0295c567a",
+      "status": "PASS_TINY_D0",
+      "steps": 500
+    },
+    "E002": {
+      "checkpoint_sha256": "2b469c2f9b07da695d84e810142312e9609f25131d9096ec3cfe5d2bcde8757f",
+      "status": "PASS_TINY_D0",
+      "steps": 500
+    },
+    "E003": {
+      "checkpoint_sha256": "40e9c3afcf0fda75b8e91900d2dc1f575003aacf394d865a619b0d284adbd82d",
+      "status": "PASS_TINY_D0",
+      "steps": 500
+    },
+    "E004": {
+      "checkpoint_sha256": "0d8e738059fedfffbb4aeb3068acb8716801112f310756c241121cc377dab926",
+      "confirmed_steps": 2500,
+      "status": "INCOMPLETE_EXTERNAL_INTERRUPTION",
+      "step_range": [
+        2500,
+        3000
+      ]
+    },
+    "E005": {
+      "checkpoint_sha256": "94b88b230a522bef2692f2dc62f5bcc633c244a22aace48f6a038320c45fa3e2",
+      "confirmed_steps": 8500,
+      "status": "INCOMPLETE_WALL_LIMIT",
+      "step_range": [
+        8500,
+        9000
+      ]
+    },
+    "E006": {
+      "authorization_sha256": "66369d86d51bd29d24882cf61a74cd3a6039886a0f4a4be776dd9185ad53c43d",
+      "closure_sha256": "1710ee407c7a1f60f9438e51c75899f4482eeae2fa422fff0f80ebaab72e4758",
+      "status": "NOT_RUN",
+      "steps": 0
+    }
+  },
+  "g5": "PASS 3/3 seeds",
+  "original_g6_g7": "UNEVALUATED; no retroactive PASS",
+  "recovery_campaign": {
+    "id": "phase1a-r",
+    "optimizer_steps": 0,
+    "protocol": "configs/phase1a/proposed_protocol_v0.5.0.json",
+    "protocol_sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+    "runs": 0,
+    "status": "CANDIDATE_PENDING_APPROVAL"
+  },
+  "review_evidence_sha256": "db17a14b91a63c482c262e277339a68f6be4ce0df8135e7fe54e3cee1b755caa",
+  "source_commit": "cd7d9b1d16710403c2e14f16cc3486ef8c980d9d",
+  "status": "INCOMPLETE"
+}

@@ -1,0 +1,102 @@
+{
+  "authorizations": {
+    "E006_closure": {
+      "bytes": 744,
+      "sha256": "1710ee407c7a1f60f9438e51c75899f4482eeae2fa422fff0f80ebaab72e4758"
+    },
+    "E006_original": {
+      "bytes": 1920,
+      "sha256": "66369d86d51bd29d24882cf61a74cd3a6039886a0f4a4be776dd9185ad53c43d"
+    }
+  },
+  "checked_at_utc": "2026-12-01T04:34:08.494477+00:00",
+  "checkpoints": {
+    "E001": {
+      "bytes": 529269,
+      "sha256": "ba0c1bf3f47472a5c08aecd19ed40f4bb19a444fcfee287fd79b36f0295c567a"
+    },
+    "E002": {
+      "bytes": 529269,
+      "sha256": "2b469c2f9b07da695d84e810142312e9609f25131d9096ec3cfe5d2bcde8757f"
+    },
+    "E003": {
+      "bytes": 529269,
+      "sha256": "40e9c3afcf0fda75b8e91900d2dc1f575003aacf394d865a619b0d284adbd82d"
+    },
+    "E004": {
+      "bytes": 529525,
+      "sha256": "0d8e738059fedfffbb4aeb3068acb8716801112f310756c241121cc377dab926"
+    },
+    "E005": {
+      "bytes": 529525,
+      "sha256": "94b88b230a522bef2692f2dc62f5bcc633c244a22aace48f6a038320c45fa3e2"
+    }
+  },
+  "d0": {
+    "content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+    "files": {
+      "inputs.npz": "53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64",
+      "targets.npz": "3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f"
+    },
+    "manifest_sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+    "path": "data/phase1a/v0.4.1-d0"
+  },
+  "d1_parent": {
+    "content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "files": {
+      "inputs.npz": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+      "targets.npz": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+    },
+    "manifest_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+    "path": "data/phase1a/v0.4.1-d1"
+  },
+  "d2_d3_generations": 0,
+  "g5": {
+    "evidence": {
+      "bytes": 4346,
+      "sha256": "3ee68736a967ca9aaf4186d6eafb9bc079def7b863a9d42c6d37e2792d0df4b2"
+    },
+    "summary": {
+      "bytes": 15523,
+      "sha256": "2d0ce58b22b2befce78bc2af4aab718a26ebaf17a0ac39c7dd5032552ada7c98"
+    }
+  },
+  "historical_diff_paths": [],
+  "historical_paths_unchanged_since_source_commit": true,
+  "historical_source_commit": "cd7d9b1d16710403c2e14f16cc3486ef8c980d9d",
+  "implementation_commit": "331e87b81377d873f21a5e93b3b91f7f67115072",
+  "method": "SHA-256 of frozen protocol, manifests, dataset files, checkpoints, review evidence, and E006 records; no model training or neural evaluation.",
+  "ood_accesses": 0,
+  "protocol_v041": {
+    "bytes": 27178,
+    "file": "configs/phase1a/proposed_protocol_v0.4.1.json",
+    "sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09"
+  },
+  "protocol_v050": {
+    "bytes": 31760,
+    "file": "configs/phase1a/proposed_protocol_v0.5.0.json",
+    "sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc"
+  },
+  "review_evidence": {
+    "bytes": 2170,
+    "file": "results/phase1a/main-training-review/evidence.json",
+    "sha256": "db17a14b91a63c482c262e277339a68f6be4ce0df8135e7fe54e3cee1b755caa"
+  },
+  "review_integrity": {
+    "approved_files": 82,
+    "bytes": 4339,
+    "file": "results/phase1a/main-training-review/integrity.json",
+    "sha256": "9c13ac2b0f9344af695b05a290072c733c9a3e4a028dbd3d7158a73f510d45ee",
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "training_view": {
+    "content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "files": {
+      "inputs.npz": "687b24b560a0e844bd854baea434cfd52e77113dd1146a5436d20b5a336e4fe9",
+      "targets.npz": "f4cb8090a64b197a7df5def433574816b34e8ae3e484707f5a1f268646698521"
+    },
+    "manifest_sha256": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+    "path": "data/phase1a/v0.4.1-d1-train-view"
+  }
+}
