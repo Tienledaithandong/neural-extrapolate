@@ -9,6 +9,9 @@ results/phase1a/s001-stress/*.json -text
 results/phase1a/s001-stress/**/*.json -text
 results/phase1a/s001-stress/**/*.jsonl -text
 configs/phase1a/m001_invariants_v0.1.0.json -text
+configs/phase1a/m002_invariants_v0.1.0.json -text
+results/phase1a/m002-invariants/**/*.json -text
+results/phase1a/m002-invariants/**/*.jsonl -text
 results/phase1a/m001-invariants/**/*.json -text
 results/phase1a/m001-invariants/**/*.jsonl -text
 results/phase1a/v0.4.1_d1/symbolic.json -text

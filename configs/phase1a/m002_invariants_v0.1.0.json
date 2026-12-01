@@ -1,0 +1,232 @@
+{
+  "protocol_id": "phase1a-m002-invariants-v0.1.0",
+  "title": "M002 mechanistic analysis recovery",
+  "status": "FROZEN_FOR_SINGLE_M002_EXECUTION",
+  "base_evidence_commit": "51c485d",
+  "scientific_status": "development_only_mechanistic_investigation",
+  "authorization_id": "phase1a-m002-invariants-v0.1.0",
+  "claim_boundary": {
+    "confirmatory_ood": false,
+    "phase1a_pass": false,
+    "d3_acceptance": false,
+    "predictor_fitting": false,
+    "learned_probe_fitting": false,
+    "intervention_experiments": false,
+    "new_graph_generation": false,
+    "larger_graph_stress": false,
+    "training": false,
+    "gpu": false,
+    "reserved_ood_access": false
+  },
+  "historical_m001": {
+    "protocol_sha256": "96e4fda2ca76d28e7261892b624e09afa6bd28435bc1faadad9b761290f529ed",
+    "authorization_sha256": "e1f2ac6a568edc7d19a539a8f42db601861e636191d6672a241ac4d8d8434bda",
+    "status": "INCONCLUSIVE",
+    "autonomous_graph_rollouts_charged": 6,
+    "model_forward_calls_charged": 1,
+    "valid_traces": 0,
+    "unused_rollouts": 12,
+    "unused_forward_calls": 2,
+    "seed_42_rerun": false,
+    "failure": "post-forward [B,1,N] validation mask defect; trace not persisted"
+  },
+  "frozen_identities": {
+    "s001": {
+      "protocol_sha256": "16091f1a85618f182f820fc12b4edb31b087f2cefe64f3592d32ef8e016530d6",
+      "dataset_content_sha256": "482a4270c0723233b3da08a004408caddb7e68b776aaa40af7404994aa3e010d",
+      "inputs_sha256": "69bdca1efcc1e92896423f2af40f0b29d5c71cc7be78d87a39908389aa81d699",
+      "targets_sha256": "a626b81a942dc18ccaa23179526d082648df3866eb67ef2179a77295cd57ac6a",
+      "manifest_sha256": "7209798e2ca50f2fea54ef4703936392d8527eab22c9f3e792e1c95fe9ac4cc5",
+      "rooted_order_sha256": "f650b38fd3facb93c1c7a4cc0f3ef5a7a1921e402954ac04612bfefe62efaf34"
+    },
+    "d2": {
+      "manifest_sha256": "dd81e35d5d86f5c8e7b2da110efb459fb82481d9b781ec117ea4c75e65c6c107",
+      "dataset_content_sha256": "b75f4f07f163cd3e8304fb294702c6ef2529eb0519cf7d026431b91eb58a5e1f",
+      "inputs_sha256": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+      "targets_sha256": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903",
+      "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09"
+    },
+    "recovery_protocol_sha256": "ae33e35f986406478cc1614ca7f30e5fcb96aa0914d42119c3030ec4042eb9dc",
+    "checkpoints": {
+      "43": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "44": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128"
+    },
+    "checkpoint_step": 2500,
+    "training_view_manifest_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+    "training_view_content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+    "checkpoint_convention": "results/phase1a/recovery-r002 and recovery-r003/checkpoint.pt; step=2500; stage=main"
+  },
+  "instances": [
+    {
+      "rank": 1,
+      "graph_id": "s001-path-032-s000",
+      "dataset": "s001",
+      "source": 0,
+      "label": "S001 path 32, endpoint source",
+      "instance_sha256": "0ff0b194f5f0fa02a40f06dc775ef6471d8c2485fb79e642056b3dfc81acd145",
+      "structure_sha256": "b1faf1ee14916121ec8b90b38818c06b7cc990ca12a1f310e199ee0153228601",
+      "num_nodes": 32,
+      "convergence_step": 32
+    },
+    {
+      "rank": 2,
+      "graph_id": "s001-path-032-s015",
+      "dataset": "s001",
+      "source": 15,
+      "label": "S001 path 32, middle source",
+      "instance_sha256": "2aeb9b8df6379ef69d3a4d2e1195c003628d7d6a305651b4a329a84526b0648c",
+      "structure_sha256": "b1faf1ee14916121ec8b90b38818c06b7cc990ca12a1f310e199ee0153228601",
+      "num_nodes": 32,
+      "convergence_step": 17
+    },
+    {
+      "rank": 3,
+      "graph_id": "s001-path-256-s000",
+      "dataset": "s001",
+      "source": 0,
+      "label": "S001 path 256, endpoint source",
+      "instance_sha256": "742c7194ca6773ca3fdbd7a4d870ad2b8d05feef41404799cb2d054a52dc0824",
+      "structure_sha256": "22e5d105c749417f16baaf35d6d5304ff4297e7173270d86293408b56a0e5703",
+      "num_nodes": 256,
+      "convergence_step": 256
+    },
+    {
+      "rank": 4,
+      "graph_id": "s001-tree-128-d016-backbone_root",
+      "dataset": "s001",
+      "source": 0,
+      "label": "S001 tree 128, root source, depth 16",
+      "instance_sha256": "304d126b7790101cfc763fedb524e3debc2d945f7d811a18ee3b220b52ed6353",
+      "structure_sha256": "2272ca5217f386124d07955aa31252a77486e8cc09989dc5ad601acdb5699c2f",
+      "num_nodes": 128,
+      "convergence_step": 17
+    },
+    {
+      "rank": 5,
+      "graph_id": "phase1a-development_diagnostic-0098-directed_dag",
+      "dataset": "d2",
+      "source": 1,
+      "label": "Lexicographically first D2 directed DAG",
+      "instance_sha256": "7072eb7cdaba963cd92f6260f3eb245b89bea78d5046e88d97094be2d8daa3cc",
+      "structure_sha256": "074afe8ef2827d3a2ca59c144b6ab2add9e7bbb6db0dc3636a9c611d915215d3",
+      "num_nodes": 16,
+      "convergence_step": 12
+    },
+    {
+      "rank": 6,
+      "graph_id": "phase1a-development_diagnostic-0068-isolated",
+      "dataset": "d2",
+      "source": 10,
+      "label": "Lexicographically first D2 isolated-family graph with an unreachable node",
+      "instance_sha256": "729d4f5d5b19a67049cc42ac1c4171c615c42600f037c140813bd4e2d775cb81",
+      "structure_sha256": "7fc0c7bf265a53b6eaf43151a17ffee6e6924ec9fddd29f35c91abc84a615413",
+      "num_nodes": 25,
+      "convergence_step": 14,
+      "unreachable_nodes": 1
+    }
+  ],
+  "execution": {
+    "mode": "autonomous",
+    "instances_per_seed": 6,
+    "seeds": [
+      43,
+      44
+    ],
+    "planned_autonomous_rollouts": 12,
+    "batched_rollout_calls": 2,
+    "model_forward_calls": 2,
+    "oracle_rollouts": 0,
+    "permutation_rollouts": 0,
+    "repeat_inference": 0,
+    "optimizer_steps": 0,
+    "recurrent_rounds": 256,
+    "instance_rounds_per_call": 1536,
+    "device": "cpu",
+    "precision": "FP32",
+    "cpu_math_threads": 8
+  },
+  "budget": {
+    "new_autonomous_graph_rollouts": 12,
+    "model_forward_calls": 2,
+    "oracle_graph_rollouts": 0,
+    "permutation_rollouts": 0,
+    "repeat_inference": 0,
+    "optimizer_steps": 0,
+    "new_graphs": 0,
+    "predictor_fits": 0,
+    "learned_probe_fits": 0,
+    "intervention_experiments": 0,
+    "gpu_experiments": 0,
+    "ood_accesses": 0
+  },
+  "resource_limits": {
+    "max_command_wall_seconds": 300,
+    "max_monitored_process_tree_working_set_bytes": 4294967296,
+    "monitor_interval_milliseconds": 50
+  },
+  "preflight": {
+    "required": true,
+    "synthetic_end_to_end": true,
+    "fault_injection_after_persistence": true,
+    "offline_validation_without_model_call": true,
+    "artifact": "results/phase1a/m002-invariants/preflight/summary.json"
+  },
+  "tracing": {
+    "storage": "compressed NPZ flat valid node-round tensors plus selected-node trajectories; written before validation",
+    "hidden_states_before_after": true,
+    "explicit_features": true,
+    "encoded_states": false,
+    "messages": true,
+    "aggregate_messages": true,
+    "gru_gates": true,
+    "raw_logits": true,
+    "auxiliary_logits": true,
+    "corrected_states": true,
+    "derived_frontier": true,
+    "node_and_round_masks": true,
+    "graph_and_checkpoint_identity": true
+  },
+  "trace_schema": {
+    "flat_index": "[P,3] int32 (graph,round,local_node)",
+    "flat_hidden_before": "[P,64] float32",
+    "flat_hidden_after": "[P,64] float32",
+    "flat_aggregate": "[P,64] float32",
+    "flat_gates": "[P,3,64] float32 reset/update/new",
+    "flat_features": "[P,3] float32 [v,f,s]",
+    "flat_logits": "[P,2] float32 visited,aux_frontier",
+    "raw_predictions": "[B,T,N] and [B,257,N] target arrays",
+    "P": "sum_b n_b * min(n_b+1,256)"
+  },
+  "analysis_plan": {
+    "class_label": "phase (pre-convergence or post-convergence) | visited | frontier | source | reachable; source is retained as a separate bit and never collapsed into visited",
+    "hidden_statistics": [
+      "count",
+      "coordinate min/max/mean/std",
+      "hidden norm",
+      "within-class RMS radius",
+      "between-class centroid distances",
+      "visited logit and signed margin distributions",
+      "pre/post-convergence separation"
+    ],
+    "stability": [
+      "per-round hidden delta norm",
+      "post-convergence delta norm",
+      "GRU reset/update/candidate statistics",
+      "selected-node trajectories",
+      "class-box persistence across consecutive rounds"
+    ],
+    "message_analysis": [
+      "incoming-neighborhood emptiness",
+      "receiver symbolic class",
+      "reachability",
+      "visited/frontier/source predecessor existence",
+      "visited and frontier predecessor counts bucketed at 0/1/2+",
+      "aggregate norm by condition",
+      "per-edge message norm by condition"
+    ],
+    "sound_bound": "Real-arithmetic interval and Lipschitz diagnostics on one checkpoint; no outward rounding or certified FP32 arithmetic is available, so any positive result is conditional and any negative result is described as inconclusive rather than a model failure.",
+    "disposition_rule": "CERTIFIED_RESTRICTED_INVARIANT only if a finite empirically anchored invariant box is mapped into itself with checked real-arithmetic inequalities on all six instances and all three seeds and the decoder margin is proved positive; EMPIRICAL_INVARIANT_CANDIDATE if classes are separated and post-convergence states are stable without such a proof; PARTIAL_MECHANISTIC_EVIDENCE if only part of the mechanism is supported; INCONCLUSIVE otherwise."
+  },
+  "analysis_plan_note": "Two seeds only; no three-seed replication; source retained separately; transient and post-convergence statistics reported separately; no learned probes.",
+  "disposition_rule": "CERTIFIED_RESTRICTED_INVARIANT only if a finite invariant box maps into itself with checked real-arithmetic inequalities on both seeds and the decoder margin is proved positive; EMPIRICAL_INVARIANT_CANDIDATE if classes are separated and post-convergence states are stable without such proof; PARTIAL_MECHANISTIC_EVIDENCE if only part of the mechanism is supported; INCONCLUSIVE otherwise."
+}

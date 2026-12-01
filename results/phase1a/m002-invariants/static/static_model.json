@@ -1,0 +1,382 @@
+{
+  "checkpoints": {
+    "43": {
+      "checkpoint_sha256": "72aed54f95ff92f65b72a254551681fc4c9f3599f5a53947858210d13f207fc5",
+      "encoder_lipschitz_product": 4.614961837934629,
+      "frontier_head_spectral_norm": 2.3000433444976807,
+      "gru_gate_spectral_norms": {
+        "new_hh": 3.703909158706665,
+        "new_ih": 3.384357213973999,
+        "reset_hh": 4.553101539611816,
+        "reset_ih": 3.9195802211761475,
+        "update_hh": 5.823345184326172,
+        "update_ih": 6.949148654937744
+      },
+      "message_lipschitz_product": 14.553803144258382,
+      "trainable_parameters": 42498,
+      "visited_head_spectral_norm": 2.415041446685791,
+      "weights": {
+        "encoder.0": {
+          "bias_max": 0.10301703214645386,
+          "bias_mean": 0.014585284516215324,
+          "bias_min": -0.031965550035238266,
+          "parameters": 256,
+          "rank": 3,
+          "shape": [
+            64,
+            3
+          ],
+          "spectral_norm": 1.7502714395523071,
+          "weight_l2": 2.674455165863037,
+          "weight_max": 0.34131887555122375,
+          "weight_mean": 0.030003419145941734,
+          "weight_min": -0.32570919394493103,
+          "weight_std": 0.19066593050956726,
+          "weight_zero_fraction": 0.0
+        },
+        "encoder.2": {
+          "bias_max": 0.12135328352451324,
+          "bias_mean": 0.016096852719783783,
+          "bias_min": -0.03754333406686783,
+          "parameters": 4160,
+          "rank": 64,
+          "shape": [
+            64,
+            64
+          ],
+          "spectral_norm": 2.636712074279785,
+          "weight_l2": 8.577957153320312,
+          "weight_max": 1.3468807935714722,
+          "weight_mean": 0.010835442692041397,
+          "weight_min": -0.6208462119102478,
+          "weight_std": 0.13359187543392181,
+          "weight_zero_fraction": 0.0
+        },
+        "expected_parameters": 42498,
+        "frontier_head": {
+          "bias_max": -0.0610077828168869,
+          "bias_mean": -0.0610077828168869,
+          "bias_min": -0.0610077828168869,
+          "parameters": 65,
+          "rank": 1,
+          "shape": [
+            1,
+            64
+          ],
+          "spectral_norm": 2.3000433444976807,
+          "weight_l2": 2.3000433444976807,
+          "weight_max": 0.5177720189094543,
+          "weight_mean": -0.0227279681712389,
+          "weight_min": -0.48056522011756897,
+          "weight_std": 0.2866056561470032,
+          "weight_zero_fraction": 0.0
+        },
+        "gru.bias_hh_l0": {
+          "l2": 2.94661808013916,
+          "max": 0.9975268840789795,
+          "mean": -0.0028023149352520704,
+          "min": -1.1782277822494507,
+          "parameters": 192,
+          "shape": [
+            192
+          ],
+          "std": 0.21263538300991058,
+          "zero_fraction": 0.0
+        },
+        "gru.bias_ih_l0": {
+          "l2": 2.892503499984741,
+          "max": 0.9975268840789795,
+          "mean": -0.0020814884919673204,
+          "min": -1.1782277822494507,
+          "parameters": 192,
+          "shape": [
+            192
+          ],
+          "std": 0.20873808860778809,
+          "zero_fraction": 0.0
+        },
+        "gru.weight_hh_l0": {
+          "l2": 13.558446884155273,
+          "max": 0.824256181716919,
+          "mean": 0.0022997516207396984,
+          "min": -0.6342712044715881,
+          "parameters": 12288,
+          "rank": 64,
+          "shape": [
+            192,
+            64
+          ],
+          "spectral_norm": 8.076476097106934,
+          "std": 0.12229044735431671,
+          "zero_fraction": 0.0
+        },
+        "gru.weight_ih_l0": {
+          "l2": 14.398301124572754,
+          "max": 1.0110400915145874,
+          "mean": -0.017692886292934418,
+          "min": -1.7302110195159912,
+          "parameters": 12864,
+          "rank": 67,
+          "shape": [
+            192,
+            67
+          ],
+          "spectral_norm": 7.410439968109131,
+          "std": 0.12570823729038239,
+          "zero_fraction": 0.0
+        },
+        "message.0": {
+          "bias_max": 0.07315541058778763,
+          "bias_mean": 0.002340679056942463,
+          "bias_min": -0.03418363258242607,
+          "parameters": 8256,
+          "rank": 64,
+          "shape": [
+            64,
+            128
+          ],
+          "spectral_norm": 3.33048939704895,
+          "weight_l2": 10.22575855255127,
+          "weight_max": 0.7278155088424683,
+          "weight_mean": 0.011190107092261314,
+          "weight_min": -1.383719801902771,
+          "weight_std": 0.11242420971393585,
+          "weight_zero_fraction": 0.0
+        },
+        "message.2": {
+          "bias_max": 0.10540392994880676,
+          "bias_mean": 0.0011645425111055374,
+          "bias_min": -0.05592330917716026,
+          "parameters": 4160,
+          "rank": 64,
+          "shape": [
+            64,
+            64
+          ],
+          "spectral_norm": 4.369869232177734,
+          "weight_l2": 9.815529823303223,
+          "weight_max": 1.8359694480895996,
+          "weight_mean": 0.014595778658986092,
+          "weight_min": -1.3667799234390259,
+          "weight_std": 0.15267154574394226,
+          "weight_zero_fraction": 0.0
+        },
+        "trainable_parameters": 42498,
+        "visited_head": {
+          "bias_max": -0.08474279940128326,
+          "bias_mean": -0.08474279940128326,
+          "bias_min": -0.08474279940128326,
+          "parameters": 65,
+          "rank": 1,
+          "shape": [
+            1,
+            64
+          ],
+          "spectral_norm": 2.415041446685791,
+          "weight_l2": 2.415041446685791,
+          "weight_max": 0.6669657826423645,
+          "weight_mean": 0.01708899810910225,
+          "weight_min": -0.49260783195495605,
+          "weight_std": 0.30139610171318054,
+          "weight_zero_fraction": 0.0
+        }
+      }
+    },
+    "44": {
+      "checkpoint_sha256": "e4e80da1308ea4988281d00b0413a38071b565f5eddb048f47e0b2df6b4d1128",
+      "encoder_lipschitz_product": 6.612978437821653,
+      "frontier_head_spectral_norm": 2.2552409172058105,
+      "gru_gate_spectral_norms": {
+        "new_hh": 3.824145793914795,
+        "new_ih": 2.806236505508423,
+        "reset_hh": 5.321186065673828,
+        "reset_ih": 2.721081256866455,
+        "update_hh": 6.381085395812988,
+        "update_ih": 5.05548620223999
+      },
+      "message_lipschitz_product": 19.478879081370224,
+      "trainable_parameters": 42498,
+      "visited_head_spectral_norm": 2.4847469329833984,
+      "weights": {
+        "encoder.0": {
+          "bias_max": 0.09013890475034714,
+          "bias_mean": 0.018466152250766754,
+          "bias_min": -0.027575643733143806,
+          "parameters": 256,
+          "rank": 3,
+          "shape": [
+            64,
+            3
+          ],
+          "spectral_norm": 1.7231589555740356,
+          "weight_l2": 2.5908563137054443,
+          "weight_max": 0.33892905712127686,
+          "weight_mean": 0.04708622768521309,
+          "weight_min": -0.2821839451789856,
+          "weight_std": 0.18095308542251587,
+          "weight_zero_fraction": 0.0
+        },
+        "encoder.2": {
+          "bias_max": 0.3830563426017761,
+          "bias_mean": 0.02587619423866272,
+          "bias_min": -0.02902616187930107,
+          "parameters": 4160,
+          "rank": 64,
+          "shape": [
+            64,
+            64
+          ],
+          "spectral_norm": 3.8377065658569336,
+          "weight_l2": 8.828094482421875,
+          "weight_max": 0.7815482020378113,
+          "weight_mean": 0.021826526150107384,
+          "weight_min": -0.4246266484260559,
+          "weight_std": 0.1362011879682541,
+          "weight_zero_fraction": 0.0
+        },
+        "expected_parameters": 42498,
+        "frontier_head": {
+          "bias_max": -0.05304897204041481,
+          "bias_mean": -0.05304897204041481,
+          "bias_min": -0.05304897204041481,
+          "parameters": 65,
+          "rank": 1,
+          "shape": [
+            1,
+            64
+          ],
+          "spectral_norm": 2.2552409172058105,
+          "weight_l2": 2.2552409172058105,
+          "weight_max": 0.4756251871585846,
+          "weight_mean": -0.026253100484609604,
+          "weight_min": -0.7179799675941467,
+          "weight_std": 0.28068000078201294,
+          "weight_zero_fraction": 0.0
+        },
+        "gru.bias_hh_l0": {
+          "l2": 3.3595614433288574,
+          "max": 0.5394823551177979,
+          "mean": -0.016745923087000847,
+          "min": -0.982965350151062,
+          "parameters": 192,
+          "shape": [
+            192
+          ],
+          "std": 0.24187646806240082,
+          "zero_fraction": 0.0
+        },
+        "gru.bias_ih_l0": {
+          "l2": 3.315800905227661,
+          "max": 0.5394823551177979,
+          "mean": -0.01631704717874527,
+          "min": -0.982965350151062,
+          "parameters": 192,
+          "shape": [
+            192
+          ],
+          "std": 0.23874035477638245,
+          "zero_fraction": 0.0
+        },
+        "gru.weight_hh_l0": {
+          "l2": 13.941593170166016,
+          "max": 0.7196930646896362,
+          "mean": 0.0016160303493961692,
+          "min": -0.6184943914413452,
+          "parameters": 12288,
+          "rank": 64,
+          "shape": [
+            192,
+            64
+          ],
+          "spectral_norm": 8.926166534423828,
+          "std": 0.125758096575737,
+          "zero_fraction": 0.0
+        },
+        "gru.weight_ih_l0": {
+          "l2": 12.74017333984375,
+          "max": 0.944756805896759,
+          "mean": -0.01437552273273468,
+          "min": -1.3622503280639648,
+          "parameters": 12864,
+          "rank": 67,
+          "shape": [
+            192,
+            67
+          ],
+          "spectral_norm": 5.703962802886963,
+          "std": 0.11140414327383041,
+          "zero_fraction": 0.0
+        },
+        "message.0": {
+          "bias_max": 0.08875511586666107,
+          "bias_mean": 0.0056022219359874725,
+          "bias_min": -0.033726565539836884,
+          "parameters": 8256,
+          "rank": 64,
+          "shape": [
+            64,
+            128
+          ],
+          "spectral_norm": 4.544915676116943,
+          "weight_l2": 11.309284210205078,
+          "weight_max": 0.8315379619598389,
+          "weight_mean": 0.014549147337675095,
+          "weight_min": -0.5486388802528381,
+          "weight_std": 0.1241011843085289,
+          "weight_zero_fraction": 0.0
+        },
+        "message.2": {
+          "bias_max": 0.09691784530878067,
+          "bias_mean": 0.007220699451863766,
+          "bias_min": -0.04581841826438904,
+          "parameters": 4160,
+          "rank": 64,
+          "shape": [
+            64,
+            64
+          ],
+          "spectral_norm": 4.285861492156982,
+          "weight_l2": 9.744544982910156,
+          "weight_max": 1.6833007335662842,
+          "weight_mean": 0.0159730426967144,
+          "weight_min": -0.7079838514328003,
+          "weight_std": 0.15141834318637848,
+          "weight_zero_fraction": 0.0
+        },
+        "trainable_parameters": 42498,
+        "visited_head": {
+          "bias_max": -0.07122418284416199,
+          "bias_mean": -0.07122418284416199,
+          "bias_min": -0.07122418284416199,
+          "parameters": 65,
+          "rank": 1,
+          "shape": [
+            1,
+            64
+          ],
+          "spectral_norm": 2.4847469329833984,
+          "weight_l2": 2.4847469329833984,
+          "weight_max": 0.6417074799537659,
+          "weight_mean": 0.014381017535924911,
+          "weight_min": -0.6057219505310059,
+          "weight_std": 0.31026026606559753,
+          "weight_zero_fraction": 0.0
+        }
+      }
+    }
+  },
+  "equations": {
+    "aggregate": "a_v = max(0, coordinatewise max over incoming messages)",
+    "correction": "I=C_prev & ~raw & mask; C=(C_prev|raw)&mask; F=C&~C_prev&mask",
+    "decoder": "l_v=W_o h_v+b_o; raw=1[l_v>0]&mask",
+    "empty_neighborhood": "a_v = 0 when indegree(v)=0",
+    "encoder": "E_t = ReLU(W_e2 ReLU(W_e1 X_t + b_e1) + b_e2), X_t=[v_t,f_t,s]",
+    "feedback": "v_t=C_{t-1}; f_t=F_{t-1}; H_0=0; v_0=f_0=s",
+    "gru": "r=sigmoid(Wir q+bir+Whr h+bhr); z=sigmoid(Wiz q+biz+Whz h+bhz); n=tanh(Win q+bin+r*(Whn h+bhn)); h+=(1-z)*n+z*h",
+    "message": "m_uv = ReLU(W_m2 ReLU(W_m1 [e_u;e_v] + b_m1) + b_m2)"
+  },
+  "parameter_count_actual": 42498,
+  "parameter_count_expected": 42498,
+  "source": "src/models/bfs_mpnn_gru.py",
+  "status": "STATIC_ONLY_NO_INFERENCE"
+}

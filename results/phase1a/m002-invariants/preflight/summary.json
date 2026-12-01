@@ -1,0 +1,109 @@
+{
+  "analysis_fault": "injected post-persistence analysis failure",
+  "checks": {
+    "deliberate_error_detected": true,
+    "exact_construction_zero_mismatch": true,
+    "fault_recovered_without_forward": true,
+    "flat_rows_match_mask": true,
+    "mask_count_37": true,
+    "offline_validation_runs": true,
+    "persisted_before_validation": true,
+    "shapes": true
+  },
+  "constructed_exactness": {
+    "auxiliary_mismatches": 0,
+    "corrected_mismatches": 0,
+    "derived_frontier_mismatches": 0,
+    "monotonicity_interventions": 0,
+    "per_graph": [
+      {
+        "auxiliary_mismatches": 0,
+        "corrected_mismatches": 0,
+        "derived_frontier_mismatches": 0,
+        "graph_id": "synthetic-a",
+        "monotonicity_interventions": 0,
+        "raw_mismatches": 0,
+        "valid_positions": 12
+      },
+      {
+        "auxiliary_mismatches": 0,
+        "corrected_mismatches": 0,
+        "derived_frontier_mismatches": 0,
+        "graph_id": "synthetic-b",
+        "monotonicity_interventions": 0,
+        "raw_mismatches": 0,
+        "valid_positions": 25
+      }
+    ],
+    "raw_mismatches": 0,
+    "valid_positions": 37
+  },
+  "deliberate_fault_exactness": {
+    "auxiliary_mismatches": 0,
+    "corrected_mismatches": 0,
+    "derived_frontier_mismatches": 0,
+    "monotonicity_interventions": 0,
+    "per_graph": [
+      {
+        "auxiliary_mismatches": 0,
+        "corrected_mismatches": 0,
+        "derived_frontier_mismatches": 0,
+        "graph_id": "synthetic-a",
+        "monotonicity_interventions": 0,
+        "raw_mismatches": 1,
+        "valid_positions": 12
+      },
+      {
+        "auxiliary_mismatches": 0,
+        "corrected_mismatches": 0,
+        "derived_frontier_mismatches": 0,
+        "graph_id": "synthetic-b",
+        "monotonicity_interventions": 0,
+        "raw_mismatches": 0,
+        "valid_positions": 25
+      }
+    ],
+    "raw_mismatches": 1,
+    "valid_positions": 37
+  },
+  "model_predictions_exactness": {
+    "auxiliary_mismatches": 19,
+    "corrected_mismatches": 7,
+    "derived_frontier_mismatches": 12,
+    "monotonicity_interventions": 12,
+    "per_graph": [
+      {
+        "auxiliary_mismatches": 7,
+        "corrected_mismatches": 2,
+        "derived_frontier_mismatches": 5,
+        "graph_id": "synthetic-a",
+        "monotonicity_interventions": 5,
+        "raw_mismatches": 7,
+        "valid_positions": 12
+      },
+      {
+        "auxiliary_mismatches": 12,
+        "corrected_mismatches": 5,
+        "derived_frontier_mismatches": 7,
+        "graph_id": "synthetic-b",
+        "monotonicity_interventions": 7,
+        "raw_mismatches": 12,
+        "valid_positions": 25
+      }
+    ],
+    "raw_mismatches": 19,
+    "valid_positions": 37
+  },
+  "note": "Synthetic preflight only; this is not one of the six frozen M002 instances.",
+  "reconstructed": {
+    "flat_rows": 37,
+    "graphs": 2,
+    "hidden_finite": true,
+    "trace_sha256": "19194ff19ca3a6c9a337ca4ed0cdc18a0b2b76bdba8fbe75f0985c5c2d767624",
+    "valid_positions": 37
+  },
+  "status": "PASS",
+  "synthetic_forward_seconds": 0.026862600003369153,
+  "trace_bytes": 54791,
+  "trace_path": "results\\phase1a\\m002-invariants\\preflight\\synthetic_trace.npz"
+}
