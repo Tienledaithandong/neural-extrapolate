@@ -1,0 +1,313 @@
+{
+  "manifest_version": 1,
+  "status": "D2_ACCEPTED_FROZEN",
+  "milestone": "D2",
+  "source_commit": "08b055b99d8891eff49687ccfc4c9eb25b59f968",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "dataset_content_sha256": "b75f4f07f163cd3e8304fb294702c6ef2529eb0519cf7d026431b91eb58a5e1f",
+  "counts": {
+    "artifacts": 46,
+    "total_bytes": 1139883,
+    "graphs": 120,
+    "prior_graphs": 372,
+    "global_graphs": 492
+  },
+  "verification": {
+    "preflight": "PASS",
+    "canonical_builds": 1,
+    "independent_regenerations": 1,
+    "symbolic_status": "D2_CHECKS_PASSED",
+    "symbolic_mismatches": 0,
+    "deterministic_regeneration": "PASS",
+    "global_unique_graphs": 492,
+    "d2_deterministic_reservations": 96,
+    "ood_accesses": 0,
+    "neural_executions": 0,
+    "gpu_experiments": 0,
+    "phase1a_campaign_pass": false
+  },
+  "notes": [
+    "The canonical D2 dataset is data/phase1a/v0.4.1-d2.",
+    "The regeneration under results/phase1a/v0.4.1_d2/regeneration is evidence only and is not a second accepted formal dataset.",
+    "The held-out execution deviation is included here and remains a disclosed FAIL; it is not rewritten.",
+    "D2 acceptance does not declare Phase 1A campaign PASS and does not authorize neural D2 evaluation or D3."
+  ],
+  "artifacts": [
+    {
+      "path": "authorization/phase1a_dataset_generation_v0.4.1_d2.json",
+      "kind": "authorization",
+      "sha256": "269dd0dba1fae3b1373ca346ca97470f8e3dff10458970b11cfc9cda6f203f8b",
+      "bytes": 2562
+    },
+    {
+      "path": "configs/phase1a/proposed_protocol_v0.4.1.json",
+      "kind": "protocol",
+      "sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+      "bytes": 27178
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d0/inputs.npz",
+      "kind": "prior_dataset_inputs",
+      "sha256": "53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64",
+      "bytes": 3175
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d0/targets.npz",
+      "kind": "prior_dataset_targets",
+      "sha256": "3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f",
+      "bytes": 1734
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d0/manifest.json",
+      "kind": "prior_dataset_manifest",
+      "sha256": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+      "bytes": 101370
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d1/inputs.npz",
+      "kind": "prior_dataset_inputs",
+      "sha256": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+      "bytes": 31448
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d1/targets.npz",
+      "kind": "prior_dataset_targets",
+      "sha256": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb",
+      "bytes": 24304
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d1/manifest.json",
+      "kind": "prior_dataset_manifest",
+      "sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+      "bytes": 284095
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d2/inputs.npz",
+      "kind": "dataset_inputs",
+      "sha256": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+      "bytes": 9257
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d2/targets.npz",
+      "kind": "dataset_targets",
+      "sha256": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903",
+      "bytes": 9731
+    },
+    {
+      "path": "data/phase1a/v0.4.1-d2/manifest.json",
+      "kind": "dataset_manifest",
+      "sha256": "dd81e35d5d86f5c8e7b2da110efb459fb82481d9b781ec117ea4c75e65c6c107",
+      "bytes": 162325
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/execution_deviation_disposition.json",
+      "kind": "heldout_deviation_disposition",
+      "sha256": "7a6d7bd16968d0f58b58ea4d75451835d0ce3e8db395b03ec04bb375cef5e3fc",
+      "bytes": 3232
+    },
+    {
+      "path": "results/phase1a/recovery_evaluation/failed_attempts.json",
+      "kind": "heldout_failed_attempt",
+      "sha256": "0883251ca19d09514a4f67053c819495ca1b561bcd689d7d0587251d3ac24a1b",
+      "bytes": 1148
+    },
+    {
+      "path": "results/phase1a/recovery_evaluation/heldout_summary.json",
+      "kind": "heldout_summary",
+      "sha256": "b01444d1dd0ab114236626ee02c06ba6f4547da15bb263e64711be61d0dae950",
+      "bytes": 65841
+    },
+    {
+      "path": "results/phase1a/recovery_evaluation/HELDOUT_REPORT.md",
+      "kind": "heldout_report",
+      "sha256": "7fa5149559e52b040dfdbab037912a74c554cbb4b068619ee2ef0735672bb004",
+      "bytes": 8854
+    },
+    {
+      "path": "results/phase1a/recovery_evaluation/evidence_manifest.json",
+      "kind": "heldout_evidence_manifest",
+      "sha256": "b3a67e2a4af5933ac5ede275c74c2a4474592b608d3851937a6005d6eb39ffba",
+      "bytes": 10878
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/preflight.json",
+      "kind": "preflight",
+      "sha256": "8d653b55a21de003f0a341e054b94e542bc68f4bae85a42fa80f22add7468bc7",
+      "bytes": 6564
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/canonical-build-command.txt",
+      "kind": "canonical_build_command",
+      "sha256": "9839335ad903d9a4c2375d4cef077193c7072bc19deafe9c5cd4e1baf5c10b02",
+      "bytes": 354
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/canonical-build.stdout.txt",
+      "kind": "canonical_build_stdout",
+      "sha256": "6d10f766ca443ec61537832cdb0c433f0c1637433ab5233cc504c5b6aa75b083",
+      "bytes": 368
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/canonical-build.stderr.txt",
+      "kind": "canonical_build_stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/canonical-build.json",
+      "kind": "canonical_build_summary",
+      "sha256": "4cd403a236d34031563ab3b8c093b02d0ff45d90dd754e8d0faa005e66a4dc42",
+      "bytes": 1886
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/symbolic-command.txt",
+      "kind": "symbolic_command",
+      "sha256": "bd4f8eabeaec9d51b8b910bfa02c8d52181736296032fe4feab7ed2577287141",
+      "bytes": 57
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/symbolic.stdout.txt",
+      "kind": "symbolic_stdout",
+      "sha256": "08b6ab217efe87ade5067a0bd8ce33f7adba2031b4dce42713e799c886091c05",
+      "bytes": 4128
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/symbolic.stderr.txt",
+      "kind": "symbolic_stderr",
+      "sha256": "3c634ed16455715017c8d99b91f848d8c0b8f6037b7e7deb8254989e1cf0b5c5",
+      "bytes": 1918
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/symbolic.json",
+      "kind": "symbolic_result",
+      "sha256": "7915419f0e6b999fc9b3e6e3ca09050a531ff828e70890dcb3dcbf7e6a4533b2",
+      "bytes": 1990
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/symbolic_run.json",
+      "kind": "symbolic_run_summary",
+      "sha256": "9e765e2172daec42c29551fec1f41267d010830768cb1ca7cf0ccca53ab16c05",
+      "bytes": 1967
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/distribution_audit.json",
+      "kind": "distribution_audit",
+      "sha256": "7c03f950fbff8a7c8ccbc9e296e44a8e3267125f657795f89740f062a438d474",
+      "bytes": 96167
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/DISTRIBUTION_AUDIT.md",
+      "kind": "distribution_audit_report",
+      "sha256": "762deac020603a91c4d83cbb5c3f07a6afe9d0a9ce7d9480ccc94c7f8974f6d8",
+      "bytes": 2686
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/distribution_audit.stdout.txt",
+      "kind": "distribution_audit_stdout",
+      "sha256": "3b4c5957326dfc9f1f2e7cbebd251757b273c56a4eb290c4a0f0e91c1388c1da",
+      "bytes": 2394
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/distribution_audit.stderr.txt",
+      "kind": "distribution_audit_stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration/regeneration-command.txt",
+      "kind": "regeneration_command",
+      "sha256": "23f1518dfe6b2661818202078f93c157b83986b96a76fe5a0aad340216230134",
+      "bytes": 378
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration/regeneration.stdout.txt",
+      "kind": "regeneration_stdout",
+      "sha256": "6d10f766ca443ec61537832cdb0c433f0c1637433ab5233cc504c5b6aa75b083",
+      "bytes": 368
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration/regeneration.stderr.txt",
+      "kind": "regeneration_stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration/hash-randomization.txt",
+      "kind": "regeneration_hash_randomization",
+      "sha256": "aa93fc7f9d31e5999d7706e079fdc905c4b1641008ca876a6fe06ffe188c082a",
+      "bytes": 59
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration/dataset/inputs.npz",
+      "kind": "regeneration_inputs",
+      "sha256": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+      "bytes": 9257
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration/dataset/targets.npz",
+      "kind": "regeneration_targets",
+      "sha256": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903",
+      "bytes": 9731
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration/dataset/manifest.json",
+      "kind": "regeneration_manifest",
+      "sha256": "d5b4109a553f45e7ed28798fbc25a5b1f82e275570b3ed796823be0c8fe5e7e8",
+      "bytes": 162325
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/regeneration_comparison.json",
+      "kind": "regeneration_comparison",
+      "sha256": "2dc4a4da89da7210c90d9e089afbcd0636cd51cb78a6077da41b2aaaa4cac14b",
+      "bytes": 3476
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/quality.json",
+      "kind": "quality",
+      "sha256": "98675e60cece77a0dc5a1b50a0b5f86d67a89a61f769d9b580160c54b7159587",
+      "bytes": 376
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/decision.json",
+      "kind": "decision",
+      "sha256": "db56cc2f8f654a29da6781e4836f4d07dc488abbf9ae53600374db1160967a59",
+      "bytes": 4594
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/D2.md",
+      "kind": "report",
+      "sha256": "ed544103f9167b9cf0489a838f2b6e85f5fa2b50d9d3b99f0e48c9418e161cee",
+      "bytes": 8703
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/launch/preflight.py",
+      "kind": "verification_script",
+      "sha256": "be54079b169d969467b86576d7a965771e57fe93c025723bde34420ea0136459",
+      "bytes": 18390
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/launch/verify_d2.py",
+      "kind": "verification_script",
+      "sha256": "be9f6095c3ce8c84f4a0edfb2a3ae2f50d69213675bd4778e40e6528a6312199",
+      "bytes": 25845
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/launch/audit_distribution.py",
+      "kind": "verification_script",
+      "sha256": "d8194d2c0bb5e6de33bd5976c3cd5f0f8f879665494d5c2706ff6d6c809203b5",
+      "bytes": 14859
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/launch/compare_regeneration.py",
+      "kind": "verification_script",
+      "sha256": "991a993c770ec345273efb376d35f26014fa390dea22ba97748d9e0b664f6dbc",
+      "bytes": 8281
+    },
+    {
+      "path": "results/phase1a/v0.4.1_d2/launch/disposition.py",
+      "kind": "verification_script",
+      "sha256": "6eb1ce339b1e9108d4ffe6f61155b466b7ec14cc8e05012ebf824033032e7ad3",
+      "bytes": 5630
+    }
+  ]
+}

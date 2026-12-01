@@ -1,0 +1,188 @@
+{
+  "approved_source_commit": "08b055b99d8891eff49687ccfc4c9eb25b59f968",
+  "authorization": {
+    "path": "authorization/phase1a_dataset_generation_v0.4.1_d2.json",
+    "sha256": "269dd0dba1fae3b1373ca346ca97470f8e3dff10458970b11cfc9cda6f203f8b"
+  },
+  "checks": {
+    "approved_source_commit": true,
+    "authorization_builds": true,
+    "authorization_dataset_generation": true,
+    "authorization_deviation_acknowledged": true,
+    "authorization_deviation_hash": true,
+    "authorization_execution_approved": true,
+    "authorization_graph_count": true,
+    "authorization_human_approved": true,
+    "authorization_id": true,
+    "authorization_milestone": true,
+    "authorization_no_gpu": true,
+    "authorization_no_ood": true,
+    "authorization_no_training": true,
+    "authorization_prior_content": true,
+    "authorization_prior_inputs": true,
+    "authorization_prior_manifest": true,
+    "authorization_protocol_sha256": true,
+    "authorization_regenerations": true,
+    "authorization_source_commit": true,
+    "constructive_enabled": true,
+    "d0_auth_sha256": true,
+    "d0_content_sha256": true,
+    "d0_decision": true,
+    "d0_graph_count": true,
+    "d0_input_content": true,
+    "d0_inputs_sha256": true,
+    "d0_manifest_content": true,
+    "d0_manifest_sha256": true,
+    "d0_target_content": true,
+    "d0_targets_sha256": true,
+    "d1_auth_sha256": true,
+    "d1_content_sha256": true,
+    "d1_decision": true,
+    "d1_graph_count": true,
+    "d1_input_content": true,
+    "d1_inputs_sha256": true,
+    "d1_manifest_content": true,
+    "d1_manifest_sha256": true,
+    "d1_splits": true,
+    "d1_target_content": true,
+    "d1_targets_sha256": true,
+    "d2_absent": true,
+    "d2_auth_exists": true,
+    "d2_count": true,
+    "d2_depth_range": true,
+    "d2_deterministic_families": true,
+    "d2_deterministic_slots": true,
+    "d2_exact_grid_depths": true,
+    "d2_family_allocation": true,
+    "d2_grid_exact_depth_assignments": true,
+    "d2_n_range": true,
+    "d2_no_prior_slot_ids": true,
+    "d2_reservation_count": true,
+    "d2_reservations_unique": true,
+    "d2_slot_count": true,
+    "d2_slot_families": true,
+    "d2_slot_ids": true,
+    "d2_stochastic_slots": true,
+    "disposition_exists": true,
+    "g5_evidence_sha256": true,
+    "heldout_artifact_count": true,
+    "heldout_artifacts_verified": true,
+    "heldout_manifest_sha256": true,
+    "heldout_protocol": true,
+    "historical_checkpoints": true,
+    "historical_d2_d3_zero": true,
+    "historical_integrity": true,
+    "historical_ood_accesses": true,
+    "index_unmodified": true,
+    "matching_complete": true,
+    "matching_sha256": true,
+    "ood_master_seed_value": true,
+    "ood_not_generated": true,
+    "ood_not_in_d2_auth": true,
+    "ood_not_in_prior_manifests": true,
+    "ood_seed_only_in_isolation": true,
+    "phase0_content": true,
+    "phase0_status": true,
+    "protected_paths_unmodified": true,
+    "protocol_sha256": true,
+    "rejection_limit": true,
+    "reservation_count": true,
+    "reservation_sha256": true,
+    "slot_spec": true,
+    "tracked_worktree_unmodified": true,
+    "view_content_sha256": true,
+    "view_graph_count": true,
+    "view_input_content": true,
+    "view_inputs_sha256": true,
+    "view_manifest_content": true,
+    "view_manifest_sha256": true,
+    "view_splits": true,
+    "view_target_content": true,
+    "view_targets_sha256": true
+  },
+  "d2": {
+    "canonical_output_dir": "data/phase1a/v0.4.1-d2",
+    "deterministic_reservations": 96,
+    "deterministic_slots": 96,
+    "family_allocation": {
+      "cycle": 6,
+      "directed_dag": 22,
+      "disconnected": 22,
+      "grid": 8,
+      "isolated": 8,
+      "path": 8,
+      "tie": 22,
+      "tree": 24
+    },
+    "graphs": 120,
+    "output_absent_at_preflight": true,
+    "split": "development_diagnostic",
+    "stochastic_slots": 24
+  },
+  "deviation_disposition_sha256": "7a6d7bd16968d0f58b58ea4d75451835d0ce3e8db395b03ec04bb375cef5e3fc",
+  "environment": {
+    "cuda_visible_devices": "not used; dataset generation imports no torch",
+    "networkx": "3.6.1",
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "failures": [],
+  "heldout": {
+    "artifacts_verified": 37,
+    "manifest_sha256": "b3a67e2a4af5933ac5ede275c74c2a4474592b608d3851937a6005d6eb39ffba"
+  },
+  "matching": {
+    "hash_scope": "complete matching evidence; sorted reservation object; canonical compact JSON",
+    "matched": 270,
+    "required": 270,
+    "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+    "reserved_classes": 270,
+    "sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+    "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537"
+  },
+  "ood_accesses": 0,
+  "phase0_content_sha256": "1e091f42f98f11dcf2bd9351d7364c8e70df9cc31dc106207eaacec964c2febf",
+  "prior": {
+    "d0": {
+      "content_sha256": "b40fcab1ce27c1f0124b17896ef12c1234eb8418f0f7f88b76f107f268c08c2d",
+      "files": {
+        "inputs": "53a0c06848d73ed55571c153de89c266fe8ca62863d1652f19a84b23805a9c64",
+        "manifest": "b111a8ccd93c8685d0e8f835032cc975c17e020f2f08852e17d7c89c5bbf3c8e",
+        "targets": "3d48b62e15ef763c9538db79d0e4bb2297bd595305c25cfd0da06648321bb24f"
+      },
+      "graphs": 12,
+      "splits": {
+        "tiny": 12
+      }
+    },
+    "d1": {
+      "content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+      "files": {
+        "inputs": "b77c60be3cb59f70cbf2d7ba0868e80d8306fb2058f78c298ec307975eb232e6",
+        "manifest": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+        "targets": "3f7651655e8a02bbea54dceb8ba25ff9654aef26d69d4c463ca4e3e17e107dcb"
+      },
+      "graphs": 360,
+      "splits": {
+        "train": 240,
+        "validation_iid": 120
+      }
+    },
+    "view": {
+      "content_sha256": "654f84b37f625767a060b5c479ba486a535d11c2b6b52a24d973c788b209953c",
+      "files": {
+        "inputs": "687b24b560a0e844bd854baea434cfd52e77113dd1146a5436d20b5a336e4fe9",
+        "manifest": "3724c4826b33d1f2595fb812991f389d2bb984cd852729b14e8084f3215c83fa",
+        "targets": "f4cb8090a64b197a7df5def433574816b34e8ae3e484707f5a1f268646698521"
+      },
+      "graphs": 240,
+      "splits": {
+        "train": 240
+      }
+    }
+  },
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "source_commit_matches": true,
+  "status": "PASS"
+}

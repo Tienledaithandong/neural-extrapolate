@@ -1,0 +1,51 @@
+{
+  "status": "D2_CHECKS_PASSED",
+  "elapsed_seconds": 6.665,
+  "script": {
+    "path": "C:/LENAMTIEN/research/Computational AI foundation/neural-extrapolate/results/phase1a/v0.4.1_d2/launch/verify_d2.py",
+    "sha256": "be9f6095c3ce8c84f4a0edfb2a3ae2f50d69213675bd4778e40e6528a6312199",
+    "bytes": 25845
+  },
+  "command_file": {
+    "path": "C:/LENAMTIEN/research/Computational AI foundation/neural-extrapolate/results/phase1a/v0.4.1_d2/symbolic-command.txt",
+    "sha256": "bd4f8eabeaec9d51b8b910bfa02c8d52181736296032fe4feab7ed2577287141",
+    "bytes": 57
+  },
+  "stdout": {
+    "path": "C:/LENAMTIEN/research/Computational AI foundation/neural-extrapolate/results/phase1a/v0.4.1_d2/symbolic.stdout.txt",
+    "sha256": "08b6ab217efe87ade5067a0bd8ce33f7adba2031b4dce42713e799c886091c05",
+    "bytes": 4128
+  },
+  "stderr": {
+    "path": "C:/LENAMTIEN/research/Computational AI foundation/neural-extrapolate/results/phase1a/v0.4.1_d2/symbolic.stderr.txt",
+    "sha256": "3c634ed16455715017c8d99b91f848d8c0b8f6037b7e7deb8254989e1cf0b5c5",
+    "bytes": 1918
+  },
+  "result": {
+    "path": "C:/LENAMTIEN/research/Computational AI foundation/neural-extrapolate/results/phase1a/v0.4.1_d2/symbolic.json",
+    "sha256": "7915419f0e6b999fc9b3e6e3ca09050a531ff828e70890dcb3dcbf7e6a4533b2",
+    "bytes": 1990
+  },
+  "mismatch_total": 0,
+  "checks": {
+    "allocation": 0,
+    "artifact_integrity": 0,
+    "authorization": 0,
+    "bfs_networkx": 0,
+    "depth_constraints": 0,
+    "first_reach": 0,
+    "frontier_visited_timing": 0,
+    "global_uniqueness": 0,
+    "graph_source": 0,
+    "input_target_separation": 0,
+    "max_reach_trajectory": 0,
+    "min_plus_distance": 0,
+    "ood_isolation": 0,
+    "reservations": 0,
+    "terminal_no_change": 0,
+    "unreachable": 0
+  },
+  "graphs_verified": 120,
+  "global_graphs_verified": 492,
+  "note": "Independent BFS/NetworkX reference, target arrays, uniqueness up to NetworkX isomorphism, reservations, and OOD isolation."
+}

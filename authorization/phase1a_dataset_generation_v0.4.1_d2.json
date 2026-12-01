@@ -1,0 +1,54 @@
+{
+  "approval_recorded_at": "2026-12-01T08:00:00Z",
+  "approval_reference": "Phase 1A D2 Conditional GO after held-out execution-deviation review",
+  "approved_by": "Human researcher (conditional GO for one canonical D2 build and one regeneration in this session)",
+  "attempt_id": "phase1a-v0.4.1-d2-build-001",
+  "attempt_registered": true,
+  "authorization_id": "phase1a-dataset-generation-20261201-pa004-v041-d2",
+  "authorized_dataset_builds": 1,
+  "authorized_independent_regenerations": 1,
+  "dataset_generation": true,
+  "dataset_total_graphs": 120,
+  "decision": "Conditional GO for exactly one canonical D2 development-diagnostic build, one independent regeneration, CPU-only symbolic verification, and descriptive distribution audit. D2 is not accepted in advance; Phase 1A campaign PASS is not declared.",
+  "execution_approval_recorded": true,
+  "gpu_authorized": false,
+  "heldout_execution_deviation": {
+    "path": "results/phase1a/v0.4.1_d2/execution_deviation_disposition.json",
+    "sha256": "7a6d7bd16968d0f58b58ea4d75451835d0ce3e8db395b03ec04bb375cef5e3fc",
+    "status": "EXECUTION_AUTHORIZATION_LIMIT_EXCEEDED_PRESERVED",
+    "acknowledged": true
+  },
+  "human_approved": true,
+  "milestone": "D2",
+  "ood_evaluation": false,
+  "ood_generation": false,
+  "prior_dataset_content_sha256": "eb1b791f6a2dc36e175896e28563987d727ad19bdb0d38094cf9f108c188263c",
+  "prior_dataset_dir": "data/phase1a/v0.4.1-d1",
+  "prior_inputs": [
+    "data/phase1a/v0.4.1-d0/inputs.npz",
+    "data/phase1a/v0.4.1-d1/inputs.npz"
+  ],
+  "prior_manifest_file_sha256": "e3d68e69f78bca97891883477e459d10d42d89988b89f7f0c22a2004b1ebaf84",
+  "protocol_config": "configs/phase1a/proposed_protocol_v0.4.1.json",
+  "protocol_id": "neural-extrapolate-phase1a",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "protocol_version": "0.4.1",
+  "resource_limits": {
+    "cpu_only": true,
+    "max_candidate_attempts_per_stochastic_slot": 100,
+    "max_memory_gib": 8,
+    "max_wall_minutes": 10,
+    "network_access": false,
+    "ood_access": false
+  },
+  "scope": "Exactly 120 new development_diagnostic graphs, with immutable accepted D0 and D1 prior structures. No training, neural evaluation, D3 assembly, OOD access, GPU use, predictor fitting, or protocol amendment.",
+  "source_commit": "08b055b99d8891eff49687ccfc4c9eb25b59f968",
+  "stages": [
+    "dataset_generation",
+    "dataset_verification",
+    "descriptive_distribution_audit",
+    "independent_regeneration"
+  ],
+  "symbolic_verification": true,
+  "training": false
+}

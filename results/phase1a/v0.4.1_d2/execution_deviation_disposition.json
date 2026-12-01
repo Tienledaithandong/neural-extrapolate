@@ -1,0 +1,69 @@
+{
+  "accounting": {
+    "failed_attempt_physical_passes": 120,
+    "failed_engineering_attempts": 1,
+    "hard_limit": 360,
+    "hard_limit_exceeded_by": 120,
+    "hard_limit_met": false,
+    "primary_successful_evaluations": 360,
+    "successful_evaluation_runs": 3,
+    "total_physical_checkpoint_graph_passes": 480
+  },
+  "authorization": {
+    "approved_seeds": [
+      42,
+      43,
+      44
+    ],
+    "approved_split": [
+      "validation_iid"
+    ],
+    "authorization_id": "phase1a-recovery-heldout-v0.5.0",
+    "authorized_evaluation_runs": 3,
+    "max_checkpoint_graph_evaluations": 360,
+    "path": "authorization/phase1a_recovery_heldout_v0.5.0.json",
+    "sha256": "c2501d13303c451fbbe5c4a2f266f03a4e2fd5eb33e45ebfc4bd1ce48cab9583"
+  },
+  "compliance_verdict": {
+    "additional_heldout_evaluation_authorized": false,
+    "concealment": "none; the overrun is disclosed here and in HELDOUT_REPORT.md",
+    "held_out_execution": "FAIL",
+    "historical_authorization_rewritten": false,
+    "reason": [
+      "The literal authorization cap was 360 checkpoint-graph evaluations. ",
+      "The preserved failed attempt added 120 physical passes, for 480 total. ",
+      "No provision in the authorization permitted a retry or additional budget."
+    ]
+  },
+  "d2_progression": {
+    "basis": "The overrun is a disclosed execution-compliance defect in a completed, non-training held-out evaluation. It does not alter D0/D1 bytes, the frozen v0.4.1 protocol, the D2 construction inputs, or the separately granted D2 conditional GO. D2 proceeds under a fresh authorization and does not declare Phase 1A campaign PASS.",
+    "blocks_d2": false
+  },
+  "evidence": {
+    "failed_attempts_sha256": "0883251ca19d09514a4f67053c819495ca1b561bcd689d7d0587251d3ac24a1b",
+    "heldout_report_sha256": "7fa5149559e52b040dfdbab037912a74c554cbb4b068619ee2ef0735672bb004",
+    "heldout_summary_sha256": "b01444d1dd0ab114236626ee02c06ba6f4547da15bb263e64711be61d0dae950"
+  },
+  "failed_attempt": {
+    "arrays_written": false,
+    "checkpoint_bytes_changed": false,
+    "error_message": "expand(CPUBoolType{[1, 1, 14]}, size=[14, 14]): the number of sizes provided (2) must be greater or equal to the number of dimensions in the tensor (3)",
+    "error_type": "RuntimeError",
+    "experiment": "R001",
+    "graphs": 120,
+    "metrics_observed": false,
+    "optimizer_steps": 0,
+    "result_written": false,
+    "seed": 42,
+    "split": "validation_iid",
+    "stage": "after the single evaluate_split forward pass; during per-graph evidence assembly",
+    "used_for_selection": false
+  },
+  "scientific_effect": {
+    "measured_recovery_G6": "PASS 3/3 seeds; each 1.000000 balanced accuracy",
+    "measured_recovery_G7": "PASS 3/3 seeds; each 120/120 graph-exact",
+    "primary_results_dependent_on_failed_attempt": false,
+    "reason": "The failed R001 attempt performed one 120-graph forward pass and then raised during intervention-mask assembly, before any metric was observed, serialized, or used for checkpoint/seed/threshold/split selection. Attempt 2 is the sole primary R001 result. The 1.0 values are therefore reported as measured, not as execution-compliant."
+  },
+  "status": "EXECUTION_AUTHORIZATION_LIMIT_EXCEEDED_PRESERVED"
+}

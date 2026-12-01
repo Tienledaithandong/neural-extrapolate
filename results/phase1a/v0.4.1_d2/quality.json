@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "pytest": "115 passed in 44.93s",
+  "ruff_new_d2_scripts": "pass (5 files)",
+  "mypy_new_d2_scripts": "pass (5 files)",
+  "mypy_src_experiments_tests": "pass (49 files)",
+  "ruff_repository_wide": "7 pre-existing findings retained in results/phase1a/recovery_preparation/launch; not modified",
+  "neural_execution": "none",
+  "gpu_execution": "none"
+}

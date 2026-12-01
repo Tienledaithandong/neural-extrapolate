@@ -1,0 +1,141 @@
+{
+  "acceptance": "GO",
+  "status": "D2_ACCEPTED_FROZEN",
+  "milestone": "D2",
+  "milestone_splits": [
+    "development_diagnostic"
+  ],
+  "source_commit": "08b055b99d8891eff49687ccfc4c9eb25b59f968",
+  "protocol_sha256": "4f0c7e040c04797633cb6b1f0cea92e0083152bcae4330d1cf4e59a9b7d17b09",
+  "authorization_sha256": "269dd0dba1fae3b1373ca346ca97470f8e3dff10458970b11cfc9cda6f203f8b",
+  "canonical_builds": 1,
+  "independent_regenerations": 1,
+  "immutable_dataset": "data/phase1a/v0.4.1-d2",
+  "dataset_content_sha256": "b75f4f07f163cd3e8304fb294702c6ef2529eb0519cf7d026431b91eb58a5e1f",
+  "artifact_file_sha256": {
+    "inputs.npz": "e3c54055f292b003dcb5bc624849823064ed3fb37f7292fcb9531cb76672dbb6",
+    "targets.npz": "01a6190992e294ea32e46328970fdbf7ec2d6f5ca8956be1ad7e12cd02aba903",
+    "manifest.json": "dd81e35d5d86f5c8e7b2da110efb459fb82481d9b781ec117ea4c75e65c6c107"
+  },
+  "input_content_sha256": "ae9697cdd8aa45549f80fe899b2e52778fe607dd910bc3290f43637c30f1ced3",
+  "target_content_sha256": "456f52e71dc78e46bd7c7e5cf8793231b026ae7c9c88ffec611758e791b8ef69",
+  "graph_counts_by_split": {
+    "development_diagnostic": 120
+  },
+  "family_counts": {
+    "path": 8,
+    "cycle": 6,
+    "tree": 24,
+    "grid": 8,
+    "disconnected": 22,
+    "isolated": 8,
+    "tie": 22,
+    "directed_dag": 22
+  },
+  "directed_counts": {
+    "false": 98,
+    "true": 22
+  },
+  "size": {
+    "min": 10,
+    "max": 32,
+    "mean": 17.9,
+    "median": 16
+  },
+  "depth": {
+    "min": 9,
+    "max": 16,
+    "mean": 10.616666666666667,
+    "median": 10,
+    "counts": {
+      "9": 35,
+      "10": 35,
+      "11": 22,
+      "12": 12,
+      "13": 8,
+      "14": 3,
+      "15": 3,
+      "16": 2
+    }
+  },
+  "nodes": 2148,
+  "arcs": 3982,
+  "unreachable_graphs": 34,
+  "zero_depth_graphs": 0,
+  "rejections": {
+    "slot_count": 6,
+    "candidate_attempts": 11,
+    "family": "tree",
+    "reasons": {
+      "source_depth_unavailable": 11
+    },
+    "reserved_collisions": 0
+  },
+  "matching_sha256": "73352540b90aca326188ab24058b10b8001ad48fd7a9be789fa25e6623ca378b",
+  "reservation_sha256": "11f9439c4cb21eb897efe15999ef2b9f298a7e0633b2d5eb27af940c40b9dfe3",
+  "slot_spec_sha256": "93f3ef2b788bd60231acd6025cf0def8dfc6f76b9872a0bef3e88cbcf716f537",
+  "reservations": {
+    "matched_slots": 270,
+    "required_slots": 270,
+    "reserved_classes": 270,
+    "d2_deterministic": 96,
+    "d2_stochastic": 24
+  },
+  "symbolic_mismatches": 0,
+  "symbolic_status": "D2_CHECKS_PASSED",
+  "global_uniqueness": {
+    "graphs": 492,
+    "unique_graph_ids": 492,
+    "unique_structure_hashes": 492,
+    "unique_instance_hashes": 492,
+    "isomorphic_groups": []
+  },
+  "deterministic_regeneration": "PASS",
+  "regeneration_comparison_sha256": "2dc4a4da89da7210c90d9e089afbcd0636cd51cb78a6077da41b2aaaa4cac14b",
+  "distribution_audit_sha256": "7c03f950fbff8a7c8ccbc9e296e44a8e3267125f657795f89740f062a438d474",
+  "quality": {
+    "pytest": "115 passed",
+    "ruff_new_scripts": "pass",
+    "mypy_new_scripts": "pass",
+    "mypy_src_experiments_tests": "pass",
+    "ruff_repository_wide": "7 pre-existing findings retained"
+  },
+  "heldout_execution_deviation": {
+    "status": "EXECUTION_AUTHORIZATION_LIMIT_EXCEEDED_PRESERVED",
+    "compliance_verdict": "FAIL",
+    "authorization_cap": 360,
+    "primary_passes": 360,
+    "failed_attempt_physical_passes": 120,
+    "total_physical_passes": 480,
+    "exceeded_by": 120,
+    "metrics_observed_from_failed_attempt": false,
+    "used_for_selection": false,
+    "blocks_d2": false,
+    "disposition_sha256": "7a6d7bd16968d0f58b58ea4d75451835d0ce3e8db395b03ec04bb375cef5e3fc"
+  },
+  "recovery_measured_G6_G7": "PASS as measured; not execution-compliant and not retroactively validated",
+  "original_v0.4.1_G6_G7": "UNEVALUATED",
+  "phase1a_campaign_pass": false,
+  "campaign_completion": "NOT_DECLARED",
+  "counters": {
+    "accepted_d0_milestones": 1,
+    "accepted_d1_milestones": 1,
+    "accepted_d2_milestones": 1,
+    "accepted_formal_instances": 492,
+    "accepted_complete_d3_datasets": 0,
+    "d2_canonical_builds": 1,
+    "d2_independent_regenerations": 1,
+    "formal_d2_generations": 1,
+    "formal_d3_generations": 0,
+    "cumulative_training_launches": 8,
+    "new_optimizer_steps": 0,
+    "successful_historical_primary_iid_passes": 360,
+    "historical_physical_iid_passes_including_failed_attempt": 480,
+    "new_neural_iid_passes": 0,
+    "neural_diagnostic_evaluations": 0,
+    "gpu_experiments": 0,
+    "reserved_ood_accesses": 0
+  },
+  "evidence_manifest": "results/phase1a/v0.4.1_d2/evidence_manifest.json",
+  "report": "results/phase1a/v0.4.1_d2/D2.md"
+}
